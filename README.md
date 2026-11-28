@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,218 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 28, 2026, 3:17 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,216 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 28, 2026, 3:17 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (491) · [AI and ML](#remote-ai-and-ml-jobs) (210) · [Data](#remote-data-jobs) (144) · [Security](#remote-security-jobs) (115) · [Product and design](#remote-product-and-design-jobs) (199) · [Hardware](#remote-hardware-jobs) (59) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (491) · [AI and ML](#remote-ai-and-ml-jobs) (210) · [Data](#remote-data-jobs) (143) · [Security](#remote-security-jobs) (114) · [Product and design](#remote-product-and-design-jobs) (199) · [Hardware](#remote-hardware-jobs) (59) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -871,7 +871,6 @@
 | **Primoris** | Data Engineer | Dallas, TX | \$115K to \$120K/yr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s2u8yk1ww/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s2u8yk1ww/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Bentley Systems** | Director, People Analytics & Governance | Exton, PA |  | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rr088uhod/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rr088uhod/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Amgen** | Manager, Global Web Ecosystem - Web Analytics Lead (Remote) | Remote (US) | \$110K to \$149K/yr | Nov&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ro2nehf28/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ro2nehf28/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Movement Labs** | Senior Data Engineers | Remote (US) | \$90K to \$150K/yr | Nov&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rkrjduizc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rkrjduizc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -937,7 +936,6 @@
 | **GDIT** | Senior Principal Cyber Solutions Engineer <kbd>clearance</kbd> | Any Location | \$170K to \$230K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s9wu5vnpj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s9wu5vnpj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Director, Cyber Engineering, Prototyping & Demonstrations <kbd>clearance</kbd> | Any Location | \$221K to \$299K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s9wtycu71/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s9wtycu71/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **FICO** | Lead/Senior Security Engineer - Incident Response - CSRIT - Cloud Security | Remote (US) | \$137K to \$215K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sekxrymgq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sekxrymgq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **CSG** | Information Security Analyst II | Remote (US) | \$71K to \$114K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sf1vec1lq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sf1vec1lq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Broadridge** | Digital Assets Security Architect (CONTRACT) REMOTE | New York City, NY | \$100 to \$125/hr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/seoas4tm4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/seoas4tm4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | Offensive Cyberspace Operations Planner <kbd>clearance</kbd> | Fort Meade, MD | \$87K to \$198K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scz9kb1jn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scz9kb1jn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Allstate** | Digital Product Manager – Agentic Cyber Operations & Platforms | Remote (US) | \$120K to \$194K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/semqvj247/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/semqvj247/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
