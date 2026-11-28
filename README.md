@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,219 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 28, 2026, 2:51 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,218 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 28, 2026, 3:17 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (492) · [AI and ML](#remote-ai-and-ml-jobs) (210) · [Data](#remote-data-jobs) (144) · [Security](#remote-security-jobs) (115) · [Product and design](#remote-product-and-design-jobs) (199) · [Hardware](#remote-hardware-jobs) (59) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (491) · [AI and ML](#remote-ai-and-ml-jobs) (210) · [Data](#remote-data-jobs) (144) · [Security](#remote-security-jobs) (115) · [Product and design](#remote-product-and-design-jobs) (199) · [Hardware](#remote-hardware-jobs) (59) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -283,7 +283,6 @@
 | **Momentive Software** | Data Migration Specialist / SQL Developer | Remote (US) |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scsyyblro/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scsyyblro/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Leidos** | Cryptography & Security Infrastructure Engineer – Mid-Level <kbd>clearance</kbd> | Remote (US) | \$87K to \$157K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sexnvztjv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sexnvztjv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ICF** | Site Reliability Engineer (Top Secret Clearance) - Remote US <kbd>clearance</kbd> | Reston, VA | \$99K to \$168K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sen3kq5d3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sen3kq5d3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **GE Vernova** | Engineering Technical Lead - I&C Embedded Software | Remote (US) | \$113K to \$189K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sen8n61nf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sen8n61nf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GDIT** | Oracle EBS Developer | Any Location | \$130K to \$175K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sextp2rrz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sextp2rrz/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Junior Scala Back-End Developer | Any Location | \$89K to \$121K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s9wu1ac2p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s9wu1ac2p/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Application Developer (Medicare / Medicaid) | Any Location | \$85K to \$104K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s9wtru22t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s9wtru22t/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
