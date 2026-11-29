@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,205 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 3:12 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,204 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 12:52 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (485) · [AI and ML](#remote-ai-and-ml-jobs) (209) · [Data](#remote-data-jobs) (141) · [Security](#remote-security-jobs) (112) · [Product and design](#remote-product-and-design-jobs) (200) · [Hardware](#remote-hardware-jobs) (58) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (485) · [AI and ML](#remote-ai-and-ml-jobs) (208) · [Data](#remote-data-jobs) (141) · [Security](#remote-security-jobs) (112) · [Product and design](#remote-product-and-design-jobs) (200) · [Hardware](#remote-hardware-jobs) (58) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -598,7 +598,6 @@
 | **Humana** | Senior AI Identity Security Engineer | Louisville, KY | \$118K to \$162K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sennc8bmo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sennc8bmo/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GDIT** | AI Engineer Principal | Any Location | \$149K to \$201K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sexu0wd7m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sexu0wd7m/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **EverCommerce** | EverHealth - AI Automation Analyst (Remote, US) | Remote (US) | \$55K to \$80K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scsvicjvu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scsvicjvu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **CVS Health** | Staff AI Engineer | Remote (US) | \$107K to \$213K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sgv1os0l4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sgv1os0l4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Circle** | Principal AI & HR Systems Partner | Remote (US) | \$173K to \$223K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/seovjvhld/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/seovjvhld/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **athenahealth** | AI Product Manager- Customer Success | Remote (US) | \$121K to \$207K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sf2q0jch8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sf2q0jch8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Alkami Technology** | Staff AI Platform Engineer | Remote (US) | \$190K to \$225K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scsdn17d2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scsdn17d2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
