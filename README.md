@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,202 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 1:51 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,201 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 2:51 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (484) · [AI and ML](#remote-ai-and-ml-jobs) (207) · [Data](#remote-data-jobs) (141) · [Security](#remote-security-jobs) (112) · [Product and design](#remote-product-and-design-jobs) (200) · [Hardware](#remote-hardware-jobs) (58) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (484) · [AI and ML](#remote-ai-and-ml-jobs) (207) · [Data](#remote-data-jobs) (141) · [Security](#remote-security-jobs) (112) · [Product and design](#remote-product-and-design-jobs) (199) · [Hardware](#remote-hardware-jobs) (58) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -504,6 +504,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Clera** | Applied AI Researcher 🎓 | New York City, NY |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tcy4ve9os/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tcy4ve9os/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Mindrift** | US Adult with Health Insurance - Freelance AI Data Contributor | Huntsville, AL +35 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tc2x2sy0c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tc2x2sy0c/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Health Insurance Card Images - Freelance AI Data Contributor | Bridgeport, CT +4 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tc2vixobk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tc2vixobk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Health Insurance Card Holder - Freelance AI Data Contributor | Cheyenne, WY +30 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tc2vd4jv8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tc2vd4jv8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -539,7 +540,6 @@
 | **GE HealthCare** | Director, AI Transformation | Remote (US) |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/t1hdd49ln/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t1hdd49ln/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GDIT** | AI/ML Engineer SME | Any Location | \$170K to \$224K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sx169nazx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sx169nazx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Gartner** | Sr Director Analyst – AI in Sales Enablement (Remote U.S.) | Remote (US) | \$172K to \$203K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ssueq04ze/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ssueq04ze/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Evernorth Health Services** | AI Product Builder | Remote (US) | \$155K to \$258K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/swogybpmz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/swogybpmz/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ERPA** | AI Engineer – Generative AI and Agentic Systems | Remote (US) |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/szt13d7y0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/szt13d7y0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CVS Health** | Staff Software Development Engineer (Agentic AI/ML Architect) | Richardson, TX | \$118K to \$237K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/t433yffhp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t433yffhp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cerence AI** | Principal/Senior AI Engineer - Audio AI: Audio Intelligence for Robotics and Automation | Remote (US) |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/szszn2h7t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/szszn2h7t/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -1184,7 +1184,6 @@
 | **Rocket Science Group** | Senior Product Designer / Manager - 1099 Contract | Albany, NY | \$50 to \$70/hr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rses7nq5y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rses7nq5y/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Workiva** | Principal Product Designer | Remote (US) | \$177K to \$290K/yr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rred7qulv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rred7qulv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SHI International Corp.** | Product Manager | Remote (US) | \$120K to \$200K/yr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rtslkq0dr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtslkq0dr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **AutoFi** | Senior/Staff Product Manager - Automotive Commerce & Fintech | Remote (US) |  | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s5setppfr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5setppfr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
