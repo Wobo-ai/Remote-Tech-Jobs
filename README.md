@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,155 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 3:15 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,150 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 3:15 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (460) · [AI and ML](#remote-ai-and-ml-jobs) (201) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (107) · [Product and design](#remote-product-and-design-jobs) (193) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (458) · [AI and ML](#remote-ai-and-ml-jobs) (199) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (107) · [Product and design](#remote-product-and-design-jobs) (193) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -471,8 +471,6 @@
 | ↳ | Senior Software Engineer, Motion Planning | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rsg17cddu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsg17cddu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Bounteous** | Contact Center Platform Engineer | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rtegjbok0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtegjbok0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Distro** | Software Engineer (DEMO) | Multiple Locations |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s0dkqc07f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s0dkqc07f/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Weaviate** | Enterprise Solution Engineer | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rrecwyu9x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rrecwyu9x/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Filevine** | Software Engineer - Developer Experience | Remote (US) | \$160K to \$190K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sreara8hm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sreara8hm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -679,8 +677,6 @@
 | **Craft Machine Inc** | Senior Product Manager, AI Products | Remote (US) | \$180K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rsg4r3omm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsg4r3omm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SandboxAQ** | Staff Machine Learning Engineer - Medical Devices 🎓 | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rsg6b5anj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsg6b5anj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **NielsenIQ** | AI Specialist Sales | IL | \$141K to \$200K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rt4i3a586/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rt4i3a586/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **National Information Solutions Cooperative (NISC)** | Member Value Consultant - AI Assistant | Any NISC Location |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rtf2srsl6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtf2srsl6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Turnitin, LLC** | Director, AI Innovation and Transformation (USA Remote) | Atlanta, GA +1 | \$153K to \$226K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rt4s8no9p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rt4s8no9p/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -825,7 +821,6 @@
 | **iFIT** | Senior Manager, Product Analytics (Growth) | Remote (US) | \$115K to \$135K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s4xuq5i7w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4xuq5i7w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Kin Insurance** | Senior Analyst, Attribute Analytics (Imagery & Property Data) | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rsg2arerj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsg2arerj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **3Cloud** | Senior Consultant - Data Platforms & Architecture | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rtgvc5poc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtgvc5poc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Nagarro** | Associate Principal Consultant - SAP Analytics Solution Lead / Architect | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rt4qdknw1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rt4qdknw1/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
