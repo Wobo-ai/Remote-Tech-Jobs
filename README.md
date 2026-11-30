@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,158 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 12:50 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,157 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 1:50 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (462) · [AI and ML](#remote-ai-and-ml-jobs) (199) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (108) · [Product and design](#remote-product-and-design-jobs) (195) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (462) · [AI and ML](#remote-ai-and-ml-jobs) (199) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (108) · [Product and design](#remote-product-and-design-jobs) (194) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1085,7 +1085,6 @@
 | ↳ | Product Designer (UX), HCI | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/snlde4e39/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snlde4e39/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Humana** | Lead Digital Product Manager | Remote (US) | \$126K to \$174K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s8k9xoz1v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s8k9xoz1v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Greystar** | Director, Product Management | Remote (US) | \$160K to \$180K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s9qf8qag0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s9qf8qag0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Empower** | Data Product Manager | Remote (US) | \$96K to \$136K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/saika4v8y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/saika4v8y/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CVS Health** | Senior Digital Product Manager | Remote (US) | \$118K to \$237K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/saos5642k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/saos5642k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **C.H. Robinson** | Senior Enterprise Product Manager, Planning | Eden Prairie, MN | \$132K to \$223K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sa78d1aho/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sa78d1aho/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SandboxAQ** | Principal Product Manager, Chemical Simulation | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s0j8i81ox/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s0j8i81ox/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
