@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,144 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 4:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,142 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 4:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (452) · [AI and ML](#remote-ai-and-ml-jobs) (201) · [Data](#remote-data-jobs) (135) · [Security](#remote-security-jobs) (103) · [Product and design](#remote-product-and-design-jobs) (199) · [Hardware](#remote-hardware-jobs) (54) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (451) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (135) · [Security](#remote-security-jobs) (103) · [Product and design](#remote-product-and-design-jobs) (199) · [Hardware](#remote-hardware-jobs) (54) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -464,7 +464,6 @@
 | **Diné Development Corporation** | Senior IBM z/OS Communications Programmer <kbd>clearance</kbd> | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s8xetv7ci/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s8xetv7ci/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CVS Health** | Staff Software Development Engineer - Digital | Remote (US) | \$118K to \$237K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rz6ygls3w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rz6ygls3w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | Kubernetes Infrastructure Engineer <kbd>clearance</kbd> | Colorado Springs, CO | \$99K to \$225K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rv0vyi3eo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rv0vyi3eo/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Protege** | IT Systems Engineer | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rrb4qf4ai/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rrb4qf4ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -666,7 +665,6 @@
 | ↳ | Head of AI/ML (Director/VP) - VC Backed Startups | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rseu8c73t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rseu8c73t/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Discord** | Engineering Manager, Machine Learning - Safety | Remote (US) | \$272K to \$340K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rte3p05w4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rte3p05w4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Airbnb** | Engineering Manager, External Search & AI Optimization | Remote (US) | \$212K to \$265K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rtq01dzyi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtq01dzyi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Engineering Manager, Machine Learning | San Francisco, CA | \$220K to \$265K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rtq02eh7g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtq02eh7g/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ServiceTitan** | Senior Director, Product - Data & AI | Remote (US) | \$291K to \$436K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ry7n1c71t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ry7n1c71t/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Harris Computer** | Staff AI Engineer - QA | NC | \$120K to \$160K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rvaqd5t2l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rvaqd5t2l/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Staff AI Engineer - DevOps | NC | \$120K to \$160K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rvaqcw168/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rvaqcw168/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
