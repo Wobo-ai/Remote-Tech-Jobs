@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,160 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 3:15 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,159 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 3:15 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (461) · [AI and ML](#remote-ai-and-ml-jobs) (202) · [Data](#remote-data-jobs) (139) · [Security](#remote-security-jobs) (108) · [Product and design](#remote-product-and-design-jobs) (194) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (461) · [AI and ML](#remote-ai-and-ml-jobs) (202) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (108) · [Product and design](#remote-product-and-design-jobs) (194) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -828,7 +828,6 @@
 | **Kin Insurance** | Senior Analyst, Attribute Analytics (Imagery & Property Data) | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rsg2arerj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsg2arerj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **3Cloud** | Senior Consultant - Data Platforms & Architecture | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rtgvc5poc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtgvc5poc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Nagarro** | Associate Principal Consultant - SAP Analytics Solution Lead / Architect | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rt4qdknw1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rt4qdknw1/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **AeroVect** | Senior Data Engineer | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rsg16osqc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsg16osqc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
