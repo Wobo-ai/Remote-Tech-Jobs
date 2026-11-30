@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,150 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 3:15 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,145 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 3:15 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (458) · [AI and ML](#remote-ai-and-ml-jobs) (199) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (107) · [Product and design](#remote-product-and-design-jobs) (193) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (454) · [AI and ML](#remote-ai-and-ml-jobs) (198) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (107) · [Product and design](#remote-product-and-design-jobs) (193) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -467,10 +467,6 @@
 | **BlackCloak** | Platform Software Engineer | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rtrr59ky2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtrr59ky2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Terac** | Product Managers: 1-on-1 Interview on Software Strategy and Roadmaps | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rrfynyui8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rrfynyui8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **NETGEAR** | Systems Engineer | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rsg14ch1c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsg14ch1c/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **AeroVect** | Software Engineer, Simulation | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rsg18t9qm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsg18t9qm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Senior Software Engineer, Motion Planning | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rsg17cddu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsg17cddu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Bounteous** | Contact Center Platform Engineer | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rtegjbok0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtegjbok0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Distro** | Software Engineer (DEMO) | Multiple Locations |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s0dkqc07f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s0dkqc07f/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -676,7 +672,6 @@
 | **Bounteous** | Technical AI Product Manager | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rtegknzdg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtegknzdg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Craft Machine Inc** | Senior Product Manager, AI Products | Remote (US) | \$180K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rsg4r3omm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsg4r3omm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SandboxAQ** | Staff Machine Learning Engineer - Medical Devices 🎓 | Remote (US) |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rsg6b5anj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsg6b5anj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **NielsenIQ** | AI Specialist Sales | IL | \$141K to \$200K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rt4i3a586/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rt4i3a586/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
