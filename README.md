@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,120 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 4:32 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,116 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 4:32 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (432) · [AI and ML](#remote-ai-and-ml-jobs) (205) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (102) · [Product and design](#remote-product-and-design-jobs) (193) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (431) · [AI and ML](#remote-ai-and-ml-jobs) (203) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (102) · [Product and design](#remote-product-and-design-jobs) (192) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -444,7 +444,6 @@
 | **Flox** | Senior Software Engineer, Packaging | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rvdx9ce3i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rvdx9ce3i/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Prove** | Senior Software Engineer, Agentic | Remote (US) | \$190K to \$210K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s65d9tdmm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s65d9tdmm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Toast** | Staff Software Engineer, IQ | Remote (US) | \$151K to \$309K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rwzja1ufx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwzja1ufx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Seamless Migration** | ServiceNow SPM Developer | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s4egvxs0u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4egvxs0u/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -459,7 +458,6 @@
 | ↳ | Creative Professional, AI Expert | Remote (US) | \$80 to \$90/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tkm0i8nch/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkm0i8nch/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | AI Evaluation Specialist, AI Expert | Remote (US) | \$40 to \$75/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tkm02vlkn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkm02vlkn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **exacare ai** | Machine Learning Engineer | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjmdpgdh2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjmdpgdh2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **WorkWave** | Product Manager, AI & Data Analytics | Holmdel, NJ |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjgp3hcu3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjgp3hcu3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Vetcove** | AI Integrations Staff Engineer | Remote (US) | \$150K to \$230K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjsi5n4oh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjsi5n4oh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Spotify** | Senior Machine Learning Engineer, Personalization | New York City, NY | \$184K to \$263K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjoagwlec/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjoagwlec/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Energy Vault** | Senior Software Engineer, Applied AI | Remote (US) |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjsa0727p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjsa0727p/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -656,7 +654,6 @@
 | **Mitek Systems** | Senior Product Manager – Machine Learning (Biometrics & Document Intelligence) | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rxgovbrr0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxgovbrr0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Toast** | Software Engineer II, Support AI | Remote (US) | \$104K to \$213K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rwzj9e7pa/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwzj9e7pa/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Striveworks** | Senior Machine Learning Engineer, Maritime Systems (Secret Clearance Eligible) <kbd>clearance</kbd> | TX | \$160K to \$200K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rxg14pe47/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxg14pe47/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **PartsBase Inc.** | AI Design Engineer | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rwepk34a0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwepk34a0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1109,7 +1106,6 @@
 | **Maven Clinic** | Senior Product Manager, Growth | New York City, NY | \$187K to \$220K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rxflywc3e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxflywc3e/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Pearson** | Lead Specialist, Product Management | Hoboken, NJ | \$140K to \$170K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ru42vph5a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ru42vph5a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Menlo Security** | Director, Product Design | Distributed |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rwekh1p8v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwekh1p8v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **NICE** | Product Manager, WFM | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s61tbz1mk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s61tbz1mk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
