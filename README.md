@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,123 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 4:32 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,120 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 4:32 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (434) · [AI and ML](#remote-ai-and-ml-jobs) (205) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (102) · [Product and design](#remote-product-and-design-jobs) (194) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (432) · [AI and ML](#remote-ai-and-ml-jobs) (205) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (102) · [Product and design](#remote-product-and-design-jobs) (193) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -445,8 +445,6 @@
 | **Prove** | Senior Software Engineer, Agentic | Remote (US) | \$190K to \$210K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s65d9tdmm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s65d9tdmm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Toast** | Staff Software Engineer, IQ | Remote (US) | \$151K to \$309K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rwzja1ufx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwzja1ufx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Seamless Migration** | ServiceNow SPM Developer | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s4egvxs0u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4egvxs0u/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Hatch IT** | Senior Software Engineer | Reston, VA |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s4ejqdy5z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4ejqdy5z/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Latitude AI** | Senior Embedded Software Engineer (C++) - Hardware Safety | Pittsburgh, PA | \$160K to \$240K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rxewk9hb3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxewk9hb3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1112,7 +1110,6 @@
 | **Pearson** | Lead Specialist, Product Management | Hoboken, NJ | \$140K to \$170K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ru42vph5a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ru42vph5a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Menlo Security** | Director, Product Design | Distributed |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rwekh1p8v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwekh1p8v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **NICE** | Product Manager, WFM | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s61tbz1mk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s61tbz1mk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Nemetschek SE2** | Senior Product Designer | Pasadena, CA |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rvjcmmyoc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rvjcmmyoc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
