@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,091 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 4:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,090 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 4:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (431) · [AI and ML](#remote-ai-and-ml-jobs) (192) · [Data](#remote-data-jobs) (128) · [Security](#remote-security-jobs) (97) · [Product and design](#remote-product-and-design-jobs) (192) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (431) · [AI and ML](#remote-ai-and-ml-jobs) (192) · [Data](#remote-data-jobs) (128) · [Security](#remote-security-jobs) (96) · [Product and design](#remote-product-and-design-jobs) (192) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -881,7 +881,6 @@
 | **Varonis** | Incident Response Security Analyst | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rshcl02u7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rshcl02u7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SignalFire** | Security Engineer (Senior/Staff) - VC Backed Startups | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rseuo07f2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rseuo07f2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Netrio** | Cybersecurity Consultant | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rrmcoaqmh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rrmcoaqmh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Maven Clinic** | Senior Security Engineer, Detection & Response | New York City, NY | \$196K to \$230K/yr | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rtg0bhqb9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtg0bhqb9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
