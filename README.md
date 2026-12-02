@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,119 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 4:55 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,115 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 4:55 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (439) · [AI and ML](#remote-ai-and-ml-jobs) (204) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (100) · [Product and design](#remote-product-and-design-jobs) (193) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (439) · [AI and ML](#remote-ai-and-ml-jobs) (204) · [Data](#remote-data-jobs) (131) · [Security](#remote-security-jobs) (99) · [Product and design](#remote-product-and-design-jobs) (191) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -801,7 +801,6 @@
 | **Allstate** | Lead Data Scientist (Causal Inference / Experimentation) | Remote (US) | \$134K to \$210K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s85uu7ium/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s85uu7ium/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Abercrombie & Fitch Co.** | Assistant Analyst, Brand & Customer Analytics - A&F Co. | Columbus, OH | \$65K to \$75K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s9wy78iqi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s9wy78iqi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Lucidworks** | Senior Engineering Manager, Search Intelligence & Data Science | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s0d0axjd5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s0d0axjd5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **EnergyHub** | Senior Data Engineer, C&I | Remote (US) | \$130K to \$170K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rxi836xly/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxi836xly/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -908,7 +907,6 @@
 | **CoreWeave** | Senior Security Engineer, Threat Intelligence (Cyber - Threat Hunting) | Sunnyvale, CA | \$182K to \$242K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s1iyy1iev/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1iyy1iev/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Senior Security Engineer, Threat Intelligence (Cyber - Actor Analysis) | Sunnyvale, CA | \$182K to \$242K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s1iyxxl71/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1iyxxl71/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GoDaddy** | Senior Security Engineer - CTI | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s1hz1gkg7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1hz1gkg7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Dragos** | Staff Software Engineer - Vulnerability Analysis | Remote (US) | \$192K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s4ctvzmik/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4ctvzmik/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1107,8 +1105,6 @@
 | **Billtrust US** | Lead UX Designer | Remote (US) | \$142K to \$177K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s65tpfy08/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s65tpfy08/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **A Place for Mom** | Staff Product Designer, Family Experience | Remote (US) | \$165K to \$185K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rzjehllrh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rzjehllrh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Privia Health** | Senior Product Owner | Remote (US) | \$110K to \$130K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s17y51ddg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s17y51ddg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **DeleteMe** | Product Manager, Consumer | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rypx8fzo6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rypx8fzo6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Fieldguide** | Principal/Staff Product Manager, Platform | San Francisco, CA |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rzerh1l8e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rzerh1l8e/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
