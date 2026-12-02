@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,124 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 4:55 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,119 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 4:55 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (441) · [AI and ML](#remote-ai-and-ml-jobs) (204) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (100) · [Product and design](#remote-product-and-design-jobs) (196) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (439) · [AI and ML](#remote-ai-and-ml-jobs) (204) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (100) · [Product and design](#remote-product-and-design-jobs) (193) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -452,8 +452,6 @@
 | **Northbeam** | Senior Fullstack Engineer (Python + TypeScript) | Remote (US) | \$165K to \$210K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s1j14wonp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1j14wonp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Fanatics Betting & Gaming** | Principal Software Engineer -Ecosystem (FES) REMOTE | New York City, NY | \$193K to \$319K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s6x30mnl4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s6x30mnl4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Factory** | Regional Director, Solutions Engineering, Enterprise - Central | Austin, TX |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rzf25yi6e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rzf25yi6e/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **EAC Product Development Solutions** | Sales Executive - Software Sales | Houston, TX | \$80K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s1dagpjtf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1dagpjtf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Jamf** | Senior Software Engineer | Remote (US) | \$113K to \$206K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s5rteo15w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5rteo15w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1111,9 +1109,6 @@
 | **Privia Health** | Senior Product Owner | Remote (US) | \$110K to \$130K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s17y51ddg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s17y51ddg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **DeleteMe** | Product Manager, Consumer | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rypx8fzo6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rypx8fzo6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Fieldguide** | Principal/Staff Product Manager, Platform | San Francisco, CA |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rzerh1l8e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rzerh1l8e/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Harvey** | GTM Technology Product Owner - Quote to Cash | Remote (US) | \$164K to \$226K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s0jpba8dw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s0jpba8dw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Injective** | Senior Technical Product Manager (Injective Labs) | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s5sr34qiy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5sr34qiy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Senior Product Designer (Injective Labs) | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s5sr20fow/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5sr20fow/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
