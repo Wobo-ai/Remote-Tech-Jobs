@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,126 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 4:55 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,124 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 4:55 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (442) · [AI and ML](#remote-ai-and-ml-jobs) (204) · [Data](#remote-data-jobs) (133) · [Security](#remote-security-jobs) (100) · [Product and design](#remote-product-and-design-jobs) (196) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (441) · [AI and ML](#remote-ai-and-ml-jobs) (204) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (100) · [Product and design](#remote-product-and-design-jobs) (196) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -454,7 +454,6 @@
 | **Factory** | Regional Director, Solutions Engineering, Enterprise - Central | Austin, TX |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rzf25yi6e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rzf25yi6e/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **EAC Product Development Solutions** | Sales Executive - Software Sales | Houston, TX | \$80K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s1dagpjtf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1dagpjtf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Jamf** | Senior Software Engineer | Remote (US) | \$113K to \$206K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s5rteo15w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5rteo15w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Stripe** | Technical Solutions Engineer | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rxh2f4mxf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxh2f4mxf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -805,7 +804,6 @@
 | **Abercrombie & Fitch Co.** | Assistant Analyst, Brand & Customer Analytics - A&F Co. | Columbus, OH | \$65K to \$75K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s9wy78iqi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s9wy78iqi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Lucidworks** | Senior Engineering Manager, Search Intelligence & Data Science | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s0d0axjd5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s0d0axjd5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **EnergyHub** | Senior Data Engineer, C&I | Remote (US) | \$130K to \$170K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rxi836xly/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxi836xly/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **NBCUniversal** | Staff Data Engineer, SAP Analytics | NY | \$130K to \$170K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s17jto9hq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s17jto9hq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
