@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,112 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 5:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,107 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 5:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (432) · [AI and ML](#remote-ai-and-ml-jobs) (207) · [Data](#remote-data-jobs) (131) · [Security](#remote-security-jobs) (101) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (53) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (430) · [AI and ML](#remote-ai-and-ml-jobs) (205) · [Data](#remote-data-jobs) (130) · [Security](#remote-security-jobs) (101) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (53) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -443,8 +443,6 @@
 | **AbsenceSoft** | Software Engineer IV/Tech Lead - Platform | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rw8fplb0g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rw8fplb0g/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Genios AI** | Backend Engineer (US) | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rw720wr9k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rw720wr9k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ford** | Data Security Platform Engineer | Remote (US) | \$100K to \$193K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rviixs7tl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rviixs7tl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Skydio** | Solutions Engineer - Commercial, Site Security | Remote (US) | \$150K to \$190K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rvfqb93t2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rvfqb93t2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Zscaler** | Principal Site Reliability Engineer | Remote (US) | \$212K to \$265K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rxhneo5at/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxhneo5at/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -657,8 +655,6 @@
 | ↳ | Competitive Data Scientist (Kaggle) - AI Training & Evaluation | Remote (US) | \$60 to \$120/hr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rwr8ahgtv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwr8ahgtv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Bask Health** | Solutions Engineer, AI & Integrations | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rwr1otk19/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwr1otk19/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Pathos** | Member of Technical Staff, AI | New York City, NY |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rvm239v4d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rvm239v4d/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Terac** | Product Managers: Paid Assessment for AI Training | Remote (US) | \$100/hr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rve2ghi0o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rve2ghi0o/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Oscilar** | Engineering Manager - AI Agents (Agent Platform, LLMs, Evals) | Remote (US) |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rvdy1s52a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rvdy1s52a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -796,7 +792,6 @@
 | **NBCUniversal** | Staff Data Engineer, SAP Analytics | NY | \$130K to \$170K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s17jto9hq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s17jto9hq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Claritas Rx** | Data Engineer | Remote (US) | \$120K to \$140K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rvl61h2qp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rvl61h2qp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **RVO Health** | People Data Analyst | Remote (US) | \$75K to \$95K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rxe97sbfk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxe97sbfk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Terac** | Data Analytics Experts: Benchmark Evaluation Project | Remote (US) | \$100/hr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rve2dsv12/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rve2dsv12/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
