@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,107 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 5:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,105 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 5:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (430) · [AI and ML](#remote-ai-and-ml-jobs) (205) · [Data](#remote-data-jobs) (130) · [Security](#remote-security-jobs) (101) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (53) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (429) · [AI and ML](#remote-ai-and-ml-jobs) (205) · [Data](#remote-data-jobs) (129) · [Security](#remote-security-jobs) (101) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (53) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -28,7 +28,6 @@
 | **Akamai** | Senior II Software Engineer - Linux Kernel Development | Cambridge, MA | \$146K to \$264K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tkno5a2dv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkno5a2dv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Site Reliability Engineer II | Cambridge, MA | \$95K to \$171K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tkno2blex/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkno2blex/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Senior Site Reliability Engineer | Cambridge, MA | \$121K to \$219K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tkno1jss2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkno1jss2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Network Infrastructure Engineer | Cambridge, MA | \$66K to \$118K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tknnw5hrh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tknnw5hrh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **UMS** | Temporary Part-Time Programmer | ME | \$19/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tkif0e23z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkif0e23z/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Nerdio** | Senior DevOps Engineer | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjmthk3pi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjmthk3pi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Concept Plus** | Mid-Level DevOps Engineer | Dayton, OH |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjmmtgyl3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjmmtgyl3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -791,7 +790,6 @@
 | **EnergyHub** | Senior Data Engineer, C&I | Remote (US) | \$130K to \$170K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rxi836xly/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxi836xly/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **NBCUniversal** | Staff Data Engineer, SAP Analytics | NY | \$130K to \$170K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s17jto9hq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s17jto9hq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Claritas Rx** | Data Engineer | Remote (US) | \$120K to \$140K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rvl61h2qp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rvl61h2qp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **RVO Health** | People Data Analyst | Remote (US) | \$75K to \$95K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/rxe97sbfk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxe97sbfk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
