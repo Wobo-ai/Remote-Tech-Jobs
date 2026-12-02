@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,131 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:08 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,128 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:08 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (443) · [AI and ML](#remote-ai-and-ml-jobs) (208) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (102) · [Product and design](#remote-product-and-design-jobs) (190) · [Hardware](#remote-hardware-jobs) (50) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (442) · [AI and ML](#remote-ai-and-ml-jobs) (207) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (102) · [Product and design](#remote-product-and-design-jobs) (189) · [Hardware](#remote-hardware-jobs) (50) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -455,7 +455,6 @@
 | **Alteryx** | Forward Deployed Engineer | Remote (US) | \$240K to \$300K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s4tir0ehw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4tir0ehw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Alkami Technology** | Sr. Platform Engineer | Remote (US) | \$145K to \$165K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s47pdwim7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s47pdwim7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ABB** | Process Systems Engineer, Pulp & Paper | OH | \$59K to \$94K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sck9molq8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sck9molq8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Cyberhaven** | Senior Solutions Engineer - West | CA |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s0j4gewzx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s0j4gewzx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -499,7 +498,6 @@
 | **Zscaler** | Staff DevOps Engineer - Platform Engineering (AI Security) | Remote (US) | \$164K to \$205K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tltlqnali/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tltlqnali/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Vetcove** | AI Integrations Staff Engineer | Remote (US) | \$150K to \$230K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjsi5n4oh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjsi5n4oh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Worldwide Clinical Trials** | AI Forward Deployed Engineer (Commercial-focused) | NC | \$122K to \$241K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tom8r5qan/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tom8r5qan/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **WEX** | AI Builder \| Senior Product Manager | Remote (US) | \$125K to \$154K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tsen5jn2h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsen5jn2h/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **The Home Depot** | Senior AI Engineer (Remote) | GA | \$100K to \$250K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tnv6xabrb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnv6xabrb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **R1** | Principal Product Manager, AI - R37 | Remote (US) | \$189K to \$365K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tnhw5z2h0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnhw5z2h0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Purchasing Power** | AI Governance Consultant (Contract) | UT |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tlqr65so8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlqr65so8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -1121,7 +1119,6 @@
 | **Greystar** | Director, Product Management | Remote (US) | \$160K to \$180K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s9qf8qag0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s9qf8qag0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CVS Health** | Senior Digital Product Manager | Remote (US) | \$118K to \$237K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/saos5642k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/saos5642k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **C.H. Robinson** | Senior Enterprise Product Manager, Planning | Eden Prairie, MN | \$132K to \$223K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sa78d1aho/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sa78d1aho/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **SandboxAQ** | Principal Product Manager, Chemical Simulation | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s0j8i81ox/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s0j8i81ox/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
