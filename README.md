@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,043 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:08 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,042 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:08 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (419) · [AI and ML](#remote-ai-and-ml-jobs) (175) · [Data](#remote-data-jobs) (126) · [Security](#remote-security-jobs) (97) · [Product and design](#remote-product-and-design-jobs) (178) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (418) · [AI and ML](#remote-ai-and-ml-jobs) (175) · [Data](#remote-data-jobs) (126) · [Security](#remote-security-jobs) (97) · [Product and design](#remote-product-and-design-jobs) (178) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -38,7 +38,6 @@
 | **Rivian and Volkswagen Group Technologies** | ADAS Test Automation Engineer, Vehicle Validation | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqsknuidb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqsknuidb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Republic Airways** | Systems Integration Developer | Carmel, IN |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqyhte1iu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqyhte1iu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Humana** | Cloud Solutions Engineer | Louisville, KY | \$89K to \$121K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tsiy85eu2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsiy85eu2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **HCSC** | Infrastructure Engineer - Teradata | Remote (US) | \$70K to \$126K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqxenzxnn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqxenzxnn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CDW** | Senior Front-End Engineer | Remote (US) | \$156K to \$241K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tshygvvba/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tshygvvba/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cologix** | Senior Systems Engineer | Denver, CO |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tr0zmhxww/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tr0zmhxww/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Snowflake** | RVP, Solution Engineering - Southwest | CA |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tp0cprh72/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tp0cprh72/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
