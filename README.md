@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,085 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 3, 2026, 6:00 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,082 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 3, 2026, 6:00 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (432) · [AI and ML](#remote-ai-and-ml-jobs) (184) · [Data](#remote-data-jobs) (133) · [Security](#remote-security-jobs) (104) · [Product and design](#remote-product-and-design-jobs) (181) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (430) · [AI and ML](#remote-ai-and-ml-jobs) (184) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (104) · [Product and design](#remote-product-and-design-jobs) (181) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -443,8 +443,6 @@
 | **Sopra Steria** | Embedded Software Verification Engineer (Entry Level) | Platteville, WI |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sci7yu8vk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sci7yu8vk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Embedded Software Verification Engineer (Mid level) | Platteville, WI |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sci831uh1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sci831uh1/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Embedded Software Development Engineer (Senior Level) | Platteville, WI |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sci87vv3q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sci87vv3q/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Elastic** | Lead IT Systems Engineer | Remote (US) |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s6vxsgq5a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s6vxsgq5a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **NetBox Labs** | Senior Frontend Engineer, Foundations | Remote (US) |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sbc36dbg2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sbc36dbg2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -775,7 +773,6 @@
 | **CVS Health** | Senior Data Engineer (Python, Spark, PySpark, AWS) | Remote (US) | \$83K to \$204K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sgveu4hiy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sgveu4hiy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Centric Software** | Senior Data Scientist Consultant | Campbell, CA | \$110K to \$140K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scsl8ca8d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scsl8ca8d/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cambium Learning** | Director, Data & Analytics | Remote (US) |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/senul2zu7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/senul2zu7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Clasp** | Senior Data Engineer | Remote (US) | \$135K to \$165K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s64c2jdou/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s64c2jdou/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1131,7 +1128,7 @@
 | ↳ | FPGA Verification Engineer (Entry Level) | Platteville, WI |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sci80q2pr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sci80q2pr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | FPGA Development Engineer (senior level) | Platteville, WI |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sci81e2fu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sci81e2fu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Embedded Systems Expert (DO-178C) | Platteville, WI |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sci85yeti/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sci85yeti/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Mantis Innovation** | Senior Design Engineer - Mechanical | Morristown, VT +1 |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sahw8uki5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sahw8uki5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
+| **Mantis Innovation** | Senior Design Engineer - Mechanical | Morristown, VT |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sahw8uki5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sahw8uki5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GrayMatter Robotics** | Robotics Applications Engineer: Activation and Support - Aerospace & Defense | Remote (US) |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sbbzl7b7d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sbbzl7b7d/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
