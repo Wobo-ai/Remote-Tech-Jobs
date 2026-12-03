@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,075 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:08 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,074 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:08 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (423) · [AI and ML](#remote-ai-and-ml-jobs) (195) · [Data](#remote-data-jobs) (127) · [Security](#remote-security-jobs) (97) · [Product and design](#remote-product-and-design-jobs) (185) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (423) · [AI and ML](#remote-ai-and-ml-jobs) (195) · [Data](#remote-data-jobs) (126) · [Security](#remote-security-jobs) (97) · [Product and design](#remote-product-and-design-jobs) (185) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -650,7 +650,6 @@
 | **Sparq** | Senior Lead Data Engineer | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/toqysjbar/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/toqysjbar/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ford** | Data Scientist 🎓 | Dearborn, MI | \$132K to \$187K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/toohv7qk7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/toohv7qk7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **TherapyNotes.com** | Business Intelligence Developer | Philadelphia, PA | \$100K to \$125K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tolyqrb0k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tolyqrb0k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Rady Children's Health** | BI Data Analyst, Information Systems | Orange, CA | \$75K to \$123K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqxvzc37a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqxvzc37a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **HDVI** | Business Intelligence Manager | Columbus, OH |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/trflqqtsu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/trflqqtsu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Redhorse Corporation** | Data Scientist <kbd>clearance</kbd> | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tmoi3epst/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tmoi3epst/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Huntress Labs** | Principal Data Architect | Remote (US) | \$215K to \$240K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tlthcci60/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlthcci60/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
