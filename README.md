@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,042 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:08 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,040 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 3, 2026, 12:50 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (418) · [AI and ML](#remote-ai-and-ml-jobs) (175) · [Data](#remote-data-jobs) (126) · [Security](#remote-security-jobs) (97) · [Product and design](#remote-product-and-design-jobs) (178) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (418) · [AI and ML](#remote-ai-and-ml-jobs) (175) · [Data](#remote-data-jobs) (124) · [Security](#remote-security-jobs) (97) · [Product and design](#remote-product-and-design-jobs) (178) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -714,8 +714,6 @@
 | **General Motors** | HR Data Engineer | Remote (US) |  | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/snncfz8m3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snncfz8m3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **First American** | Sr. Analyst, Default Strategy & Analytics (Remote) | TX | \$98K to \$130K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sn2owt4oi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sn2owt4oi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **DIRECTV** | Principal, Advanced Analytics | El Segundo, CA | \$134K to \$244K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sng6c3ete/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sng6c3ete/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **CVS Health** | Data Engineer | Remote (US) | \$79K to \$159K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sni9upari/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sni9upari/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **CLEAResult** | Business Intelligence Manager | Remote (US) | \$103K to \$154K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sn3ro10jl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sn3ro10jl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cencora** | Engineer – Data Engineer III | Conshohocken, PA |  | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sn2rjfbx7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sn2rjfbx7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | Modeling and Simulation Data Engineer <kbd>clearance</kbd> | Rome, NY | \$62K to \$141K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/srg128rbs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/srg128rbs/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Allstate** | Senior Data Engineer | Remote (US) | \$120K to \$194K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sn2hqf9l3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sn2hqf9l3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
