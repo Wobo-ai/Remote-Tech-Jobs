@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,071 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 3, 2026, 4:46 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,068 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 3, 2026, 4:46 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (427) · [AI and ML](#remote-ai-and-ml-jobs) (179) · [Data](#remote-data-jobs) (135) · [Security](#remote-security-jobs) (102) · [Product and design](#remote-product-and-design-jobs) (180) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (426) · [AI and ML](#remote-ai-and-ml-jobs) (179) · [Data](#remote-data-jobs) (134) · [Security](#remote-security-jobs) (102) · [Product and design](#remote-product-and-design-jobs) (179) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -439,7 +439,6 @@
 | **Cisco** | IIoT U.S. Public Sector Solutions Engineer | Glendale, CA | \$219K to \$286K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/selwm7ntj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/selwm7ntj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | Systems Engineer <kbd>clearance</kbd> | Rome, NY | \$62K to \$141K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scz8viikv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scz8viikv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Blackbaud** | Senior Strategic Business Developer, K-12 Financial Solutions | Remote (US) | \$156K to \$218K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scsgtg0ro/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scsgtg0ro/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **ResolveAI** | Solutions Engineering Manager | New York City, NY |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sbi3xagu0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sbi3xagu0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -734,7 +733,6 @@
 | ↳ | Lead Architect, Enterprise Data Platform | Virginia Beach, VA | \$132K to \$198K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/srq8gmoq6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/srq8gmoq6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Northrop Grumman** | Principal Data Scientist - Insights & Intelligence (i2) <kbd>clearance</kbd> | Remote (US) | \$118K to \$177K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sx35ikv8z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sx35ikv8z/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Principal Data Engineer - Insights & Intelligence (i2) <kbd>clearance</kbd> | Remote (US) | \$107K to \$161K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sx35g6fou/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sx35g6fou/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **GEHA** | Associate Analytics Engineer | Remote (US) | \$75K to \$94K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ss6suipwb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ss6suipwb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GDIT** | Data Architect / Integration Engineer | Any Location | \$132K to \$178K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sx16q0l36/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sx16q0l36/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CodePath** | Senior Data Engineer | Remote (US) | \$110K to \$150K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/spurb1j1z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/spurb1j1z/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Terac** | Enterprise Data Architects: Interview on Analytics Platforms | Remote (US) | \$140/hr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/snq6chpme/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snq6chpme/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -1063,7 +1061,6 @@
 | **Genuine Parts Company** | Senior eCommerce Product Manager | Remote (US) |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sexrbna0v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sexrbna0v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Center for Internet Security (CIS)** | Principal Product Manager, CIS Hardened Images and Cloud Service Providers - Remote | Remote (US) | \$129K to \$225K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sct741qo0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sct741qo0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | Cloud Migration Product Owner <kbd>clearance</kbd> | Lexington, MA | \$69K to \$158K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scz9h0r49/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scz9h0r49/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **TeamSnap** | Product Manager, Scheduling | Remote (US) | from \$130K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sb6zghhh6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sb6zghhh6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
