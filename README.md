@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,067 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 4:30 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,063 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 4:30 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (428) · [AI and ML](#remote-ai-and-ml-jobs) (175) · [Data](#remote-data-jobs) (136) · [Security](#remote-security-jobs) (94) · [Product and design](#remote-product-and-design-jobs) (187) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (426) · [AI and ML](#remote-ai-and-ml-jobs) (175) · [Data](#remote-data-jobs) (134) · [Security](#remote-security-jobs) (94) · [Product and design](#remote-product-and-design-jobs) (187) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -439,8 +439,6 @@
 | **Nemetschek SE2** | DevOps Engineer | Dallas, TX |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sff5bipq6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sff5bipq6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Miratech** | Full Stack Java Engineer | Texas City, TX +1 |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scc8foca1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scc8foca1/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Oddball** | Senior Full Stack Engineer | Remote (US) | \$110K to \$150K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scvnwa9wn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scvnwa9wn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Stillfront** | QA Automation Engineer, Mobile Games - Freelance | Remote (US) |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sbeysqqa6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sbeysqqa6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Depot** | Senior Developer Educator | Remote (US) |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sctel31bx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sctel31bx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -679,7 +677,6 @@
 | **Stryker** | Senior Staff Statistical Programmer (Remote) | Irvine, CA | \$110K to \$220K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tpu1vf0rb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tpu1vf0rb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Oregon Department of Forestry** | Special Projects Data Analyst (RA3) | Portland, OR | \$5K to \$8K/mo | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tnu7pt3bi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnu7pt3bi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **MultiCare** | Mgr Revenue Analytics 🎓 | Remote (US) | \$109K to \$156K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tot5u8bpm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tot5u8bpm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **DriveTime** | Data Engineer | Tempe, AZ |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tog99jwie/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tog99jwie/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | Data Engineer <kbd>clearance</kbd> | Chantilly, VA | \$62K to \$141K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tog2oqogk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tog2oqogk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ancestry** | Data Engineer | Remote (US) | \$95K to \$118K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqz6qiia2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqz6qiia2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Sr. Data Engineer | Draper, UT | \$114K to \$143K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqz6pl5t0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqz6pl5t0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -765,7 +762,6 @@
 | ↳ | Senior Analytics Engineer - Marketing | Remote (US) | \$109K to \$164K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sd0htcgxu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sd0htcgxu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Hugging Face** | Senior Software/Data Engineer, Bot Detection - US Remote | New York City, NY |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sbrifao0t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sbrifao0t/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Five9** | Senior Director, GTM Data Engineering | Remote (US) | \$149K to \$491K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sczby9qda/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sczby9qda/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Stedi** | Product Analytics Engineer | Remote (US) |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sgfvlj434/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sgfvlj434/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
