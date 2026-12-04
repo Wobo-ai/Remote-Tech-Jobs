@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,028 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 3, 2026, 4:46 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,027 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 3, 2026, 4:46 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (412) · [AI and ML](#remote-ai-and-ml-jobs) (173) · [Data](#remote-data-jobs) (129) · [Security](#remote-security-jobs) (90) · [Product and design](#remote-product-and-design-jobs) (178) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (411) · [AI and ML](#remote-ai-and-ml-jobs) (173) · [Data](#remote-data-jobs) (129) · [Security](#remote-security-jobs) (90) · [Product and design](#remote-product-and-design-jobs) (178) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -424,7 +424,6 @@
 | **Revive Media** | Senior C# Back-End Developer | Remote (US) | \$165K to \$180K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sac8kyo2j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sac8kyo2j/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Oracle** | Principal Site Reliability Engineer - Oracle Health (US REMOTE) | Remote (US) | \$85K to \$210K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s89o7tt2p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s89o7tt2p/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Systems Engineer - Clinical Imaging, PACS Implementation | Remote (US) | \$60K to \$132K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s89o10sli/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s89o10sli/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Raydar** | Senior Software Engineer | Remote (US) | \$200K to \$275K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/s76j4ylac/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s76j4ylac/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
