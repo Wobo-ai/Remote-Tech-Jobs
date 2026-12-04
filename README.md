@@ -5,7 +5,7 @@
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (431) · [AI and ML](#remote-ai-and-ml-jobs) (177) · [Data](#remote-data-jobs) (136) · [Security](#remote-security-jobs) (96) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (432) · [AI and ML](#remote-ai-and-ml-jobs) (176) · [Data](#remote-data-jobs) (136) · [Security](#remote-security-jobs) (96) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Intermedia Intelligent Communications** | Sr. DevOps Engineer (GCP) | CA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tzg1t9jkk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzg1t9jkk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SAIC** | Senior Principal Software Engineer <kbd>clearance</kbd> | Flexwork |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tzf0is7qs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzf0is7qs/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Phase2** | Lead Cloud Infrastructure Engineer (DevSecOps) | Remote (US) |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tzcchzzqr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzcchzzqr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Whisker Labs** | Senior Web Developer | Remote (US) |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tzc7yy080/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzc7yy080/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -627,7 +628,6 @@
 | **Catch Creation, LLC** | AI Engineer | Remote (US) |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sd0p6zo6b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sd0p6zo6b/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Stripe** | AI Transformation Lead, Marketing | NY |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scz59bkm7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scz59bkm7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Vcheck** | AI Architect | Remote (US) |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sahxpcbwb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sahxpcbwb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Ivanti** | Senior AI Compliance Analyst | Remote (US) |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scza6quia/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scza6quia/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
