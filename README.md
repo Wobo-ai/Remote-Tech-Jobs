@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,107 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 6:08 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,103 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 6:08 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (460) · [AI and ML](#remote-ai-and-ml-jobs) (181) · [Data](#remote-data-jobs) (135) · [Security](#remote-security-jobs) (94) · [Product and design](#remote-product-and-design-jobs) (189) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (457) · [AI and ML](#remote-ai-and-ml-jobs) (180) · [Data](#remote-data-jobs) (135) · [Security](#remote-security-jobs) (94) · [Product and design](#remote-product-and-design-jobs) (189) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -135,7 +135,6 @@
 | **GoHealth Urgent Care** | DevOps Support Engineer | Remote (US) | \$88K to \$121K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tx48q4c7n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tx48q4c7n/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GDIT** | Distribution Systems Engineering Manager <kbd>clearance</kbd> | Any Location | \$111K to \$150K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twfac9b6j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twfac9b6j/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **First Advantage** | Team Lead, Software Engineer | Remote (US) | \$100K to \$140K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1pqkgo5d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1pqkgo5d/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Ferguson** | Senior Software Engineer | Remote (US) | \$7K to \$12K/mo | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ty858lq9x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ty858lq9x/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **FedEx Freight** | Full Stack Developer III | FXF-US | \$84K to \$180K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tyftoj6ls/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tyftoj6ls/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Full Stack Developer I | FXF-US | \$67K to \$142K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tyftckoa6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tyftckoa6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Diné Development Corporation** | ServiceNow Developer <kbd>clearance</kbd> | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u24pjlxf9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u24pjlxf9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -197,7 +196,6 @@
 | **GDIT** | Senior Java Developer | Any Location | \$82 to \$110/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twfaqsc87/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twfaqsc87/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **FIS** | Engineer Senior, Software | Jacksonville, FL | \$90K to \$153K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tsqtldgg3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsqtldgg3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CVS Health** | Senior Software Development Engineer | Remote (US) +2 | \$83K to \$222K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twf6r2cca/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twf6r2cca/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **CDW** | Senior Front-End Engineer | Remote (US) | \$156K to \$241K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tshygvvba/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tshygvvba/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Avantor** | SAP Spartacus / Angular Developer | Remote (US) | \$98K to \$157K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ttwvbmh79/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttwvbmh79/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Accenture** | Microsoft Dynamics Integrations Developer 6574847 | New York City, NY | \$60 to \$68/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tweefa0pm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tweefa0pm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Microsoft Dynamics CRM Developer 6574845 | New York City, NY | \$54 to \$57/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tweedwwnc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tweedwwnc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -472,7 +470,6 @@
 | **Pavago** | WordPress Developer | Remote (US) |  | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scow3ekev/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scow3ekev/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | DevOps Engineer | Remote (US) |  | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scoub88ac/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scoub88ac/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **TeamSnap** | Senior Backend Engineer | Remote (US) | from \$150K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sg9nqjk4m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sg9nqjk4m/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **SnapLogic** | Senior Solutions Engineer | Remote (US) |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scyj06eaj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scyj06eaj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -660,7 +657,6 @@
 | ↳ | Senior Distinguished Engineer, AI Safety & Security | Remote (US) | \$200K to \$250K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sn3grhufq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sn3grhufq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GE HealthCare** | Clinical AI Sales Specialist - MRI | Remote (US) | \$77K to \$115K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/srv9lfzrz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/srv9lfzrz/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **BILL** | Senior Staff Software Engineer, Backend - AI Native (Evergreen) | Remote (US) | \$232K to \$290K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scujjrwhb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scujjrwhb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Staff Software Engineer- Frontend - AI Native | Remote (US) | \$209K to \$250K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scujm2dio/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scujm2dio/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
