@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,101 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 6:08 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,098 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 5, 2026, 12:47 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (456) · [AI and ML](#remote-ai-and-ml-jobs) (179) · [Data](#remote-data-jobs) (135) · [Security](#remote-security-jobs) (94) · [Product and design](#remote-product-and-design-jobs) (189) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (454) · [AI and ML](#remote-ai-and-ml-jobs) (179) · [Data](#remote-data-jobs) (134) · [Security](#remote-security-jobs) (94) · [Product and design](#remote-product-and-design-jobs) (189) · [Hardware](#remote-hardware-jobs) (48) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -467,8 +467,6 @@
 | **NikoHealth** | Staff Platform Engineer | Remote (US) |  | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sfhrky2ux/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sfhrky2ux/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Playlab** | Staff Platform Engineer | Remote (US) |  | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sfa8mkrgy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sfa8mkrgy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Talentpluto** | Senior Platform Engineer | Remote (US) | \$180K to \$250K/yr | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sdc8qkanj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sdc8qkanj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Pavago** | WordPress Developer | Remote (US) |  | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scow3ekev/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scow3ekev/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | DevOps Engineer | Remote (US) |  | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/scoub88ac/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scoub88ac/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -743,7 +741,6 @@
 | **Syneos Health** | Sr Statistical Programmer (NA Only) | Remote (US) | \$81K to \$145K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tlmnfz124/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlmnfz124/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Solventum** | Senior Data Engineer | Remote (US) | \$126K to \$173K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ticysg5i7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ticysg5i7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Data Engineer | Remote (US) | \$108K to \$148K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ticyrabyx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ticyrabyx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Sentara** | Data Engineering Manager | Virginia Beach, VA | \$117K to \$217K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/til5ib5k6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/til5ib5k6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Prime Therapeutics** | Sr Director Analytics - REMOTE | Homestead, FL | \$164K to \$279K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ticlk5hys/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ticlk5hys/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **JLL** | Senior Director, Business Analytics | Reston, VA | \$140K to \$160K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tln4cxh0x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tln4cxh0x/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Humana** | Lead Data Engineer | Louisville, KY | \$142K to \$196K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tic492mnd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tic492mnd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
