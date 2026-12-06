@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,200 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 2:48 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,199 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 3:38 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (485) · [AI and ML](#remote-ai-and-ml-jobs) (209) · [Data](#remote-data-jobs) (141) · [Security](#remote-security-jobs) (103) · [Product and design](#remote-product-and-design-jobs) (211) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (485) · [AI and ML](#remote-ai-and-ml-jobs) (209) · [Data](#remote-data-jobs) (140) · [Security](#remote-security-jobs) (103) · [Product and design](#remote-product-and-design-jobs) (211) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -861,7 +861,6 @@
 | **First American** | Sr. Analyst, Default Strategy & Analytics (Remote) | TX | \$98K to \$130K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sn2owt4oi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sn2owt4oi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cencora** | Engineer – Data Engineer III | Conshohocken, PA |  | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sn2rjfbx7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sn2rjfbx7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | Modeling and Simulation Data Engineer <kbd>clearance</kbd> | Rome, NY | \$62K to \$141K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/srg128rbs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/srg128rbs/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Airbnb** | Senior Staff Data Scientist - Reputation (Inference) 🎓 | Remote (US) | \$232K to \$290K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/slsre1pnb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/slsre1pnb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
