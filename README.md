@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,204 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 5:07 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,205 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 5:07 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (488) · [AI and ML](#remote-ai-and-ml-jobs) (209) · [Data](#remote-data-jobs) (142) · [Security](#remote-security-jobs) (103) · [Product and design](#remote-product-and-design-jobs) (211) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (488) · [AI and ML](#remote-ai-and-ml-jobs) (210) · [Data](#remote-data-jobs) (142) · [Security](#remote-security-jobs) (103) · [Product and design](#remote-product-and-design-jobs) (211) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -578,6 +578,7 @@
 | **Network Solutions** | Principal Product Manager, AI Applications | Remote (US) | \$160K to \$200K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tz35yho43/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tz35yho43/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **F5** | Sales Lead - AI Native, NeoCloud & AI Factory | New York City, NY | \$154K to \$230K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/txx5e3iso/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/txx5e3iso/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cushman & Wakefield** | Program Director, AI Commercial Enablement | CA | \$150K to \$176K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1r7gaujy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1r7gaujy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
+| **Accenture** | Knowledge Engineer / Semantic Expert for AI Sr Manager | Mountain View, CA | \$133K to \$338K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u99r884uk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u99r884uk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Five9** | Manager, AI & Automation Solutions | Remote (US) | \$87K to \$243K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twi9a4h9k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twi9a4h9k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **AKASA** | Sr. Machine Learning Systems Engineer | Remote (US) | \$175K to \$230K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tu62m2fu5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tu62m2fu5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Life360** | Senior Software Engineer II, Verticals (AI Native) | Remote (US) | \$104K to \$192K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twgf3mmdg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twgf3mmdg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
