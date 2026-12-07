@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,162 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 5:10 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,159 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 5:10 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (473) · [AI and ML](#remote-ai-and-ml-jobs) (201) · [Data](#remote-data-jobs) (135) · [Security](#remote-security-jobs) (99) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (50) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (473) · [AI and ML](#remote-ai-and-ml-jobs) (201) · [Data](#remote-data-jobs) (134) · [Security](#remote-security-jobs) (99) · [Product and design](#remote-product-and-design-jobs) (202) · [Hardware](#remote-hardware-jobs) (50) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -835,7 +835,6 @@
 | **Jane Technologies** | Analytics Engineer | Santa Cruz, CA |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/spt4ywdpc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/spt4ywdpc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Aya Healthcare Inc.** | Principal Data Engineer | Remote (US) | \$200K to \$245K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sq5bl1ikj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq5bl1ikj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Truveta** | Real World Data Analyst | Seattle, WA | \$110K to \$160K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sq6wjoww9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq6wjoww9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Oscilar** | Sr. Data Analyst - Fraud/AML | Remote (US) |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/snq3m3cos/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snq3m3cos/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1151,8 +1150,6 @@
 | **TeamSnap** | Product Designer, Scheduling | Remote (US) | from \$120K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sos0xde38/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sos0xde38/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **RVO Health** | Product Manager, Client Services | Remote (US) | \$80K to \$100K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sput28eso/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sput28eso/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Fivetran** | Senior Product Manager, Orchestration | Oakland, CA | \$212K to \$266K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/spuu6tu76/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/spuu6tu76/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Experian** | Senior Product Manager, Strategic Integrations | Remote (US) |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/spp8k18rc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/spp8k18rc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Marqeta** | Group Product Manager - Core Products | CA | \$175K to \$257K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sq6rwnyv1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq6rwnyv1/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
