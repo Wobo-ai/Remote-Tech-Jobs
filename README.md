@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,151 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 5:10 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,149 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 12:50 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (470) · [AI and ML](#remote-ai-and-ml-jobs) (198) · [Data](#remote-data-jobs) (134) · [Security](#remote-security-jobs) (98) · [Product and design](#remote-product-and-design-jobs) (201) · [Hardware](#remote-hardware-jobs) (50) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (470) · [AI and ML](#remote-ai-and-ml-jobs) (197) · [Data](#remote-data-jobs) (133) · [Security](#remote-security-jobs) (98) · [Product and design](#remote-product-and-design-jobs) (201) · [Hardware](#remote-hardware-jobs) (50) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -684,7 +684,6 @@
 | **International Rescue Committee** | AI Adoption Lead, CRRD | Amman |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/swp4hn3ek/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/swp4hn3ek/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Harris Computer** | Senior Software Engineer, Applied AI | Tennessee, IL | \$90K to \$135K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ssne4ntg0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ssne4ntg0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **BILL** | Senior Data & AI Automation Specialist | Remote (US) | \$127K to \$152K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sq750g2a6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq750g2a6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Senior Staff Software Engineer, Frontend - AI Native | Remote (US) | \$232K to \$290K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sq7513y3k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq7513y3k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **15Five** | Senior AI Platform Engineer | Remote (US) |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sp6ipxfks/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sp6ipxfks/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Airbnb** | Senior Machine Learning Engineer, Assistance Foundations | Remote (US) | \$196K to \$227K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sqbabt7i5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sqbabt7i5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Smartsheet** | Software Engineer II, AI Experience (Remote Eligible) | Remote (US) | \$125K to \$175K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sq8byv4r1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq8byv4r1/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -828,7 +827,6 @@
 | **Terac** | Enterprise Data Architects: Interview on Analytics Platforms | Remote (US) | \$140/hr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/snq6chpme/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snq6chpme/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Jane Technologies** | Analytics Engineer | Santa Cruz, CA |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/spt4ywdpc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/spt4ywdpc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Aya Healthcare Inc.** | Principal Data Engineer | Remote (US) | \$200K to \$245K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sq5bl1ikj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq5bl1ikj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Truveta** | Real World Data Analyst | Seattle, WA | \$110K to \$160K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sq6wjoww9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq6wjoww9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
