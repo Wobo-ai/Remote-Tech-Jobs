@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,110 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 8, 2026, 4:33 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,107 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 8, 2026, 4:33 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (451) · [AI and ML](#remote-ai-and-ml-jobs) (192) · [Data](#remote-data-jobs) (130) · [Security](#remote-security-jobs) (99) · [Product and design](#remote-product-and-design-jobs) (193) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (449) · [AI and ML](#remote-ai-and-ml-jobs) (191) · [Data](#remote-data-jobs) (130) · [Security](#remote-security-jobs) (99) · [Product and design](#remote-product-and-design-jobs) (193) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -462,8 +462,6 @@
 | **Veeva Systems** | Software Engineer in Test | Pleasanton, CA | \$75K to \$150K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tly5rlqo2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tly5rlqo2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Intelerad** | Site Reliability Specialist II (Linux / AWS / Monitoring) | Remote (US) | \$83K to \$110K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/survh4hhy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/survh4hhy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Redox** | Senior Solutions Engineer | Remote (US) |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tuxl3wnfp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tuxl3wnfp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Protege** | Staff Software Engineer, Transformations | Remote (US) |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ssn9s4nbw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ssn9s4nbw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Founding Platform Engineer | Remote (US) |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ssn9r0pdm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ssn9r0pdm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -662,7 +660,6 @@
 | **BILL** | Senior Staff Software Engineer, Web Platform - AI Native | Remote (US) | \$232K to \$290K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sv58tyzgb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sv58tyzgb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Exadel Inc** | Senior Product Manager (AI for Sourcing) | Remote (US) | \$70 to \$80/hr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sv549fwpf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sv549fwpf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Reflow** | Senior AI Engineer | CA |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/sv4bl079j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sv4bl079j/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Wpromote** | Director, AI Solutions | Remote (US) | \$135K to \$185K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/stp9g7dlv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/stp9g7dlv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
