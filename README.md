@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,073 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 8, 2026, 3:52 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,071 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 8, 2026, 3:52 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (436) · [AI and ML](#remote-ai-and-ml-jobs) (187) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (98) · [Product and design](#remote-product-and-design-jobs) (181) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (436) · [AI and ML](#remote-ai-and-ml-jobs) (186) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (98) · [Product and design](#remote-product-and-design-jobs) (180) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -495,8 +495,7 @@
 | **Pinnacle Group** | Manager, Enterprise AI Strategy & Transformation | Remote (US) |  | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uisk8wtyq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uisk8wtyq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Genesys** | Sales AI Transformation Director | Remote (US) | \$156K to \$274K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ufk5p7b5z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ufk5p7b5z/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cerence AI** | Senior Business Developer – Robotics & Voice AI | Remote (US) | \$119K to \$191K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uftfzj29v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uftfzj29v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Centene** | Senior AI Context Data Analyst | Remote (US) | \$87K to \$161K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uhe85qqb4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uhe85qqb4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Lead AI Context Data Analyst | Remote (US) | \$103K to \$191K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uhe84siux/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uhe84siux/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
+| **Centene** | Lead AI Context Data Analyst | Remote (US) | \$103K to \$191K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uhe84siux/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uhe84siux/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **MCA Connect** | Microsoft Data & AI Senior Consultant | Remote (US) |  | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/udvahkvqc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/udvahkvqc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Clera** | Research Engineer, AI Evals | Palo Alto, CA | \$180K to \$350K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ubbebmi29/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ubbebmi29/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Clera** | Founding AI/ML Engineer 🎓 | San Jose, CA | \$200K to \$400K/yr | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u6w6m1n11/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u6w6m1n11/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -1074,7 +1073,6 @@
 | **Fortive** | Product Owner | Remote (US) |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/su42vpm9q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/su42vpm9q/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Framework** | Senior Hardware Product Manager | Remote (US) |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ssyw8yzrw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ssyw8yzrw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Routeware, Inc** | Product Manager | Remote (US) |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ssytqr4kg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ssytqr4kg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Jeeves** | Senior Product Manager - Credit | Remote (US) |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/svauvnggs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/svauvnggs/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
