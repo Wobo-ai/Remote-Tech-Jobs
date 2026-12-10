@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,162 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:25 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,161 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:25 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (477) · [AI and ML](#remote-ai-and-ml-jobs) (204) · [Data](#remote-data-jobs) (148) · [Security](#remote-security-jobs) (104) · [Product and design](#remote-product-and-design-jobs) (185) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (477) · [AI and ML](#remote-ai-and-ml-jobs) (204) · [Data](#remote-data-jobs) (148) · [Security](#remote-security-jobs) (104) · [Product and design](#remote-product-and-design-jobs) (184) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1158,7 +1158,6 @@
 | **Branch Financial, LLC** | Insurance Product Manager | Columbus, OH |  | Nov&nbsp;27 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/t7dhsxw0n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t7dhsxw0n/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Keywords Studios** | Senior UI/ UX Artist Freelance Talent Pool (2027 Opportunities) | Remote (US) |  | Nov&nbsp;27 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/t3bjdcujc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t3bjdcujc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Hopper** | Growth Product Manager, HTS Media | New York City, NY |  | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/t1ydpfq2w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t1ydpfq2w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Smile Digital Health** | Senior Product Manager - Remote US | Remote (US) |  | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tu5t3l1p8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tu5t3l1p8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
