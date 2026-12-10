@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,123 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 9, 2026, 4:43 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,122 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 9, 2026, 4:43 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (455) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (136) · [Security](#remote-security-jobs) (108) · [Product and design](#remote-product-and-design-jobs) (185) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (455) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (135) · [Security](#remote-security-jobs) (108) · [Product and design](#remote-product-and-design-jobs) (185) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -705,7 +705,6 @@
 | **USAA** | Data Scientist III (Entry Level) - Pricing & Product Analytics | San Antonio, TX | \$70K to \$134K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/umlah41zu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/umlah41zu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Leidos** | Data Engineer | Remote (US) | from \$106K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uizusuuzn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uizusuuzn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Evolent** | Director, Operational Reporting & Analytics | Remote (US) | \$140K to \$145K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uks2r8g1w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uks2r8g1w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Cushman & Wakefield** | Sr. BI & Analytics Analyst | Remote (US) | \$98K to \$115K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ulo6o8r0m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ulo6o8r0m/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Chemours** | Data Visualization Analyst Spring Intern | Remote (US) |  | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ukrm7qasd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukrm7qasd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Baker Tilly** | Data Engineering & Solutions Senior Consultant | Remote (US) | \$98K to \$158K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uiud2c1jl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uiud2c1jl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Accenture** | ^Data Engineering Team Lead - 6651067 | Houston, TX | \$52 to \$62/hr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/unjajm1i8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unjajm1i8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
