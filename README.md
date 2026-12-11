@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,227 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,226 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (495) · [AI and ML](#remote-ai-and-ml-jobs) (212) · [Data](#remote-data-jobs) (166) · [Security](#remote-security-jobs) (111) · [Product and design](#remote-product-and-design-jobs) (198) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (495) · [AI and ML](#remote-ai-and-ml-jobs) (211) · [Data](#remote-data-jobs) (166) · [Security](#remote-security-jobs) (111) · [Product and design](#remote-product-and-design-jobs) (198) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -527,7 +527,6 @@
 | **Mindrift** | Video Doorbell Owner - Freelance AI Data Contributor | Little Rock, AR +33 |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/urvje469i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/urvje469i/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Homeowner with an Outdoor Camera - Freelance AI Data Contributor | AK +33 |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/urvg181xc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/urvg181xc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Arlo Camera Owner - Freelance AI Data Contributor | Anchorage, AK +30 |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/urvdz9ddv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/urvdz9ddv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Worldwide Clinical Trials** | AI Business Partner, AI Evaluation & Value Realization | Sacramento, CA | \$101K to \$201K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/utd6os3fe/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utd6os3fe/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Leidos** | AWS AI Architect/Engineer | Remote (US) | \$135K to \$244K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/utu3gmpn0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utu3gmpn0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Iron Mountain** | Machine Learning Engineer | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ute0iejo5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ute0iejo5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Intermountain Health** | AI/ML Engineer 1 | Salt Lake City, UT | \$44 to \$70/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ut7padxkl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ut7padxkl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
