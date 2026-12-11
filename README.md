@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,228 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,227 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (496) · [AI and ML](#remote-ai-and-ml-jobs) (212) · [Data](#remote-data-jobs) (166) · [Security](#remote-security-jobs) (111) · [Product and design](#remote-product-and-design-jobs) (198) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (495) · [AI and ML](#remote-ai-and-ml-jobs) (212) · [Data](#remote-data-jobs) (166) · [Security](#remote-security-jobs) (111) · [Product and design](#remote-product-and-design-jobs) (198) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -140,7 +140,6 @@
 | **Pinterest** | Sr. Software Engineer, Big Data, tvScientific | San Francisco, CA | \$183K to \$320K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ukgkqf1l6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukgkqf1l6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Flipturn** | Senior Software Engineer, Full-Stack | Remote (US) | \$190K to \$230K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ul0wkmegw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ul0wkmegw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Boomi** | Presales Solutions Engineer | Remote (US) | \$140K to \$175K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/unvx39aun/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unvx39aun/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Golden Pet Brands** | Senior Cloud Engineer | Burbank, CA | \$112K to \$140K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ul0dk6b1p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ul0dk6b1p/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Pivotal Health** | Senior DevOps Engineer | New York City, NY |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/unksd538n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unksd538n/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Clera** | Senior Solutions Engineer | Chicago, IL | \$140K to \$180K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uld987skv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uld987skv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Texas Sports Academy** | VR Game Developer | Remote (US) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uir0s3sbl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uir0s3sbl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
