@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,274 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 4:59 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,273 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 4:59 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (514) · [AI and ML](#remote-ai-and-ml-jobs) (223) · [Data](#remote-data-jobs) (175) · [Security](#remote-security-jobs) (115) · [Product and design](#remote-product-and-design-jobs) (201) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (513) · [AI and ML](#remote-ai-and-ml-jobs) (223) · [Data](#remote-data-jobs) (175) · [Security](#remote-security-jobs) (115) · [Product and design](#remote-product-and-design-jobs) (201) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -26,7 +26,6 @@
 | **Akamai** | Software Engineer II | Cambridge, MA | \$95K to \$171K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uttomnwrh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uttomnwrh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Senior Network Infrastructure Engineer | Cambridge, MA | \$105K to \$190K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uttolkokf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uttolkokf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Worldscape** | AFSIM Software Engineer, Forward Deployed | Redmond, WA |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvkkjbcg3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvkkjbcg3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **ESO** | DevOps Engineer Team Lead | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvkoed5es/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvkoed5es/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ALTEN Technology USA** | Systems Engineer | Westminster, CO | \$110K to \$170K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uuysy8euz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uuysy8euz/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Weave** | Staff Platform Engineer - Data Infrastructure | Lehi, UT |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/utj41tnc8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utj41tnc8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Tombras** | Senior Braze Developer (REQ 284) | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ut6lka2yb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ut6lka2yb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
