@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,319 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 12, 2026, 2:50 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,318 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 12, 2026, 2:50 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (524) · [AI and ML](#remote-ai-and-ml-jobs) (234) · [Data](#remote-data-jobs) (184) · [Security](#remote-security-jobs) (119) · [Product and design](#remote-product-and-design-jobs) (206) · [Hardware](#remote-hardware-jobs) (52) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (524) · [AI and ML](#remote-ai-and-ml-jobs) (234) · [Data](#remote-data-jobs) (184) · [Security](#remote-security-jobs) (119) · [Product and design](#remote-product-and-design-jobs) (205) · [Hardware](#remote-hardware-jobs) (52) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1307,7 +1307,6 @@
 | ↳ | Technical Product Manager - ANSI MV Swgr-1 | NC |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ti8clmaw8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ti8clmaw8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Technical Product Manager - GC Outdoor Breakers | NC |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ti8cckf9r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ti8cckf9r/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Technical Product Manager - GC Instrument Transformers & Sensors | NC |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ti8caqlb6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ti8caqlb6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **voize** | Founding Product Manager - US Remote | New York City, NY | \$170K to \$200K/yr | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tar32tuzy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tar32tuzy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
