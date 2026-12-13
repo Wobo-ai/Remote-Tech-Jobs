@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,375 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 12, 2026, 4:16 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,374 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 12:50 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (541) · [AI and ML](#remote-ai-and-ml-jobs) (241) · [Data](#remote-data-jobs) (200) · [Security](#remote-security-jobs) (121) · [Product and design](#remote-product-and-design-jobs) (217) · [Hardware](#remote-hardware-jobs) (55) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (540) · [AI and ML](#remote-ai-and-ml-jobs) (241) · [Data](#remote-data-jobs) (200) · [Security](#remote-security-jobs) (121) · [Product and design](#remote-product-and-design-jobs) (217) · [Hardware](#remote-hardware-jobs) (55) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -51,7 +51,6 @@
 | ↳ | Senior Amazon Connect Developer | All Cities |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v0g5jbpai/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v0g5jbpai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Datafold** | Forward Deployed Engineer - US & Canada | Remote (US) | \$200K to \$250K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v1bewmt08/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1bewmt08/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **BriteCore** | Senior Director of Forward Deployed Engineering | San Mateo, CA |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v1c8jahpw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1c8jahpw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **BuiltIn Integration Sandbox** | IT Infrastructure Engineer - Job 21 12/11/2026, 4:06:05 AM | Remote (US) | \$65K to \$85K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v0g6nw171/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v0g6nw171/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Pinterest** | Staff Systems Engineer, People Data | San Francisco, CA | \$159K to \$327K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v0kwgotzb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v0kwgotzb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **University of Miami** | Sr. Applications Software Developer- Salesforce | Coral Gables, FL |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v183sr153/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v183sr153/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Trend Micro** | VP, Solutions Engineering-US | Dallas, TX |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v4a6ybswg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v4a6ybswg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
