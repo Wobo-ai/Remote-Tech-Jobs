@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,380 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 3:25 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,379 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 3:25 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (543) · [AI and ML](#remote-ai-and-ml-jobs) (240) · [Data](#remote-data-jobs) (202) · [Security](#remote-security-jobs) (122) · [Product and design](#remote-product-and-design-jobs) (218) · [Hardware](#remote-hardware-jobs) (55) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (543) · [AI and ML](#remote-ai-and-ml-jobs) (239) · [Data](#remote-data-jobs) (202) · [Security](#remote-security-jobs) (122) · [Product and design](#remote-product-and-design-jobs) (218) · [Hardware](#remote-hardware-jobs) (55) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -802,7 +802,6 @@
 | **Cerence AI** | Senior Application Developer – Industrial Voice AI & Edge Applications | Remote (US) | \$108K to \$173K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tlr5ue8pq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlr5ue8pq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Principal/Senior AI Engineer - Audio AI for Humanoid Robotics | Remote (US) |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tlr5trhel/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlr5trhel/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ASML** | Internship: AI & Computational Science– Virtual Source 🎓 | San Diego, CA |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tlpgyftjj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlpgyftjj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **SpaceX** | AI Deployment Manager, Scale | Remote (US) | \$165K to \$200K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tgxodzivi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgxodzivi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
