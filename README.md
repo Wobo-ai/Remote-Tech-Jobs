@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,377 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 12, 2026, 4:16 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,375 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 12, 2026, 4:16 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (541) · [AI and ML](#remote-ai-and-ml-jobs) (241) · [Data](#remote-data-jobs) (201) · [Security](#remote-security-jobs) (122) · [Product and design](#remote-product-and-design-jobs) (217) · [Hardware](#remote-hardware-jobs) (55) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (541) · [AI and ML](#remote-ai-and-ml-jobs) (241) · [Data](#remote-data-jobs) (200) · [Security](#remote-security-jobs) (121) · [Product and design](#remote-product-and-design-jobs) (217) · [Hardware](#remote-hardware-jobs) (55) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1009,7 +1009,6 @@
 | **CVS Health** | Product Manager, Person Data Platform | Remote (US) | \$93K to \$185K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u6q6ril5d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u6q6ril5d/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cisco** | Business Intelligence Manager | San Jose, CA | \$173K to \$232K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tic1m6la2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tic1m6la2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Centene** | Data Analyst III Power BI, Snowflake | Remote (US) | \$70K to \$126K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ticbd6o0l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ticbd6o0l/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **C.H. Robinson** | Business Intelligence Developer | Eden Prairie, MN | \$77K to \$122K/yr | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/teuxv6iro/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/teuxv6iro/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1138,7 +1137,6 @@
 | **Cambium Learning** | Senior Implementation Security Engineer | Remote (US) |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tncewy4d4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tncewy4d4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **NBCUniversal** | Sr Cyber Event Analyst (Shift: Thursday to Monday \| 8:45 AM EST to 5 PM EST) | NY | \$90K to \$120K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tgg37qa6g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgg37qa6g/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Sr Cyber Event Analyst (Shift: Thursday to Monday \| 1:45 PM PDT to 10 PM PDT) | NY | \$95K to \$120K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tgg38lchg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgg38lchg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **NVIDIA** | Senior Security Engineer | CA | \$158K to \$299K/yr | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/th44la9re/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/th44la9re/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
