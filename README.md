@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,384 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 1:49 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,383 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 2:49 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (545) · [AI and ML](#remote-ai-and-ml-jobs) (240) · [Data](#remote-data-jobs) (202) · [Security](#remote-security-jobs) (124) · [Product and design](#remote-product-and-design-jobs) (218) · [Hardware](#remote-hardware-jobs) (55) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (544) · [AI and ML](#remote-ai-and-ml-jobs) (240) · [Data](#remote-data-jobs) (202) · [Security](#remote-security-jobs) (124) · [Product and design](#remote-product-and-design-jobs) (218) · [Hardware](#remote-hardware-jobs) (55) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -367,7 +367,6 @@
 | **SHI International Corp.** | Software Engineer | TX | \$80K to \$125K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u3wmyi4j6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3wmyi4j6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Nelnet** | Full Stack Software Engineer II - C#, .NET, Angular | Remote (US) | \$100K to \$120K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4o6nfmx8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4o6nfmx8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Midland States Bank** | Senior Solutions Engineer - Salesforce | Remote (US) | \$90K to \$130K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4o96ummi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4o96ummi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Jabil** | NPI Hardware Systems Engineering Manager | Remote (US) | \$116K to \$208K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u3c9m4l2v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3c9m4l2v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ICF** | Senior SAS Programmer/Data Manager (Remote) | Reston, VA | \$90K to \$152K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u3e8tvryv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3e8tvryv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Hewlett Packard Enterprise** | Principal Presales, Systems Engineer | Houston, TX | \$179K to \$420K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u39yx4ncb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u39yx4ncb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Hagerty** | Software Engineer | Remote (US) |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u31byoqhb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u31byoqhb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
