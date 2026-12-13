@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,383 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 2:49 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,380 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 3:25 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (544) · [AI and ML](#remote-ai-and-ml-jobs) (240) · [Data](#remote-data-jobs) (202) · [Security](#remote-security-jobs) (124) · [Product and design](#remote-product-and-design-jobs) (218) · [Hardware](#remote-hardware-jobs) (55) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (543) · [AI and ML](#remote-ai-and-ml-jobs) (240) · [Data](#remote-data-jobs) (202) · [Security](#remote-security-jobs) (122) · [Product and design](#remote-product-and-design-jobs) (218) · [Hardware](#remote-hardware-jobs) (55) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -371,7 +371,6 @@
 | **Hewlett Packard Enterprise** | Principal Presales, Systems Engineer | Houston, TX | \$179K to \$420K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u39yx4ncb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u39yx4ncb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Hagerty** | Software Engineer | Remote (US) |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u31byoqhb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u31byoqhb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GDIT** | Senior SharePoint Developer | Bossier City, LA | \$98K to \$115K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1q7e5zag/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1q7e5zag/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Software Developer – Enterprise Microservices and API Systems | Any Location | \$73K to \$99K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1q75zoj7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1q75zoj7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Empower** | Senior Site Reliability Engineer | Remote (US) | \$108K to \$152K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4l66x66k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4l66x66k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Senior Full Stack Software Engineer - Java, React, AWS | Remote (US) | \$108K to \$152K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4l65dkrh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4l65dkrh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Senior Manager Software Engineering | Remote (US) | \$128K to \$186K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4l60brdf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4l60brdf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -1142,8 +1141,6 @@
 | **Republic Services, Inc.** | DLP Security Analyst | Remote (US) |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ticnsw8r5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ticnsw8r5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Penn State University** | Cloud Security Engineer <kbd>clearance</kbd> | San Diego, CA | \$138K to \$261K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tiafebbva/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tiafebbva/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cambium Learning** | Senior Implementation Security Engineer | Remote (US) |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tncewy4d4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tncewy4d4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **NBCUniversal** | Sr Cyber Event Analyst (Shift: Thursday to Monday \| 8:45 AM EST to 5 PM EST) | NY | \$90K to \$120K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tgg37qa6g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgg37qa6g/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Sr Cyber Event Analyst (Shift: Thursday to Monday \| 1:45 PM PDT to 10 PM PDT) | NY | \$95K to \$120K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tgg38lchg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgg38lchg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
