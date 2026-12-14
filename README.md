@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,323 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 12:50 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,326 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 1:47 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (527) · [AI and ML](#remote-ai-and-ml-jobs) (232) · [Data](#remote-data-jobs) (190) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (53) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (528) · [AI and ML](#remote-ai-and-ml-jobs) (232) · [Data](#remote-data-jobs) (192) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (53) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Carhartt** | Sr. Software Engineer | Dearborn, MI |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v9wvmvzdd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v9wvmvzdd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Pavago** | Senior Full Stack Software Engineer | Remote (US) |  | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v600ti7xx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v600ti7xx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SAIC** | Software Testing Senior (CPAC VAPARS) | TX |  | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v44xpesmn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v44xpesmn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Software Testing Senior (CPAC) | TX |  | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v44xoi727/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v44xoi727/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -786,6 +787,8 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Citizens** | Principal Data Engineer | Johnston, RI | \$200K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v9ulq9r7o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v9ulq9r7o/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
+| **Inova** | Analytics Implementation Lead | Falls Church, VA |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v9t7463r7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v9t7463r7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **PEMCO** | Manager, Product Analytics | Seattle, WA | \$129K to \$215K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v4sku7p1w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v4sku7p1w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CRS** | IT Analyst I, Business Intelligence and Data Platform Analyst | Global | \$74K to \$88K/yr | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v4huq9nzd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v4huq9nzd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Clarkston Consulting** | Data Visualization (Power BI) Senior Consultant | Austin, TX |  | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v39xn3lck/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v39xn3lck/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
