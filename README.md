@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,306 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:49 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,303 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:49 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (514) · [AI and ML](#remote-ai-and-ml-jobs) (234) · [Data](#remote-data-jobs) (179) · [Security](#remote-security-jobs) (114) · [Product and design](#remote-product-and-design-jobs) (208) · [Hardware](#remote-hardware-jobs) (57) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (513) · [AI and ML](#remote-ai-and-ml-jobs) (233) · [Data](#remote-data-jobs) (178) · [Security](#remote-security-jobs) (114) · [Product and design](#remote-product-and-design-jobs) (208) · [Hardware](#remote-hardware-jobs) (57) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -526,7 +526,6 @@
 | ↳ | Software Engineer III | Remote (US) |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqz5jvtfw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqz5jvtfw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cisco** | Software Security Lead | NC | \$139K to \$204K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tncjqyowt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tncjqyowt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **C.H. Robinson** | Software Engineering III | Remote (US) | \$103K to \$231K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/toglja2yw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/toglja2yw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **ArmorCode Inc.** | Forward Deployed Engineer (US) | Remote (US) |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tls765w65/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tls765w65/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -767,7 +766,6 @@
 | **Mondelēz International** | CDO AI Security Lead | Remote (US) | \$122K to \$168K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tn4lkzfk1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tn4lkzfk1/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | Computer Vision AI Engineer <kbd>clearance</kbd> | Colorado Springs, CO | \$78K to \$176K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tog2fwvmt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tog2fwvmt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Alteryx** | Director, Product Management (AI) | Remote (US) | \$200K to \$250K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqz5aol7h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqz5aol7h/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **BILL** | Staff Engineer, BE - AI Rewards | Remote (US) | \$209K to \$250K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tlrydwg6g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlrydwg6g/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -953,7 +951,6 @@
 | **MultiCare** | Mgr Revenue Analytics 🎓 | Remote (US) | \$109K to \$156K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tot5u8bpm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tot5u8bpm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | Data Engineer <kbd>clearance</kbd> | Chantilly, VA | \$62K to \$141K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tog2oqogk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tog2oqogk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Allstate** | Data Scientist Associate Manager - Remote | Remote (US) | \$146K to \$190K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/to00k9t51/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/to00k9t51/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **15Five** | Senior Data Scientist | Remote (US) |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tkjcv04k7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkjcv04k7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
