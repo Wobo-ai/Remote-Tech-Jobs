@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,321 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:48 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,319 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:48 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (524) · [AI and ML](#remote-ai-and-ml-jobs) (232) · [Data](#remote-data-jobs) (189) · [Security](#remote-security-jobs) (119) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (53) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (522) · [AI and ML](#remote-ai-and-ml-jobs) (232) · [Data](#remote-data-jobs) (189) · [Security](#remote-security-jobs) (119) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (53) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -535,8 +535,6 @@
 | **Sanity** | Head of Solution Engineering, Presales | San Francisco, CA |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjscqglyl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjscqglyl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **AbbVie** | Senior Site Reliability Engineer | Houston, TX |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tlce9vy8t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlce9vy8t/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Xometry** | Senior Solutions Engineer, Metal Fabrication & Welding | Phoenix, AZ +8 | \$101K to \$150K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tldgc8sxa/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tldgc8sxa/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Horizon3** | Senior Backend Engineer, Attack Engineering | Remote (US) | \$206K to \$243K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uoni0fais/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uoni0fais/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Coupa Software** | VP, Software Engineering, Quality and Developer Experience - 11981 | San Francisco Bay Area, CA |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjo8kfrlp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjo8kfrlp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
