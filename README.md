@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,326 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:48 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,325 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:48 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (528) · [AI and ML](#remote-ai-and-ml-jobs) (232) · [Data](#remote-data-jobs) (190) · [Security](#remote-security-jobs) (119) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (53) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (527) · [AI and ML](#remote-ai-and-ml-jobs) (232) · [Data](#remote-data-jobs) (190) · [Security](#remote-security-jobs) (119) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (53) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -309,7 +309,6 @@
 | **Parsons** | ABAD Senior Systems Engineer\*\*This position is located at Ramstein Air Base, Germany (International Assignment) \*\*NO REMOTE WORK\*\* <kbd>clearance</kbd> | Remote (US) | \$112K to \$196K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uflzf7bj4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uflzf7bj4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **General Motors** | Senior Software Engineer – Transmission | Warren, MI |  | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uiw0ma9sc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uiw0ma9sc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Evolent** | Sr Software Engineer | Remote (US) | \$120K to \$140K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ufkv113v9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ufkv113v9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **CVS Health** | Senior Full Stack Software Development Engineer | WA | \$83K to \$222K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/unismoi1m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unismoi1m/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cisco** | Staff Solutions Engineer FDSE- Splunk (Remote) | New York City, NY | \$266K to \$343K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uhfalqglr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uhfalqglr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CCC Intelligent Solutions Inc.** | Senior Software Engineer | Chicago, IL | \$106K to \$150K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uitwqczla/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uitwqczla/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **C.H. Robinson** | Senior Software Engineer | Eden Prairie, MN | \$132K to \$223K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uitv86wl8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uitv86wl8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
