@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,313 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 5:07 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,310 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 6:33 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (530) · [AI and ML](#remote-ai-and-ml-jobs) (231) · [Data](#remote-data-jobs) (185) · [Security](#remote-security-jobs) (119) · [Product and design](#remote-product-and-design-jobs) (196) · [Hardware](#remote-hardware-jobs) (52) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (528) · [AI and ML](#remote-ai-and-ml-jobs) (230) · [Data](#remote-data-jobs) (185) · [Security](#remote-security-jobs) (119) · [Product and design](#remote-product-and-design-jobs) (196) · [Hardware](#remote-hardware-jobs) (52) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -541,8 +541,6 @@
 | **CDW** | Senior Front-End Engineer | Remote (US) | \$156K to \$241K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tshygvvba/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tshygvvba/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Accenture** | Microsoft Dynamics Integrations Developer 6574847 | New York City, NY | \$60 to \$68/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tweefa0pm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tweefa0pm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Microsoft Dynamics CRM Developer 6574845 | New York City, NY | \$54 to \$57/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tweedwwnc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tweedwwnc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Cologix** | Senior Systems Engineer | Denver, CO |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tr0zmhxww/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tr0zmhxww/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Snowflake** | RVP, Solution Engineering - Southwest | CA |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tp0cprh72/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tp0cprh72/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -780,7 +778,6 @@
 | **Genesys** | Staff User Experience Designer, Conversational AI | NC | \$147K to \$258K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqxkltqfp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqxkltqfp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Fullsteam** | Senior AI Engineer | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tsi3y47z0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsi3y47z0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cerence AI** | Sr. Principal Product Manager, Industrial AI | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twfurf0qn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twfurf0qn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **The Browser Company** | Senior Staff Security Engineer, AI Trust & Safety | Remote (US) | \$225K to \$300K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/toyrouc5j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/toyrouc5j/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
