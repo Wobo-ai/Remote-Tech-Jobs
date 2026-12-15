@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,257 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:49 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,255 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:49 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (495) · [AI and ML](#remote-ai-and-ml-jobs) (224) · [Data](#remote-data-jobs) (171) · [Security](#remote-security-jobs) (111) · [Product and design](#remote-product-and-design-jobs) (200) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (494) · [AI and ML](#remote-ai-and-ml-jobs) (223) · [Data](#remote-data-jobs) (171) · [Security](#remote-security-jobs) (111) · [Product and design](#remote-product-and-design-jobs) (200) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -507,7 +507,6 @@
 | **Riverside Insights** | Staff Software Engineer | Remote (US) | \$175K to \$200K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjg92ik5u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjg92ik5u/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **OpenRouter** | Software Engineer, Provider Ecosystem | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjart3ejv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjart3ejv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Deep Origin** | Senior Scientific Developer 🎓 | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tioawqdem/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tioawqdem/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Voyager Technologies, Inc.** | Systems Engineer – Project Engineer V <kbd>clearance</kbd> | Folsom, CA | \$154K to \$199K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tluhjl00r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tluhjl00r/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -738,7 +737,6 @@
 | ↳ | Creative Professional, AI Expert | Remote (US) | \$80 to \$90/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tkm0i8nch/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkm0i8nch/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | AI Evaluation Specialist, AI Expert | Remote (US) | \$40 to \$75/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tkm02vlkn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkm02vlkn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **exacare ai** | Machine Learning Engineer | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjmdpgdh2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjmdpgdh2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Zscaler** | Staff DevOps Engineer - Platform Engineering (AI Security) | Remote (US) | \$164K to \$205K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tltlqnali/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tltlqnali/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
