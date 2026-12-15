@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,265 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:49 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,263 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 4:49 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (498) · [AI and ML](#remote-ai-and-ml-jobs) (225) · [Data](#remote-data-jobs) (172) · [Security](#remote-security-jobs) (111) · [Product and design](#remote-product-and-design-jobs) (203) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (498) · [AI and ML](#remote-ai-and-ml-jobs) (224) · [Data](#remote-data-jobs) (172) · [Security](#remote-security-jobs) (111) · [Product and design](#remote-product-and-design-jobs) (202) · [Hardware](#remote-hardware-jobs) (56) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -742,7 +742,6 @@
 | ↳ | AI Evaluation Specialist, AI Expert | Remote (US) | \$40 to \$75/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tkm02vlkn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkm02vlkn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **exacare ai** | Machine Learning Engineer | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjmdpgdh2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjmdpgdh2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Zscaler** | Staff DevOps Engineer - Platform Engineering (AI Security) | Remote (US) | \$164K to \$205K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tltlqnali/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tltlqnali/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Vetcove** | AI Integrations Staff Engineer | Remote (US) | \$150K to \$230K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjsi5n4oh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjsi5n4oh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1249,7 +1248,6 @@
 | ↳ | Senior Growth Product Manager, Lab Testing | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjmdd93sa/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjmdd93sa/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Vetcove** | Staff Product Designer | Remote (US) | \$120K to \$210K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjsimvaxh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjsimvaxh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Senior Product Manager | Remote (US) | \$120K to \$190K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjsij10av/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjsij10av/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Associate Product Manager | Remote (US) | \$70K to \$110K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tjsi8c5p9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tjsi8c5p9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
