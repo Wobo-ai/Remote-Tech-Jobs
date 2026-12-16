@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,271 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 6:33 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,270 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 12:49 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (516) · [AI and ML](#remote-ai-and-ml-jobs) (223) · [Data](#remote-data-jobs) (180) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (186) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (516) · [AI and ML](#remote-ai-and-ml-jobs) (222) · [Data](#remote-data-jobs) (180) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (186) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -614,7 +614,6 @@
 | **GE Aerospace** | Senior Director - Manufacturing AI Leader | Remote (US) | \$223K to \$270K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uyvv6ulcw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyvv6ulcw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CVS Health** | Senior AI/ML Software Engineer | Irving, TX | \$93K to \$185K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v7wjkqzyu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v7wjkqzyu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Centene** | Manager, Machine Learning | Remote (US) | \$122K to \$225K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uyfmgtgxd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyfmgtgxd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **BlueCross BlueShield of Tennessee** | Senior AI Workflow Engineer | TN |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v4aa7as8i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v4aa7as8i/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Aledade, Inc.** | Senior Security Engineer I - AI | Washington, DC |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uwg9t5ybf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uwg9t5ybf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Allianthcm** | Senior Product Manager, Member Experience AI | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/utzs98ojt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utzs98ojt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Dell** | Senior Project Manager - AI Infrastructure Deployment | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/utyinotfy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utyinotfy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
