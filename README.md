@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,274 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 6:33 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,273 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 6:33 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (517) · [AI and ML](#remote-ai-and-ml-jobs) (223) · [Data](#remote-data-jobs) (179) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (50) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (517) · [AI and ML](#remote-ai-and-ml-jobs) (223) · [Data](#remote-data-jobs) (179) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1321,7 +1321,6 @@
 | ↳ | Principal Substation Protection and Controls Engineer | Walled Lake, MI | \$131K to \$237K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tyyas3bse/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tyyas3bse/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Jabil** | Principal Mechanical Integration Engineer – DCI Pipes, Frames and Structures (REMOTE) | Austin, TX | \$132K to \$238K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u3cb4u9mc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3cb4u9mc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **AHEAD** | Business Process Engineer | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tr7bxd3hd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tr7bxd3hd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Shield** | Senior Engineer, Propulsion Design - BlueSky (R6407) | San Diego, CA |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tsr7w5vk9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsr7w5vk9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
