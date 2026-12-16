@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,338 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 7:10 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,334 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 7:10 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (533) · [AI and ML](#remote-ai-and-ml-jobs) (233) · [Data](#remote-data-jobs) (182) · [Security](#remote-security-jobs) (128) · [Product and design](#remote-product-and-design-jobs) (210) · [Hardware](#remote-hardware-jobs) (52) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (532) · [AI and ML](#remote-ai-and-ml-jobs) (233) · [Data](#remote-data-jobs) (182) · [Security](#remote-security-jobs) (128) · [Product and design](#remote-product-and-design-jobs) (208) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -545,7 +545,6 @@
 | **Weekday AI** | Game Developers | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqv9uly6c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqv9uly6c/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Game Developer | Remote (US) | \$94/hr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqv9ttbde/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqv9ttbde/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Boomi** | Senior ServiceNow Developer 🎓 | Remote (US) | \$120K to \$150K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tu0px7hu2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tu0px7hu2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **National Information Solutions Cooperative (NISC)** | Senior C#/.NET Developer | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tvvhah26s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tvvhah26s/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1325,8 +1324,6 @@
 | **Onebrief** | Senior Product Manager | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tu64dylv2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tu64dylv2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Khan Academy** | Senior Product Manager, Khan Kids (12 month contract, 40 hours/week, \$69/hour) | San Mateo, CA | \$69/hr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twi4fsu92/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twi4fsu92/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Redox** | Senior Product Manager II, Platform | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u52augini/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u52augini/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Tactacam** | E-Commerce Product Manager, DEFEND | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tr1u1bqgr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tr1u1bqgr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Zone & Co** | Product Manager, ZoneProcure | Remote (US) | \$140K to \$180K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tr1c6xoke/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tr1c6xoke/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1385,7 +1382,6 @@
 | **Leidos** | Designer – Instrument, Controls, and Electrical (ICE) | Remote (US) | \$87K to \$157K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tyybqulm0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tyybqulm0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Principal Substation Protection and Controls Engineer | Walled Lake, MI | \$131K to \$237K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tyyas3bse/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tyyas3bse/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Jabil** | Principal Mechanical Integration Engineer – DCI Pipes, Frames and Structures (REMOTE) | Austin, TX | \$132K to \$238K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u3cb4u9mc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3cb4u9mc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **AHEAD** | Business Process Engineer | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tr7bxd3hd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tr7bxd3hd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
