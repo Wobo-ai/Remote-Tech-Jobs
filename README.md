@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,334 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 7:10 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,332 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 7:10 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (532) · [AI and ML](#remote-ai-and-ml-jobs) (233) · [Data](#remote-data-jobs) (182) · [Security](#remote-security-jobs) (128) · [Product and design](#remote-product-and-design-jobs) (208) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (531) · [AI and ML](#remote-ai-and-ml-jobs) (233) · [Data](#remote-data-jobs) (182) · [Security](#remote-security-jobs) (127) · [Product and design](#remote-product-and-design-jobs) (208) · [Hardware](#remote-hardware-jobs) (51) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -544,7 +544,6 @@
 | **Horizon3** | Backend Engineer | Remote (US) | \$170K to \$200K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tv3dtpyf5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tv3dtpyf5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Weekday AI** | Game Developers | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqv9uly6c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqv9uly6c/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Game Developer | Remote (US) | \$94/hr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqv9ttbde/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqv9ttbde/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Boomi** | Senior ServiceNow Developer 🎓 | Remote (US) | \$120K to \$150K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tu0px7hu2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tu0px7hu2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1108,7 +1107,6 @@
 | **Booz Allen** | Cyber Systems Engineer <kbd>clearance</kbd> | Chantilly, VA | \$99K to \$225K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tz5wo150p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tz5wo150p/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Edmentum** | Senior Information Security Engineer | Bloomington, MN | \$130K to \$145K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tvv3szhkj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tvv3szhkj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Inca Digital, Inc.** | Security Engineer | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqz8sslst/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqz8sslst/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **MEMX** | Information Security Engineer | Remote (US) | \$125K to \$175K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tr00qxtm0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tr00qxtm0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
