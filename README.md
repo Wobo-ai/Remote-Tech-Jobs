@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,273 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 6:33 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,274 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 6:33 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (517) · [AI and ML](#remote-ai-and-ml-jobs) (223) · [Data](#remote-data-jobs) (179) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (517) · [AI and ML](#remote-ai-and-ml-jobs) (223) · [Data](#remote-data-jobs) (180) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -767,6 +767,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Motive** | Senior Data Engineer | Remote (US) | \$150K to \$200K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vka0d2vqb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vka0d2vqb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ascension** | Pharmacy Analytics Intern | Saint Louis, MI |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vjjg1ra91/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vjjg1ra91/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Sherwin-Williams** | Senior Data Engineer | Cleveland, OH |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vivguotk5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vivguotk5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Pavago** | Data Engineer | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vgdtrr3vp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vgdtrr3vp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
