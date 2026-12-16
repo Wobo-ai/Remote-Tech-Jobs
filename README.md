@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,342 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 7:10 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,338 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 7:10 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (535) · [AI and ML](#remote-ai-and-ml-jobs) (234) · [Data](#remote-data-jobs) (183) · [Security](#remote-security-jobs) (128) · [Product and design](#remote-product-and-design-jobs) (210) · [Hardware](#remote-hardware-jobs) (52) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (533) · [AI and ML](#remote-ai-and-ml-jobs) (233) · [Data](#remote-data-jobs) (182) · [Security](#remote-security-jobs) (128) · [Product and design](#remote-product-and-design-jobs) (210) · [Hardware](#remote-hardware-jobs) (52) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -95,7 +95,6 @@
 | **Cisco** | Senior Solutions Engineer – Global Enterprise – New England | Boston, MA | \$219K to \$286K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/viplhq4zd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/viplhq4zd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Solutions Engineer | Appleton, WI +1 | \$209K to \$275K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/viplgdm24/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/viplgdm24/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CCC Intelligent Solutions Inc.** | Senior Cloud Engineer - Azure | Chicago, IL | \$106K to \$170K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vmxiw7ogk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmxiw7ogk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **CAI** | Senior Software Engineer (Digital) – Chat Platform | PA | \$70 to \$76/hr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkh3lxqf8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkh3lxqf8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | Quantum Software Developer, Junior <kbd>clearance</kbd> | Washington, DC | \$69K to \$158K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vitbmnega/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vitbmnega/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Arkansas Blue Cross and Blue Shield** | Developer | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkbm9rt58/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkbm9rt58/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Alkami Technology** | Staff Software Engineer (MANTL) | Remote (US) | \$142K to \$178K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vmwon3wqi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmwon3wqi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -547,7 +546,6 @@
 | ↳ | Game Developer | Remote (US) | \$94/hr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqv9ttbde/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqv9ttbde/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Boomi** | Senior ServiceNow Developer 🎓 | Remote (US) | \$120K to \$150K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tu0px7hu2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tu0px7hu2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **National Information Solutions Cooperative (NISC)** | Senior C#/.NET Developer | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tvvhah26s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tvvhah26s/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **InCharge Energy** | Director, Electrical Infrastructure Engineering | Remote (US) | \$170K to \$190K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tvv87dy17/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tvv87dy17/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -788,7 +786,6 @@
 | **Libra Solutions** | Software Engineer, AI-Native | Nashville, TN |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqvghbtef/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqvghbtef/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Weekday AI** | Product Manager, Enterprise AI | Remote (US) | \$140K to \$220K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqvateswl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqvateswl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Electrical Engineering Writer, AI Expert | Remote (US) | \$80/hr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqv99bekk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqv99bekk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Nebius** | Manager, ML Solutions Architecture - Token Factory | Remote (US) | \$228K to \$285K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqxkior39/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqxkior39/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -978,7 +975,6 @@
 | **Guidehealth** | Senior Data Analyst | Boston, MA | \$90K to \$100K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tvknlkbdd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tvknlkbdd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Air** | Senior Data Platform Engineer | Pittsburgh, PA |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twj86goaf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twj86goaf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Inca Digital, Inc.** | Advanced Analytics Crypto Expert - Tampa, FL | Tampa, FL |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twfuyv272/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twfuyv272/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Robots and Pencils** | Data Engineer | Remote (US) | \$100K to \$130K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqzyjrzai/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqzyjrzai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
