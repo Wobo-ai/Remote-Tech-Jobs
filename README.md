@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,338 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 3:52 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,332 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 3:52 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (542) · [AI and ML](#remote-ai-and-ml-jobs) (235) · [Data](#remote-data-jobs) (182) · [Security](#remote-security-jobs) (120) · [Product and design](#remote-product-and-design-jobs) (209) · [Hardware](#remote-hardware-jobs) (50) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (540) · [AI and ML](#remote-ai-and-ml-jobs) (233) · [Data](#remote-data-jobs) (182) · [Security](#remote-security-jobs) (120) · [Product and design](#remote-product-and-design-jobs) (207) · [Hardware](#remote-hardware-jobs) (50) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -553,8 +553,6 @@
 | **Arch Insurance Group Inc.** | Infrastructure Cloud Engineer (Local Remote) - NJ or CT | Farmington, CT | \$125K to \$155K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ty2o8wy8r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ty2o8wy8r/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Alteryx** | Director, Americas Solutions Engineering | Remote (US) | \$285K to \$312K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twfob5bxa/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twfob5bxa/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ping Identity** | Senior Site Reliability Engineer | Remote (US) | \$120K to \$160K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tvv00hrzq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tvv00hrzq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **SimSpace Corporation** | Staff Site Reliability Engineer - Public Cloud | Remote (US) | \$165K to \$230K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ttppshh44/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttppshh44/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Senior Site Reliability Engineer - Public Cloud | Remote (US) | \$145K to \$195K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ttppr1iaz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttppr1iaz/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -795,8 +793,6 @@
 | **F5** | Sales Lead - AI Native, NeoCloud & AI Factory | New York City, NY | \$154K to \$230K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/txx5e3iso/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/txx5e3iso/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cushman & Wakefield** | Program Director, AI Commercial Enablement | CA | \$150K to \$176K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1r7gaujy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1r7gaujy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Accenture** | Knowledge Engineer / Semantic Expert for AI Sr Manager | Mountain View, CA | \$133K to \$338K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u99r884uk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u99r884uk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Five9** | Manager, AI & Automation Solutions | Remote (US) | \$87K to \$243K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twi9a4h9k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twi9a4h9k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **AKASA** | Sr. Machine Learning Systems Engineer | Remote (US) | \$175K to \$230K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tu62m2fu5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tu62m2fu5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1327,8 +1323,6 @@
 | ↳ | Product Manager, Media Execution Platform | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ty8upsz22/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ty8upsz22/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Abbott** | Sr. Product Designer, Internal Systems | Remote (US) | \$78K to \$156K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tzmtx1prm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzmtx1prm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Privacy** | Senior Product Manager, Privacy | Remote (US) | \$168K to \$225K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twge78mbg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twge78mbg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Focus** | Senior Technical Product Manager (Cloud) | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twgb5p4f8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twgb5p4f8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Onebrief** | Senior Product Manager | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tu64dylv2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tu64dylv2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
