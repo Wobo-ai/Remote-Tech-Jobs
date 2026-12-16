@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,274 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 6:33 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,272 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 6:33 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (517) · [AI and ML](#remote-ai-and-ml-jobs) (223) · [Data](#remote-data-jobs) (180) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (516) · [AI and ML](#remote-ai-and-ml-jobs) (223) · [Data](#remote-data-jobs) (180) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (187) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -529,7 +529,6 @@
 | **Clearstory** | Solutions Engineer | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tolyxxi06/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tolyxxi06/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Oracle** | Oracle Master Principal Solution Engineer - Public Sector | Remote (US) | \$116K to \$210K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/toee977rq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/toee977rq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Glean** | Strategic Solutions Engineer, West | Remote (US) | \$230K to \$275K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqjnb5afs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqjnb5afs/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Rad AI** | Senior Software Engineer, Infrastructure | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tocdptxap/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tocdptxap/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1265,7 +1264,6 @@
 | **CooperCompanies** | Technical Product Owner | Trumbull, CT | \$130K to \$155K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tps6qzofm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tps6qzofm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **k-ID** | Product Manager, Consumer | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqzeohydp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqzeohydp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **MongoDB** | Product Manager, Tax and Treasury Systems | Remote (US) | \$106K to \$209K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tqy0tl8rt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqy0tl8rt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Kovo** | Product Manager - Growth (technical or ex-product engineer) | Remote (US) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tocnm8ab3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tocnm8ab3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
