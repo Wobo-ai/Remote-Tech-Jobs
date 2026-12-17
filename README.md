@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,269 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 3:52 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,268 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 3:52 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (521) · [AI and ML](#remote-ai-and-ml-jobs) (222) · [Data](#remote-data-jobs) (174) · [Security](#remote-security-jobs) (110) · [Product and design](#remote-product-and-design-jobs) (196) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (520) · [AI and ML](#remote-ai-and-ml-jobs) (222) · [Data](#remote-data-jobs) (174) · [Security](#remote-security-jobs) (110) · [Product and design](#remote-product-and-design-jobs) (196) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -533,7 +533,6 @@
 | **Respondology** | Staff Software Engineer, Product | Remote (US) |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ttzw3022h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttzw3022h/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Lunon** | Forward Deployed Engineer | Remote (US) | \$170K to \$200K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twg17x4dc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twg17x4dc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Bounteous** | Lead Forward Deployed Engineer | Frisco, TX |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tvvfc6aom/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tvvfc6aom/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **The Zebra** | Senior Software Engineer, Growth + Partnerships | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ttlui1xzb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttlui1xzb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
