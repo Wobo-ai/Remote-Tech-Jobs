@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,309 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:20 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,308 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:20 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (542) · [AI and ML](#remote-ai-and-ml-jobs) (231) · [Data](#remote-data-jobs) (178) · [Security](#remote-security-jobs) (113) · [Product and design](#remote-product-and-design-jobs) (201) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (541) · [AI and ML](#remote-ai-and-ml-jobs) (231) · [Data](#remote-data-jobs) (178) · [Security](#remote-security-jobs) (113) · [Product and design](#remote-product-and-design-jobs) (201) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -554,7 +554,6 @@
 | **Perplexity** | Member of Technical Staff (Software Engineer, Privacy) | CA |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tz3g6baah/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tz3g6baah/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **OpenRouter** | Product Manager, Developer Experience | Remote (US) |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tz2z7nkg7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tz2z7nkg7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Defense Unicorns** | Senior Platform Engineer (FedD291) <kbd>clearance</kbd> | Denver, CO | \$149K to \$201K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1cfj61cc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1cfj61cc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **1mind** | Cloud Infrastructure Platform Engineer | Remote (US) | \$175K to \$225K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/twfm97ont/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twfm97ont/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
