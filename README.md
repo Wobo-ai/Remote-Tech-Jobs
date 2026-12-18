@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,313 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:06 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,311 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:06 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (531) · [AI and ML](#remote-ai-and-ml-jobs) (229) · [Data](#remote-data-jobs) (179) · [Security](#remote-security-jobs) (128) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (42) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (530) · [AI and ML](#remote-ai-and-ml-jobs) (229) · [Data](#remote-data-jobs) (179) · [Security](#remote-security-jobs) (127) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (42) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -543,7 +543,6 @@
 | **Delinea** | Cloud Engineer - FedRAMP | Redwood City, CA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tzlw71rnw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzlw71rnw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Allwyn Corp** | Salesforce Marketing Cloud Developer | Remote (US) |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1qkl9tux/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1qkl9tux/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CONFISA International** | Senior Software Engineer - REMOTE | San Francisco, CA | \$80 to \$120/hr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1q5vhy9g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1q5vhy9g/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Astra** | Senior Platform Engineer | Remote (US) |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u471ee76r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u471ee76r/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1100,7 +1099,6 @@
 | **SkySlope** | Senior Security Engineer | Remote (US) |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u51yu51ab/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u51yu51ab/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **RainFocus** | Application Security Engineer | Any State |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1856859n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1856859n/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **NBCUniversal** | Senior Data (Software) Engineer, Cyber Security | NY | \$115K to \$145K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u13qwspy7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u13qwspy7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **RunSybil** | Field Security Engineer | Remote (US) | \$180K to \$250K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1qjpiprb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1qjpiprb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
