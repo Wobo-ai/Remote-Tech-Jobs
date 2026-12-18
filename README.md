@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,313 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:14 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,310 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:14 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (517) · [AI and ML](#remote-ai-and-ml-jobs) (234) · [Data](#remote-data-jobs) (183) · [Security](#remote-security-jobs) (128) · [Product and design](#remote-product-and-design-jobs) (206) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (517) · [AI and ML](#remote-ai-and-ml-jobs) (233) · [Data](#remote-data-jobs) (183) · [Security](#remote-security-jobs) (127) · [Product and design](#remote-product-and-design-jobs) (205) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -770,7 +770,6 @@
 | **Akamai** | Director, Marketing Data Science & AI | Cambridge, MA | \$204K to \$366K/yr | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u5o2f5i74/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u5o2f5i74/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Opendatajobs** | Data Scientist, Databricks and Mosaic AI | Alexandria, VA | \$110K to \$140K/yr | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4htulyma/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4htulyma/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Peloton** | AI Product Manager | Remote (US) | \$163K to \$257K/yr | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4gq5cmz3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4gq5cmz3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **DataHub** | Senior Product Manager - Context for AI | Palo Alto, CA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u6avpdksu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u6avpdksu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1095,7 +1094,6 @@
 | **Serve Robotics** | Staff Product Security Engineer | Los Angeles, CA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4uzk4caw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4uzk4caw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Staff Information Security Engineer | Los Angeles, CA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4uzjb59g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4uzjb59g/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Staff Cloud Security Engineer | Los Angeles, CA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4uzizjou/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4uzizjou/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Ontra** | Senior Security Engineer | Concord, CA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u6l7j7gco/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u6l7j7gco/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1308,7 +1306,6 @@
 | **Maven Clinic** | Senior Product Manager | San Francisco, CA | \$187K to \$220K/yr | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u6lu48xbh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u6lu48xbh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Portside, Inc.** | Senior Product Manager | Austin, TX +3 |  | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4m2c4ict/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4m2c4ict/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Consensus Sales, LLC** | Senior Product Manager | Remote (US) |  | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u4iyu5xd7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4iyu5xd7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Submittable** | Senior Product Manager | Remote (US) | \$146K to \$175K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u6lpbleoh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u6lpbleoh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
