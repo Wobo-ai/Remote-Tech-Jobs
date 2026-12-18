@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,287 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:11 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,285 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:11 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (522) · [AI and ML](#remote-ai-and-ml-jobs) (228) · [Data](#remote-data-jobs) (173) · [Security](#remote-security-jobs) (121) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (522) · [AI and ML](#remote-ai-and-ml-jobs) (227) · [Data](#remote-data-jobs) (173) · [Security](#remote-security-jobs) (121) · [Product and design](#remote-product-and-design-jobs) (203) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -558,7 +558,6 @@
 | **Chickasaw Nation Industries** | AI Policy Analyst III | Remote (US) | \$83K to \$125K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vuhjpraz7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vuhjpraz7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Amentum** | AI Solutions Engineer | Remote (US) | \$153K to \$192K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vvahaqsni/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vvahaqsni/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Amae Health** | Staff Applied AI/ML Engineer - Clinical | CA | \$185K to \$210K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vtb9vdkes/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtb9vdkes/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Thorn** | Senior Machine Learning Engineer 🎓 | Remote (US) | \$154K to \$213K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vte5gyrcd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vte5gyrcd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Terac** | LLM and Data Engineers: Interview on AI-Native Development | Remote (US) | \$110/hr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vw20z5gam/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vw20z5gam/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Lawnstarter** | Lead Product Manager, AI Agents. | Dallas, TX +1 | \$170K to \$225K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vq44xjjdg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vq44xjjdg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Xplor Technologies** | AI Data Engineer | Atlanta, GA |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vppyi1zr9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vppyi1zr9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -1288,7 +1287,6 @@
 | **Grasshopper Bank** | Product Manager, Business Banking and Lending | New York City, NY |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tzfhwk5ws/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzfhwk5ws/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Kevel** | Principal Product Manager, Delivery | Remote (US) |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tzc8ov8k4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzc8ov8k4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **RapidFort, Inc.** | Senior Product Manager, Container Security | Remote (US) | \$150K to \$200K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1qm5u0nq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1qm5u0nq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Thatch** | Product Manager: Brokers | Austin, TX | \$160K to \$210K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1t3pwr8e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1t3pwr8e/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
