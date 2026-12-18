@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,285 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:11 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,283 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:11 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (522) · [AI and ML](#remote-ai-and-ml-jobs) (227) · [Data](#remote-data-jobs) (173) · [Security](#remote-security-jobs) (121) · [Product and design](#remote-product-and-design-jobs) (203) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (522) · [AI and ML](#remote-ai-and-ml-jobs) (227) · [Data](#remote-data-jobs) (172) · [Security](#remote-security-jobs) (121) · [Product and design](#remote-product-and-design-jobs) (202) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -788,7 +788,6 @@
 | **CVS Health** | Senior Manager, Growth Analytics | Remote (US) | \$68K to \$149K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vv8699r2b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vv8699r2b/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Data Scientist - Pharmacy Benefits | Remote (US) | \$79K to \$159K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vv85pd7mc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vv85pd7mc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Centene** | 2027 Health Equity Data Analyst Intern (Undergraduate) | Remote (US) | \$18 to \$26/hr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vw9i965vf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vw9i965vf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | 2027 Data Analytics Intern, Specialty Pharmacy (Undergraduate) | Remote (US) | \$18 to \$26/hr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vw9i7wi9e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vw9i7wi9e/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Bluestone Physician Services** | Senior Healthcare Data Analyst | Florida, MA | \$85K to \$95K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vti69wn9s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vti69wn9s/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Red Bull** | 2027 Internship, Summer - Data Analytics & CRM | Harrison, NJ |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vrybkupmo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vrybkupmo/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **NBCUniversal** | Data Architect (Microsoft Fabric) | NY | \$145K to \$175K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vrnenc26m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vrnenc26m/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -1286,7 +1285,6 @@
 | ↳ | Product Owner Property & Casualty | AL |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tzfmeii2k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzfmeii2k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Grasshopper Bank** | Product Manager, Business Banking and Lending | New York City, NY |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tzfhwk5ws/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzfhwk5ws/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Kevel** | Principal Product Manager, Delivery | Remote (US) |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/tzc8ov8k4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzc8ov8k4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **RapidFort, Inc.** | Senior Product Manager, Container Security | Remote (US) | \$150K to \$200K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/u1qm5u0nq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1qm5u0nq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
