@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,288 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:11 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,287 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:11 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (522) · [AI and ML](#remote-ai-and-ml-jobs) (228) · [Data](#remote-data-jobs) (174) · [Security](#remote-security-jobs) (121) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (522) · [AI and ML](#remote-ai-and-ml-jobs) (228) · [Data](#remote-data-jobs) (173) · [Security](#remote-security-jobs) (121) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -805,7 +805,6 @@
 | **Marathon Health** | Senior BI & Analytics Developer | Remote (US) | \$105K to \$135K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vt9k8t7xd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vt9k8t7xd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **HCSC** | Enterprise Data Analyst | Remote (US) | \$70K to \$126K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vt9kgq9zp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vt9kgq9zp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Geisinger** | Data Scientist Intermediate | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vqgnsp7vs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vqgnsp7vs/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Centene** | Data Analyst IV | Remote (US) | \$88K to \$158K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vw9inq1et/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vw9inq1et/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cencora** | Lead Product Manager, Provider Analytics | PA |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vqbvcwb9h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vqbvcwb9h/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Analytical Mechanics Associates** | Data Analyst | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vtdxdd6iq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtdxdd6iq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **KIPP** | Senior Manager, Data Engineering | New York City, NY | \$120K to \$145K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vlc55yayj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vlc55yayj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
