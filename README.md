@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,388 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 19, 2026, 6:29 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,386 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 19, 2026, 6:29 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (546) · [AI and ML](#remote-ai-and-ml-jobs) (236) · [Data](#remote-data-jobs) (203) · [Security](#remote-security-jobs) (138) · [Product and design](#remote-product-and-design-jobs) (218) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (544) · [AI and ML](#remote-ai-and-ml-jobs) (236) · [Data](#remote-data-jobs) (203) · [Security](#remote-security-jobs) (138) · [Product and design](#remote-product-and-design-jobs) (218) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -557,8 +557,6 @@
 | **Evolent** | Sr Software Engineer | Remote (US) | \$120K to \$140K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ufkv113v9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ufkv113v9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CCC Intelligent Solutions Inc.** | Senior Software Engineer | Chicago, IL | \$106K to \$150K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uitwqczla/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uitwqczla/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Allstate** | Vice President, Network, Storage & Database Platform Engineering | Remote (US) | \$302K to \$369K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uitn3z6t7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uitn3z6t7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Accenture** | Pega Developer - Production Support 6643059 | Columbus, OH | \$46 to \$50/hr | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/udp2i0ysf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/udp2i0ysf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | OnBase Developer and Support 6556818 | Philadelphia, PA | \$46 to \$50/hr | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/udp2eduzj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/udp2eduzj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
