@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,386 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 19, 2026, 8:00 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,387 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 19, 2026, 8:00 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (544) · [AI and ML](#remote-ai-and-ml-jobs) (236) · [Data](#remote-data-jobs) (203) · [Security](#remote-security-jobs) (138) · [Product and design](#remote-product-and-design-jobs) (218) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (544) · [AI and ML](#remote-ai-and-ml-jobs) (236) · [Data](#remote-data-jobs) (204) · [Security](#remote-security-jobs) (138) · [Product and design](#remote-product-and-design-jobs) (218) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -846,6 +846,7 @@
 | **Edwards Lifesciences** | Senior Analyst, Statistical Programming | Remote (US) | \$119K to \$168K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w8df6etf7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w8df6etf7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Biogen** | Intern, Real World Data Analytics | Remote (US) | \$23 to \$33/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6k6idxox/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6k6idxox/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Arch Insurance Group Inc.** | Head of Enterprise Data Architecture - Remote (Eastern or Central Time) | Raleigh, NC | \$240K to \$305K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w3ecesov0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w3ecesov0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
+| **Accenture** | Dynamics 365 Customer Engagement and Customer Insights Data Engineer 6586280 | Redmond, WA | \$45 to \$55/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w8rd19ydl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w8rd19ydl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ClassDojo** | Head of Analytics Engineering | San Francisco, CA | \$285K to \$320K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w2qgv4ymt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w2qgv4ymt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Peak Credit Union** | Data Engineer 2 | Remote (US) | \$117K to \$133K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w09pia05x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w09pia05x/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Calm.com** | Director, Data Science | Remote (US) | \$205K to \$315K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w07pedtew/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w07pedtew/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
