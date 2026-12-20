@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,379 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 1:50 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,382 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:05 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (539) · [AI and ML](#remote-ai-and-ml-jobs) (236) · [Data](#remote-data-jobs) (203) · [Security](#remote-security-jobs) (137) · [Product and design](#remote-product-and-design-jobs) (217) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (540) · [AI and ML](#remote-ai-and-ml-jobs) (237) · [Data](#remote-data-jobs) (203) · [Security](#remote-security-jobs) (138) · [Product and design](#remote-product-and-design-jobs) (217) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Clera** | Forward Deployed Engineer | New York City, NY |  | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wct145xs2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wct145xs2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ford** | Senior Software Development Engineer, iOS | Remote (US) | \$100K to \$193K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w9ddkxim8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w9ddkxim8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **QbDVision** | Webflow Developer (Part-Time Contract) | Remote (US) |  | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6nfoqv30/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6nfoqv30/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cedars-Sinai** | Senior Epic Clarity Developer (Inpatient Clinical) - Remote | Los Angeles, CA |  | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w5jbo6264/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w5jbo6264/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -559,6 +560,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Clera** | Director of Artificial Intelligence | Pittsburgh, PA | \$225K to \$300K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wct13u9k3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wct13u9k3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Neural Earth** | AI/ML Engineer II | Remote (US) | \$145K to \$160K/yr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6nifefkt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6nifefkt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Dell** | S8 - C Zone Advisory AI Data Specialist (FDE Unit) | NJ |  | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6hyzvvhn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6hyzvvhn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Interplay Learning Inc.** | Director of Data Analytics and AI | Remote (US) |  | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w48hmdh5k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w48hmdh5k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -1012,6 +1014,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Flatiron Health** | Senior Red Team Security Engineer | Seattle, WA +1 | \$144K to \$199K/yr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wci20y1m8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wci20y1m8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Murmuration** | Staff Security Engineer | Remote (US) | \$203K/yr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w8hesiwg5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w8hesiwg5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Converge Technology Solutions** | Cybersecurity - Solution Architect | Hartford, CT | \$175K to \$195K/yr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4f5j1a6g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4f5j1a6g/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Cybersecurity - Solution Architect - South Central Region | Dallas, TX | \$175K to \$195K/yr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4f5itx0s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4f5itx0s/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
