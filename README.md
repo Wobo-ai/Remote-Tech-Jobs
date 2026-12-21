@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,322 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 5:51 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,321 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 5:51 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (518) · [AI and ML](#remote-ai-and-ml-jobs) (232) · [Data](#remote-data-jobs) (183) · [Security](#remote-security-jobs) (135) · [Product and design](#remote-product-and-design-jobs) (207) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (518) · [AI and ML](#remote-ai-and-ml-jobs) (232) · [Data](#remote-data-jobs) (183) · [Security](#remote-security-jobs) (135) · [Product and design](#remote-product-and-design-jobs) (207) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1369,7 +1369,6 @@
 | **PerkinElmer** | Manufacturing & Tech Ops - Manager / Lead Process Engineer | Remote (US) | \$89K to \$137K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uml99lxx4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uml99lxx4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Moog** | Sr. Supply Chain Manufacturing Engineer | Buffalo, NY | \$100K to \$145K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uq5eazbce/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uq5eazbce/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Canadian Solar** | Controls Engineer | Remote (US) | \$100K to \$145K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uit1i9uym/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uit1i9uym/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **OpenAI** | Controls Engineer, Power Generation & Microgrid | Remote (US) |  | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/udyjq6nvq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/udyjq6nvq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
