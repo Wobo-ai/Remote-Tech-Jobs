@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,321 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 5:51 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,319 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 5:51 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (518) · [AI and ML](#remote-ai-and-ml-jobs) (232) · [Data](#remote-data-jobs) (183) · [Security](#remote-security-jobs) (135) · [Product and design](#remote-product-and-design-jobs) (207) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (517) · [AI and ML](#remote-ai-and-ml-jobs) (232) · [Data](#remote-data-jobs) (182) · [Security](#remote-security-jobs) (135) · [Product and design](#remote-product-and-design-jobs) (207) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -530,7 +530,6 @@
 | **Snowflake** | Senior Solution Engineer, Healthcare & Life Science | TN |  | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/udxv6vkuc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/udxv6vkuc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Miratech** | Full Stack Java Engineer | Remote (US) |  | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uf899bsl8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uf899bsl8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ExtraHop** | Sr. Software Engineer \| Framework | WA | \$165K to \$180K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ufvmotc77/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ufvmotc77/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Bluesight** | Senior Software Engineer, GenAI-Prism | Remote (US) |  | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/udvailua8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/udvailua8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -793,7 +792,6 @@
 | **Toast** | Senior Analytics Engineer, Product Analytics | Remote (US) | \$133K to \$213K/yr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4r611z0t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4r611z0t/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Raydar** | Data Scientist 🎓 | Remote (US) | \$150K to \$240K/yr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w0dpmuelg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w0dpmuelg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Common App** | Principal Data Scientist - U.S. Based Remote Opportunity | Arlington, VA | \$143K to \$161K/yr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w0do61i6p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w0do61i6p/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Conveo.ai** | Product Data Scientist - New York | New York City, NY |  | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w32ddym2c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w32ddym2c/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Arcadia** | Senior Director of Data Engineering | Remote (US) |  | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w51s0b0kq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w51s0b0kq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ascendis Pharma** | Senior Manager, Statistical Programming - Job ID: 2068R | Remote (US) | \$170K to \$180K/yr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vxxcku6fa/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vxxcku6fa/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Over The Moon** | Merchandising & Product Data Analyst | Remote (US) |  | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vxxa6htcj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vxxa6htcj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
