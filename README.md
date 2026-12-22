@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,221 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 2:18 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,218 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 2:18 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (470) · [AI and ML](#remote-ai-and-ml-jobs) (216) · [Data](#remote-data-jobs) (166) · [Security](#remote-security-jobs) (129) · [Product and design](#remote-product-and-design-jobs) (196) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (470) · [AI and ML](#remote-ai-and-ml-jobs) (214) · [Data](#remote-data-jobs) (165) · [Security](#remote-security-jobs) (129) · [Product and design](#remote-product-and-design-jobs) (196) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -704,8 +704,6 @@
 | **Stripe** | Product Designer, Design AI | Caroga Lake, NY |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ul2hf9es2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ul2hf9es2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cedars-Sinai** | AI Platform Manager - Remote | Los Angeles, CA |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uhomwk73q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uhomwk73q/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Liquidity Services** | AI Transformation (Enablement & Automation) Lead | Remote (US) | \$88K to \$99K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uft591nns/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uft591nns/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **IntusCare** | AI Forward Engineer | Remote (US) | \$179K to \$210K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uizr3umis/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uizr3umis/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Gainsight** | Product Manager, AI Scaled Customer Success | Nashville, TN | \$220K to \$250K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ul0dlllbp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ul0dlllbp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -814,7 +812,6 @@
 | **Entegris** | Senior Specialist, Demand Analytics | MA | \$77K to \$103K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkcedmm3a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkcedmm3a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Embry-Riddle Aeronautical University** | Director of Business Intelligence | Remote (US) |  | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vd1bm9qzk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vd1bm9qzk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cincinnati Children's** | Senior Data Engineer | Cincinnati, OH | \$97K to \$161K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/viyon53cj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/viyon53cj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Alignment Health** | Performance Data Analyst | Remote (US) | \$78K to \$117K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vdqhkb4kx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vdqhkb4kx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **PEMCO** | Manager, Product Analytics | Seattle, WA | \$129K to \$215K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v4sku7p1w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v4sku7p1w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CRS** | IT Analyst I, Business Intelligence and Data Platform Analyst | Global | \$74K to \$88K/yr | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v4huq9nzd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v4huq9nzd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Central California Alliance for Health** | Senior Payer Analytics Consultant | CA | \$140K to \$157K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v1bl7l9oy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1bl7l9oy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
