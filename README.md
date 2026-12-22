@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,257 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 6:16 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,253 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 6:16 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (484) · [AI and ML](#remote-ai-and-ml-jobs) (215) · [Data](#remote-data-jobs) (175) · [Security](#remote-security-jobs) (140) · [Product and design](#remote-product-and-design-jobs) (198) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (483) · [AI and ML](#remote-ai-and-ml-jobs) (215) · [Data](#remote-data-jobs) (172) · [Security](#remote-security-jobs) (140) · [Product and design](#remote-product-and-design-jobs) (198) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -496,7 +496,6 @@
 | **Texas Sports Academy** | VR Game Developer | Remote (US) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uir0s3sbl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uir0s3sbl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Bertelsmann** | Senior Developer, .NET/C#, Penguin Random House (Open to Remote) | New York | \$130K to \$150K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uk9dk04ew/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uk9dk04ew/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Hims & Hers** | Staff Platform Engineer | Remote (US) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/un7f9ku8h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/un7f9ku8h/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **PatientPoint** | Engineering Manager, Android & Device Platforms | Remote (US) | \$92K to \$201K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ukrurkfr6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukrurkfr6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -740,8 +739,6 @@
 | **Harris Computer** | Data Engineer | NC | \$100K to \$150K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk7bap82w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk7bap82w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Guidehouse** | Healthcare Financial Transformation - Automation & Analytics - Consultant | Remote (US) | \$77K to \$129K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wkkghi0xg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wkkghi0xg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GEICO** | Principal Data Analytics Engineer | Remote (US) | \$136K to \$212K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wlmolwe9v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wlmolwe9v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Senior Data Analytics Engineer II | Remote (US) | \$122K to \$190K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wlmoj581n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wlmoj581n/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Data Analytics Engineer II | Remote (US) | \$100K to \$158K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wlmoih41c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wlmoih41c/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CVS Health** | Senior Analyst, Business Intelligence | Remote (US) | \$47K to \$112K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wm34ns8vh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wm34ns8vh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Amgen** | Associate Data Scientist | Remote (US) | \$81K to \$110K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wiazr9y12/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wiazr9y12/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **American Red Cross** | Senior Data Engineer, Pipelines and Sources | NC | \$110K to \$130K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wia10dbyc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wia10dbyc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -900,7 +897,6 @@
 | **AnewHealth** | Director, Analytics Platform & Delivery | Remote (US) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/umh3zs0u1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/umh3zs0u1/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Amgen** | Director Data Sciences and GxP Model Owner 🎓 | Los Angeles, CA | \$201K to \$273K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uq464lm9m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uq464lm9m/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **EAB** | Director, Data Engineering | Remote (US) | \$104K to \$130K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/we4jnvbuo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/we4jnvbuo/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **National Life Insurance Company** | Data Science Intern – Summer 2027 | Addison, TX | \$19 to \$28/hr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ukrdbidry/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukrdbidry/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
