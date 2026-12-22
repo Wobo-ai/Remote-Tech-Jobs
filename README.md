@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,259 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 6:16 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,257 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 6:16 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (485) · [AI and ML](#remote-ai-and-ml-jobs) (215) · [Data](#remote-data-jobs) (175) · [Security](#remote-security-jobs) (140) · [Product and design](#remote-product-and-design-jobs) (198) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (484) · [AI and ML](#remote-ai-and-ml-jobs) (215) · [Data](#remote-data-jobs) (175) · [Security](#remote-security-jobs) (140) · [Product and design](#remote-product-and-design-jobs) (198) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -497,7 +497,6 @@
 | **Bertelsmann** | Senior Developer, .NET/C#, Penguin Random House (Open to Remote) | New York | \$130K to \$150K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uk9dk04ew/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uk9dk04ew/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Hims & Hers** | Staff Platform Engineer | Remote (US) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/un7f9ku8h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/un7f9ku8h/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **PatientPoint** | Engineering Manager, Android & Device Platforms | Remote (US) | \$92K to \$201K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ukrurkfr6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukrurkfr6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Help Scout** | Sr. Solutions Engineer | Remote (US) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/un794crcr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/un794crcr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1306,7 +1305,6 @@
 | ↳ | Mechanical Field Engineer (FEP) | Remote (US) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uq7etjd9q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uq7etjd9q/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Brooks Automation** | Field Service Engineer - Robot / Automation Systems Repair (Phoenix, AZ Metro) | Remote (US) | \$37 to \$54/hr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ur5c1z6ps/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ur5c1z6ps/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Aligned Data Centers** | Reliability Engineer, Electrical | Remote (US) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uq7w6qe5y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uq7w6qe5y/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Pragmatike** | Research Engineer, Robotics (Pacific Time) | Remote (US) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/unkgzpztc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unkgzpztc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
