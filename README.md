@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,275 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 3:18 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,271 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 3:18 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (484) · [AI and ML](#remote-ai-and-ml-jobs) (221) · [Data](#remote-data-jobs) (170) · [Security](#remote-security-jobs) (149) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (483) · [AI and ML](#remote-ai-and-ml-jobs) (219) · [Data](#remote-data-jobs) (169) · [Security](#remote-security-jobs) (149) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -496,7 +496,6 @@
 | **GitLab** | Staff Backend Engineer, Unified Search and Query API | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uppwqgnue/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uppwqgnue/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Lumafield** | Forward Deployed Engineer | Atlanta, GA |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uql4lz6cf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uql4lz6cf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Allwyn Corp** | Site Reliability Engineer (SRE) | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqey8eajt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqey8eajt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Litify** | Senior Solution Engineer | Remote (US) | \$120K to \$140K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqgtdgmv9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqgtdgmv9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -723,8 +722,6 @@
 | **SMX** | Senior AI/ML Architect (5903) <kbd>clearance</kbd> | Remote (US) | \$144K to \$225K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqfsn0yjh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqfsn0yjh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cohere Health** | AI Engineer II | Remote (US) | \$125K to \$145K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvtir3tx2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvtir3tx2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Tekmetric** | Senior Product Manage, AI | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvk5yizn1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvk5yizn1/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Aledade, Inc.** | Director, GTM Automation & AI Effectiveness (Remote) | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ur3nn8f2q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ur3nn8f2q/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **NBCUniversal** | Staff Software Engineer (Python, Azure, Enterprise AI Agents) | CA | \$130K to \$170K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/upgkq3dmp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upgkq3dmp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -901,7 +898,6 @@
 | **Aboon** | Founding Data & Analytics Engineer | Remote (US) | \$180K to \$220K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uq820pn2l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uq820pn2l/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Bayesian Health, Inc.** | Data Science Intern | Remote (US) | \$30/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uo97gbthd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uo97gbthd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Horizon3** | Senior Director, Data Platform & Analytics | Remote (US) | \$315K to \$355K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uoni1cnzp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uoni1cnzp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Caylent** | Principal Data Architect | Remote (US) | \$165K to \$185K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqfcrnu9q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqfcrnu9q/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
