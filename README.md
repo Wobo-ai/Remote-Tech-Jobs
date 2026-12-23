@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,249 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 5:56 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,248 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 5:56 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (476) · [AI and ML](#remote-ai-and-ml-jobs) (218) · [Data](#remote-data-jobs) (160) · [Security](#remote-security-jobs) (147) · [Product and design](#remote-product-and-design-jobs) (201) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (476) · [AI and ML](#remote-ai-and-ml-jobs) (218) · [Data](#remote-data-jobs) (160) · [Security](#remote-security-jobs) (146) · [Product and design](#remote-product-and-design-jobs) (201) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -991,7 +991,6 @@
 | **DriveTime** | Senior Security Engineer | Tempe, AZ |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkcbscvpp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkcbscvpp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cleveland Clinic** | Manager Cybersecurity | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vopatv7tu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vopatv7tu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cerity Partners** | Endpoint Security Engineer (EDR/XDR) | New York City, NY | \$140K to \$150K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vne28oipo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vne28oipo/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Allstate** | Managing Engineer- Enterprise Cyber Security (Remote, US) | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkh5fg5c0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkh5fg5c0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **AIS** | Information Assurance (IA) Security Engineer | Remote (US) | \$80K to \$121K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/voser29bj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/voser29bj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **People Data Labs** | IT & Security Engineer | Remote (US) | \$150K to \$170K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vh2pugb5y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vh2pugb5y/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Onebrief** | Senior Security Analyst | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/velqyzbee/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/velqyzbee/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
