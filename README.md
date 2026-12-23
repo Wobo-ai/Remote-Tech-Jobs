@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,248 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 5:56 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,245 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 5:56 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (476) · [AI and ML](#remote-ai-and-ml-jobs) (218) · [Data](#remote-data-jobs) (160) · [Security](#remote-security-jobs) (146) · [Product and design](#remote-product-and-design-jobs) (201) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (475) · [AI and ML](#remote-ai-and-ml-jobs) (218) · [Data](#remote-data-jobs) (158) · [Security](#remote-security-jobs) (146) · [Product and design](#remote-product-and-design-jobs) (201) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -488,7 +488,6 @@
 | **Allwyn Corp** | Site Reliability Engineer (SRE) | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqey8eajt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqey8eajt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Litify** | Senior Solution Engineer | Remote (US) | \$120K to \$140K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqgtdgmv9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqgtdgmv9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Infor** | Staff Software Engineer - AWS Cost Optimization | Atlanta, GA |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ul3joword/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ul3joword/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Mirantis** | Principal Software Engineer (Observability) | Austin, TX |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/upg2ywlod/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upg2ywlod/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -740,10 +739,8 @@
 | **Insulet Corporation** | Intern, Product Analytics: June-August 2027 (Hybrid) | MA | \$25 to \$34/hr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk9vy35ig/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk9vy35ig/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Humana** | Senior Business Intelligence Engineer | Remote (US) | \$89K to \$121K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk7ygkbuj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk7ygkbuj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **HCSC** | Analytics and Reporting Consultant | Remote (US) | \$84K to \$152K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk8mpx18v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk8mpx18v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Enterprise Data Analyst - Work from Home | Remote (US) | \$70K to \$126K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk8mjc2l4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk8mjc2l4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Harris Computer** | Data Engineer | NC | \$100K to \$150K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk7bap82w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk7bap82w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Guidehouse** | Healthcare Financial Transformation - Automation & Analytics - Consultant | Remote (US) | \$77K to \$129K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wkkghi0xg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wkkghi0xg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **GEICO** | Principal Data Analytics Engineer | Remote (US) | \$136K to \$212K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wlmolwe9v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wlmolwe9v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Amgen** | Associate Data Scientist | Remote (US) | \$81K to \$110K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wiazr9y12/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wiazr9y12/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **American Red Cross** | Senior Data Engineer, Pipelines and Sources | NC | \$110K to \$130K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wia10dbyc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wia10dbyc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Clera** | Data Scientist | New York City, NY | \$120K to \$180K/yr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w71jaype8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w71jaype8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
