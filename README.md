@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,277 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 3:18 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,276 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 3:18 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (484) · [AI and ML](#remote-ai-and-ml-jobs) (221) · [Data](#remote-data-jobs) (171) · [Security](#remote-security-jobs) (150) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (484) · [AI and ML](#remote-ai-and-ml-jobs) (221) · [Data](#remote-data-jobs) (171) · [Security](#remote-security-jobs) (149) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1059,7 +1059,6 @@
 | **Novellia** | Senior Product Security Engineer | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uo93yvabr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uo93yvabr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Unite Us** | Staff Cloud Security Engineer | Remote (US) | \$170K to \$215K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/upq0wlw7h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upq0wlw7h/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Horizon3** | Engineering Manager, Cyber Range | Remote (US) | \$220K to \$260K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uonhyeopd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uonhyeopd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Mirantis** | Senior Corporate Security Engineer | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/upg2xx855/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upg2xx855/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
