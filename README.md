@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,276 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 3:18 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,275 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 3:18 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (484) · [AI and ML](#remote-ai-and-ml-jobs) (221) · [Data](#remote-data-jobs) (171) · [Security](#remote-security-jobs) (149) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (484) · [AI and ML](#remote-ai-and-ml-jobs) (221) · [Data](#remote-data-jobs) (170) · [Security](#remote-security-jobs) (149) · [Product and design](#remote-product-and-design-jobs) (204) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -902,7 +902,6 @@
 | **Bayesian Health, Inc.** | Data Science Intern | Remote (US) | \$30/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uo97gbthd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uo97gbthd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Horizon3** | Senior Director, Data Platform & Analytics | Remote (US) | \$315K to \$355K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uoni1cnzp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uoni1cnzp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Caylent** | Principal Data Architect | Remote (US) | \$165K to \$185K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqfcrnu9q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqfcrnu9q/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **iFIT** | Director, Digital Analytics, Experimentation, & Automation | Remote (US) | from \$150K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uq80u4t0u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uq80u4t0u/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
