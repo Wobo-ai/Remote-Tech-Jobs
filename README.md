@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,264 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 3:18 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,258 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 3:18 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (482) · [AI and ML](#remote-ai-and-ml-jobs) (216) · [Data](#remote-data-jobs) (169) · [Security](#remote-security-jobs) (147) · [Product and design](#remote-product-and-design-jobs) (203) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (481) · [AI and ML](#remote-ai-and-ml-jobs) (215) · [Data](#remote-data-jobs) (168) · [Security](#remote-security-jobs) (147) · [Product and design](#remote-product-and-design-jobs) (200) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -494,7 +494,6 @@
 | **Dayforce** | Sr. Software Developer | Minneapolis, MN | \$150K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/unoap073r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unoap073r/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Hebbia AI** | Solutions Engineer (Middle East) | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqf9yfk6n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqf9yfk6n/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GitLab** | Staff Backend Engineer, Unified Search and Query API | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uppwqgnue/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uppwqgnue/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Lumafield** | Forward Deployed Engineer | Atlanta, GA |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uql4lz6cf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uql4lz6cf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -717,7 +716,6 @@
 | **PolyAI** | Forward Deployed Engineer, Agentic AI (Must be located in PST/CST/MST) | Remote (US) | \$150K to \$180K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqh33del4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqh33del4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Shipium** | Machine Learning Engineer | Seattle, WA |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/unrj6vdd0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unrj6vdd0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SMX** | Senior AI/ML Architect (5903) <kbd>clearance</kbd> | Remote (US) | \$144K to \$225K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqfsn0yjh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqfsn0yjh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Cohere Health** | AI Engineer II | Remote (US) | \$125K to \$145K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvtir3tx2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvtir3tx2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -893,7 +891,6 @@
 | **ATI Advisory** | Associate Vice President (AVP): Product, Data Platforms | DC |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqfemcrtm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqfemcrtm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Aboon** | Founding Data & Analytics Engineer | Remote (US) | \$180K to \$220K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uq820pn2l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uq820pn2l/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Bayesian Health, Inc.** | Data Science Intern | Remote (US) | \$30/hr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uo97gbthd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uo97gbthd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Horizon3** | Senior Director, Data Platform & Analytics | Remote (US) | \$315K to \$355K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uoni1cnzp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uoni1cnzp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1255,9 +1252,6 @@
 | **SupplyHouse.com** | Head of User Experience | Remote (US) | \$156K to \$195K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqgxpwup7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqgxpwup7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Delinea** | Principal Product Manager | Redwood City, CA |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uo96vjdlh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uo96vjdlh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Bitwarden** | Senior Product Manager - Admin & MSP | Remote (US) | \$180K to \$200K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uq80sjnbl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uq80sjnbl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Deepgram** | Staff Product Manager, Billing, Identity & Marketplace | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uo94qahvf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uo94qahvf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **HHAeXchange** | Product Manager | Remote (US) | \$95K to \$115K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uofs0fggo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uofs0fggo/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **SeatGeek** | Senior Product Manager | Remote (US) | \$130K to \$188K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/upr8aedyq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upr8aedyq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
