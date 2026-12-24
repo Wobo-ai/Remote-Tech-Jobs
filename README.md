@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,243 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 3:02 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,240 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 3:02 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (464) · [AI and ML](#remote-ai-and-ml-jobs) (222) · [Data](#remote-data-jobs) (156) · [Security](#remote-security-jobs) (154) · [Product and design](#remote-product-and-design-jobs) (198) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (462) · [AI and ML](#remote-ai-and-ml-jobs) (221) · [Data](#remote-data-jobs) (156) · [Security](#remote-security-jobs) (154) · [Product and design](#remote-product-and-design-jobs) (198) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -475,8 +475,6 @@
 | **Spruce Systems, Inc.** | Senior Solutions Engineer | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvkoour6x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvkoour6x/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Axon** | Principal Wireless Systems Engineer, Radio Frequency (RF) \| Remote-Eligible or Relocation Assistance Provided | Sterling, VA +1 | \$137K to \$211K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvtrttpo7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvtrttpo7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Softdocs** | Senior Cloud Engineer (AWS) | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvkvuqbjs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvkvuqbjs/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Mirantis** | Senior Software Engineer (Storage) - remote in the US | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v07m7q1oj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v07m7q1oj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Saama Technologies Inc** | .NET Developer – Core C#-Senior - 2401 | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uuyqnsaks/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uuyqnsaks/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -705,7 +703,6 @@
 | **GEHA** | Sr AI Solution Architect | Remote (US) | \$150K to \$189K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v4a7990sc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v4a7990sc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GE Aerospace** | Sr. Manager - HR Product AI & Operations | Remote (US) | \$163K to \$217K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uyvv1fa7w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyvv1fa7w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Centene** | Manager, Machine Learning | Remote (US) | \$122K to \$225K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uyfmgtgxd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyfmgtgxd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Aledade, Inc.** | Senior Security Engineer I - AI | Washington, DC |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uwg9t5ybf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uwg9t5ybf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1290,7 +1287,7 @@
 | **Greif** | Electrical Project Engineer | Works from Home - United States | \$94K to \$161K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uyvpazpdu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyvpazpdu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GDIT** | System Test Engineer Senior <kbd>clearance</kbd> | Any Location | \$85K to \$115K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvuajclsm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvuajclsm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Axon** | Senior Electrical Engineer, RF Schematic and Circuit Board Design \| Remote-Eligible or Relocation Assistance Provided | Scottsdale, AZ +4 | \$113K to \$171K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvts381yh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvts381yh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) \| Remote-Eligible or Relocation Assistance Provided | New York City, NY +3 | \$113K to \$171K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvts7tlsi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvts7tlsi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
+| ↳ | Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) \| Remote-Eligible or Relocation Assistance Provided | New York City, NY +2 | \$113K to \$171K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvts7tlsi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvts7tlsi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
