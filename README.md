@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,266 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 6:20 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,263 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 6:20 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (476) · [AI and ML](#remote-ai-and-ml-jobs) (224) · [Data](#remote-data-jobs) (162) · [Security](#remote-security-jobs) (155) · [Product and design](#remote-product-and-design-jobs) (200) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (476) · [AI and ML](#remote-ai-and-ml-jobs) (222) · [Data](#remote-data-jobs) (161) · [Security](#remote-security-jobs) (155) · [Product and design](#remote-product-and-design-jobs) (200) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -718,8 +718,6 @@
 | ↳ | Project Manager - AI Infrastructure Deployment | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/utyikoqbc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utyikoqbc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **USA TODAY Co.** | Sr Copilot & AI Solutions Lead | Remote (US) | \$68K to \$95K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/utwh69qow/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utwh69qow/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ford** | Senior AI Engineer | Dearborn, MI | \$100K to \$193K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ut3tvq0ac/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ut3tvq0ac/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **HHAeXchange** | Principal Software AI Engineer - Identity Access Management | Remote (US) | \$165K to \$180K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/utpsuv8gp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utpsuv8gp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Principal Software AI Engineer - Integrations | Remote (US) | \$165K to \$180K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/utpsvipi3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utpsvipi3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -888,7 +886,6 @@
 | **AGent Energy** | EM Data Scientist | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/ut485ut3o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ut485ut3o/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Pearl Health** | Senior Data Scientist, Clinical Performance | Seattle, WA | \$150K to \$180K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/utj3l1ueb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utj3l1ueb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Patch My PC** | Manager, Business Intelligence Architecture | Remote (US) | \$135K to \$170K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/utf8v5e8l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/utf8v5e8l/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Oowlish Technology** | Data Engineer (AWS & Amazon Redshift) | Dallas, TX |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvx4xdk9l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvx4xdk9l/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
