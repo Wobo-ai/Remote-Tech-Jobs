@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,240 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 3:02 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,238 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 3:02 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (462) · [AI and ML](#remote-ai-and-ml-jobs) (221) · [Data](#remote-data-jobs) (156) · [Security](#remote-security-jobs) (154) · [Product and design](#remote-product-and-design-jobs) (198) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (461) · [AI and ML](#remote-ai-and-ml-jobs) (221) · [Data](#remote-data-jobs) (156) · [Security](#remote-security-jobs) (154) · [Product and design](#remote-product-and-design-jobs) (197) · [Hardware](#remote-hardware-jobs) (49) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -474,7 +474,6 @@
 | **GitLab** | Senior Backend Engineer | Remote (US) | \$139K to \$235K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v0h6yzs4a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v0h6yzs4a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Spruce Systems, Inc.** | Senior Solutions Engineer | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvkoour6x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvkoour6x/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Axon** | Principal Wireless Systems Engineer, Radio Frequency (RF) \| Remote-Eligible or Relocation Assistance Provided | Sterling, VA +1 | \$137K to \$211K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvtrttpo7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvtrttpo7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Softdocs** | Senior Cloud Engineer (AWS) | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvkvuqbjs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvkvuqbjs/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1231,7 +1230,6 @@
 | **Centene** | Senior Product Manager | Remote (US) | \$108K to \$199K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v3wirs98e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v3wirs98e/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cable One** | Product Manager | Remote (US) |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v3e8mgemz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v3e8mgemz/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **American Arbitration Association** | Senior Product Manager, NYSI | New York City, NY | \$150K to \$158K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v1c92aiwp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1c92aiwp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Novara** | Product Owner | Remote (US) | \$100K to \$110K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uz7id13gl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uz7id13gl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
