@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,241 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 7:45 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,239 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 7:45 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (469) · [AI and ML](#remote-ai-and-ml-jobs) (222) · [Data](#remote-data-jobs) (160) · [Security](#remote-security-jobs) (156) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (468) · [AI and ML](#remote-ai-and-ml-jobs) (222) · [Data](#remote-data-jobs) (159) · [Security](#remote-security-jobs) (156) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -481,7 +481,6 @@
 | **Zeta** | Senior Director - Product and Solutions Engineering | East Coast |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uvsy36yx6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvsy36yx6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Lifted, an Upwork Company** | #142710 - Workday Extend and Orchestrate Integration Developer | Texas City, TX |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uutl9hko4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uutl9hko4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Prosci** | Senior Specialist, Cloud Engineer - United States | Remote (US) | \$120K to \$150K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqly4bx7x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqly4bx7x/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Databricks** | Sr. Solutions Engineer | Remote (US) | \$152K to \$209K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/uqh3mkx6b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uqh3mkx6b/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -805,7 +804,6 @@
 | **Parsons** | Senior Data Engineer | Remote (US) | \$104K to \$181K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vvae86zv7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vvae86zv7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Omnicom Media** | Freelance Director, Weber Analytics | New York City, NY | from \$135/hr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vqje6t527/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vqje6t527/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Live Nation Entertainment** | Director, Data Platform Engineering | Remote (US) | \$200K to \$250K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w1s8ti88w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w1s8ti88w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **JLL** | Data Analyst | Atlanta, GA | \$74K to \$80K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vv73l2wy0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vv73l2wy0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Fresenius Medical Care** | Content Analytics & Intelligence Lead | Waltham, MA |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vvabsy316/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vvabsy316/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Bluestone Physician Services** | Senior Healthcare Data Analyst | Florida, MA | \$85K to \$95K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vti69wn9s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vti69wn9s/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Protective** | Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insurance | NY |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w49851q5d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w49851q5d/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
