@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,239 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 7:45 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,238 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 7:45 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (468) · [AI and ML](#remote-ai-and-ml-jobs) (222) · [Data](#remote-data-jobs) (159) · [Security](#remote-security-jobs) (156) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (467) · [AI and ML](#remote-ai-and-ml-jobs) (222) · [Data](#remote-data-jobs) (159) · [Security](#remote-security-jobs) (156) · [Product and design](#remote-product-and-design-jobs) (188) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -133,7 +133,6 @@
 | **Dexcom** | Software QA Engineer 2 | San Diego, CA | \$89K to \$116K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk9m9z30u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk9m9z30u/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CVS Health** | Staff Software Development Engineer | Remote (US) | \$118K to \$237K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wm2wn2txd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wm2wn2txd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Engineering Manager, (Devops & Developer Experience) | Remote (US) | \$83K to \$204K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wm2sah2js/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wm2sah2js/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Senior Cloud Engineer | Dallas, TX | \$93K to \$185K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wm2r6ekfg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wm2r6ekfg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Copeland** | Sr. Firmware Developer | Remote (US) | \$125K to \$145K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk9zk87ls/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk9zk87ls/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CNO Financial Group** | Sr Cloud Engineer - REMOTE from any US-based EST or CST time zone | Carmel, IN | \$122K to \$182K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk189gz0c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk189gz0c/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cisco** | Staff Site Reliability Engineer (Remote) | Austin, TX | \$152K to \$222K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk1jyin9a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk1jyin9a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
