@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,137 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 1:21 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,134 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 1:21 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (432) · [AI and ML](#remote-ai-and-ml-jobs) (203) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (139) · [Product and design](#remote-product-and-design-jobs) (178) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (431) · [AI and ML](#remote-ai-and-ml-jobs) (203) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (139) · [Product and design](#remote-product-and-design-jobs) (177) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -444,7 +444,6 @@
 | **BILL** | Senior Manager, Software Engineering - Payments Platform | Remote (US) | \$214K to \$268K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v1brkovwv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1brkovwv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GDIT** | Sr Software Developer | Any Location | \$115K to \$155K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v2uvpos5z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v2uvpos5z/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Product Systems Engineer Sr. Principal | Any Location | \$140K to \$190K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v2uvlq796/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v2uvlq796/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Hologram** | Solutions Engineer I | Remote (US) | \$100K to \$120K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v1jcovs7a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1jcovs7a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -799,7 +798,6 @@
 | **Entegris** | Senior Specialist, Demand Analytics | MA | \$77K to \$103K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkcedmm3a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkcedmm3a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cincinnati Children's** | Senior Data Engineer | Cincinnati, OH | \$97K to \$161K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/viyon53cj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/viyon53cj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **PEMCO** | Manager, Product Analytics | Seattle, WA | \$129K to \$215K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v4sku7p1w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v4sku7p1w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Central California Alliance for Health** | Senior Payer Analytics Consultant | CA | \$140K to \$157K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v1bl7l9oy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1bl7l9oy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1130,7 +1128,6 @@
 | ↳ | Liquid Product Manager - California North | Remote (US) |  | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vffyohlq3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vffyohlq3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Liquid Product Manager - Los Angeles-Hawaii | Remote (US) |  | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vffyny4ew/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vffyny4ew/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ChowNow** | Senior Product Manager, Platform | Remote (US) | \$158K to \$200K/yr | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v5u77qjqo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v5u77qjqo/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **EarnIn** | Senior Product Manager (Payroll) | Remote (US) | \$184K to \$225K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v5u7za2c5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v5u7za2c5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
