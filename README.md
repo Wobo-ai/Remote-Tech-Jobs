@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,141 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 1:21 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,137 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 1:21 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (434) · [AI and ML](#remote-ai-and-ml-jobs) (205) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (139) · [Product and design](#remote-product-and-design-jobs) (178) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (432) · [AI and ML](#remote-ai-and-ml-jobs) (203) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (139) · [Product and design](#remote-product-and-design-jobs) (178) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -445,8 +445,6 @@
 | **GDIT** | Sr Software Developer | Any Location | \$115K to \$155K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v2uvpos5z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v2uvpos5z/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Product Systems Engineer Sr. Principal | Any Location | \$140K to \$190K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v2uvlq796/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v2uvlq796/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Hologram** | Solutions Engineer I | Remote (US) | \$100K to \$120K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v1jcovs7a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1jcovs7a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Pearl Health** | Senior Software Engineer | New York City, NY | \$165K to \$200K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v4buvx2bc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v4buvx2bc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Reign** | Staff Platform Engineer | Remote (US) |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v45aixpmk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v45aixpmk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -657,8 +655,6 @@
 | **Clera** | Research Engineer, AI Evals | Palo Alto, CA | \$180K to \$350K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vbv66cfws/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vbv66cfws/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Weekday AI** | Cybersecurity Engineer, AI Expert | Remote (US) | \$40 to \$140/hr | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v15r7zcj1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v15r7zcj1/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Aledade, Inc.** | Senior Security Engineer II - AI | Washington, DC |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v23caqrwm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v23caqrwm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Yobi** | Machine Learning Engineer - Applied / Product (Lead / Staff+) | New York, NY | \$180K to \$250K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v3m357ead/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v3m357ead/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Life360** | VP, AI Transformation | Remote (US) |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v1bolynse/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1bolynse/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
