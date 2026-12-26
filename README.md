@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,129 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 1:21 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,128 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 12:51 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (428) · [AI and ML](#remote-ai-and-ml-jobs) (201) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (139) · [Product and design](#remote-product-and-design-jobs) (177) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (428) · [AI and ML](#remote-ai-and-ml-jobs) (201) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (138) · [Product and design](#remote-product-and-design-jobs) (177) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -938,7 +938,6 @@
 | ↳ | Senior Azure Security Engineer | Remote (US) | \$101K to \$152K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vitfnp6lr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vitfnp6lr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Senior Azure Network & Security Engineer | Remote (US) | \$101K to \$152K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vitfme5ww/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vitfme5ww/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Weekday AI** | Cybersecurity Expert | Remote (US) | \$60 to \$120/hr | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v15r8v7pu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v15r8v7pu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Virtuous** | Senior Product Security Engineer | Remote (US) |  | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v4bwq0nhw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v4bwq0nhw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
