@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,126 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 1:49 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,121 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 2:49 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (425) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (137) · [Product and design](#remote-product-and-design-jobs) (180) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (423) · [AI and ML](#remote-ai-and-ml-jobs) (197) · [Data](#remote-data-jobs) (137) · [Security](#remote-security-jobs) (137) · [Product and design](#remote-product-and-design-jobs) (180) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -436,8 +436,6 @@
 | **Pavago** | Senior Full Stack Software Engineer | Remote (US) |  | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v600ti7xx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v600ti7xx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SAIC** | Software Testing Senior (CPAC) | TX |  | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v44xoi727/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v44xoi727/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Sparq** | Senior QA Automation Engineer (Karate / Playwright) | Remote (US) |  | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v415bxbnm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v415bxbnm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Talentpluto** | Senior Platform Engineer | Remote (US) | \$180K to \$250K/yr | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v1ntqura9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1ntqura9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Raydar** | Full Stack Engineer | Remote (US) | \$130K to \$190K/yr | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v1np56mjy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1np56mjy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -540,9 +538,6 @@
 | **Virta Health** | Senior ML Platform Engineer | Remote (US) | \$162K to \$233K/yr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w3twlrun0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w3twlrun0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Dell** | Senior Forward Deployed Engineer – AI Architect | Remote (US) | \$257K to \$333K/yr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w1vief6jz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w1vief6jz/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Advisory Forward Deployed Engineer – AI Strategist | Remote (US) | \$320K to \$414K/yr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w1vid1omr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w1vid1omr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Mindrift** | US Adult with Health Insurance - Freelance AI Data Contributor | CA +35 |  | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w0ykna7nw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w0ykna7nw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Health Insurance Card Images - Freelance AI Data Contributor | CA +37 |  | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w0yiakn7v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w0yiakn7v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Health Insurance Card Holder - Freelance AI Data Contributor | CA +36 |  | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w0yh6fxln/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w0yh6fxln/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **DoorDash USA** | Marketing Web Developer, Organic Search & AI Discovery (Senior Associate) | Atlanta, GA | \$83K to \$122K/yr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w55rj42el/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w55rj42el/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Veeva Systems** | Product Manager - Veeva QMS - AI | Boston, MA +1 | \$75K to \$165K/yr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w3swwz6ye/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w3swwz6ye/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Fanatics Betting & Gaming** | Generative Video Specialist, AI - US (remote) | New York City, NY | \$90K to \$120K/yr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w0a5lyloq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w0a5lyloq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
