@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,126 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 3:10 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,125 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 12:49 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (423) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (137) · [Product and design](#remote-product-and-design-jobs) (181) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (422) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (137) · [Product and design](#remote-product-and-design-jobs) (181) · [Hardware](#remote-hardware-jobs) (47) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -135,7 +135,6 @@
 | **Empower** | Senior Engineer Software Asset Management Platform | Remote (US) | \$108K to \$152K/yr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wsc1v6vsn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wsc1v6vsn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Deckers Brands** | Sr. Solutions Engineer | Remote (US) | \$182K/yr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wrhtcqav2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wrhtcqav2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CSI** | Senior Software Engineer | Valparaiso, IN |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wqom7s6z6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wqom7s6z6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Cisco** | US Air Force Solutions Engineer <kbd>clearance</kbd> | Herndon, VA | \$219K to \$286K/yr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wqsiqp383/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wqsiqp383/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CDW** | Principal Solutions Engineer, Amazon Connect | Remote (US) | \$164K to \$231K/yr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wwtqsc19r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wwtqsc19r/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | AWS Cloud Engineer, Senior <kbd>clearance</kbd> | Rome, NY | \$99K to \$225K/yr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wss5bc5ha/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wss5bc5ha/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Software Developer, Mid <kbd>clearance</kbd> | Aberdeen Proving Ground, MD | \$62K to \$141K/yr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wss4weqre/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wss4weqre/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
