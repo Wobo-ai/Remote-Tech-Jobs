@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,116 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 2:51 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,115 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 3:33 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (418) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (136) · [Security](#remote-security-jobs) (136) · [Product and design](#remote-product-and-design-jobs) (180) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (417) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (136) · [Security](#remote-security-jobs) (136) · [Product and design](#remote-product-and-design-jobs) (180) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -21,7 +21,6 @@
 | **Weekday AI** | Lean 4 Developer | Remote (US) | \$60 to \$120/hr | Dec&nbsp;25 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x4e5mkoe0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x4e5mkoe0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | GPU Programming Software Engineer | Remote (US) | \$50 to \$120/hr | Dec&nbsp;25 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x4e5b06u8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x4e5b06u8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Pavago** | QA Automation Engineer | Remote (US) |  | Dec&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x1uc0zhrt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x1uc0zhrt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Oracle** | Software Developer 2 🎓 | Austin, TX | \$83K to \$166K/yr | Dec&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x1lfz8ww5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x1lfz8ww5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SKYGEN** | Software Engineer III | Mequon, WI | \$75K to \$113K/yr | Dec&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x053tqmp6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x053tqmp6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **NeuroHire** | Full Stack Developer 🎓 | Remote (US) |  | Dec&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wziu1avim/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wziu1avim/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **INFICON** | Software Engineering Manager | East Syracuse, NY | \$120K to \$180K/yr | Dec&nbsp;24 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x0l87khpb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x0l87khpb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
