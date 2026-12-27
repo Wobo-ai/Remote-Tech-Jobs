@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,123 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 6:27 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,121 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 12:49 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (420) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (139) · [Security](#remote-security-jobs) (137) · [Product and design](#remote-product-and-design-jobs) (181) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (419) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (137) · [Product and design](#remote-product-and-design-jobs) (181) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -432,7 +432,6 @@
 | **Cincinnati Children's** | Developer II - Integration | Remote (US) | \$76K to \$97K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vd5e62ftd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vd5e62ftd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **AIS** | Cloud Engineer | Remote (US) | \$101K to \$152K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vitfrp0tl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vitfrp0tl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | QA Engineer | Remote (US) | \$77K to \$117K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vitfpvabu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vitfpvabu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Pavago** | Senior Full Stack Software Engineer | Remote (US) |  | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v600ti7xx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v600ti7xx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -785,7 +784,6 @@
 | ↳ | Operations Analytics Manager | Remote (US) |  | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vh21psieu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vh21psieu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Entegris** | Senior Specialist, Demand Analytics | MA | \$77K to \$103K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkcedmm3a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkcedmm3a/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cincinnati Children's** | Senior Data Engineer | Cincinnati, OH | \$97K to \$161K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/viyon53cj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/viyon53cj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **PEMCO** | Manager, Product Analytics | Seattle, WA | \$129K to \$215K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v4sku7p1w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v4sku7p1w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
