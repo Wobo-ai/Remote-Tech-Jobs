@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,118 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 2:51 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,119 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 2:58 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (419) · [AI and ML](#remote-ai-and-ml-jobs) (199) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (136) · [Product and design](#remote-product-and-design-jobs) (180) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (419) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (136) · [Product and design](#remote-product-and-design-jobs) (180) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -439,6 +439,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Clera** | Research Engineer, AI Evals | Palo Alto, CA | \$180K to \$350K/yr | Dec&nbsp;26 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/xfx9ztl6k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xfx9ztl6k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Mindrift** | US Adult with Health Insurance - Freelance AI Data Contributor | AK +36 |  | Dec&nbsp;26 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x9gwpdmbl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x9gwpdmbl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Health Insurance Card Images - Freelance AI Data Contributor | AK +35 | \$5 to \$20/hr | Dec&nbsp;26 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x9gt12b3i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x9gt12b3i/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Health Insurance Card Holder - Freelance AI Data Contributor | AK +33 |  | Dec&nbsp;26 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x9grwooly/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x9grwooly/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
