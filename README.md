@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,121 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 12:49 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,120 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 1:50 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (419) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (137) · [Product and design](#remote-product-and-design-jobs) (181) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (419) · [AI and ML](#remote-ai-and-ml-jobs) (200) · [Data](#remote-data-jobs) (138) · [Security](#remote-security-jobs) (136) · [Product and design](#remote-product-and-design-jobs) (181) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -902,7 +902,6 @@
 | **Asurion** | Staff Penetration Tester | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vve4vlyyd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vve4vlyyd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **iManage** | Principal Product Security Engineer | Chicago, IL | \$165K to \$205K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vl46z9cl6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl46z9cl6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **AI2IO** | Senior Application Security Engineer | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vjzgvvtrh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vjzgvvtrh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **WebTPA** | Sr Cybersecurity Manager | Remote (US) | \$142K to \$177K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vjpa74oxn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vjpa74oxn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Praxent** | IT & Security Operations Engineer | FL | \$97K to \$124K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vn04bv8j0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vn04bv8j0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Startekk Inc** | Cybersecurity GRC Risk Analyst | Houston, TX |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vlqjpt1fa/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vlqjpt1fa/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Onebrief** | Senior Application Security Engineer <kbd>clearance</kbd> | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vki8zsqsp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vki8zsqsp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
