@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,073 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 12:48 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,075 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 1:48 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (405) · [AI and ML](#remote-ai-and-ml-jobs) (192) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (131) · [Product and design](#remote-product-and-design-jobs) (167) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (405) · [AI and ML](#remote-ai-and-ml-jobs) (191) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (131) · [Product and design](#remote-product-and-design-jobs) (170) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -616,7 +616,6 @@
 | ↳ | AI Deployment Strategist - Mexico | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vdqmiewir/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vdqmiewir/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | AI Deployment Strategist - Canada | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vdqmhiw5k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vdqmhiw5k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Figma** | AI Engineer | San Francisco, CA | \$153K to \$296K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vgz4m4vul/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vgz4m4vul/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **KKR** | AI Forward Deployed Engineer (Contract) / Remote | New York City, NY |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vbfrp22dx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vbfrp22dx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -901,6 +900,9 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Humana** | Senior Product Owner | Remote (US) | \$95K to \$131K/yr | Dec&nbsp;27 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/xl5p0w2gy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xl5p0w2gy/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
+| ↳ | Associate Director, Product Management (Medicaid) | Remote (US) | \$139K to \$191K/yr | Dec&nbsp;27 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/xl5oz4b9o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xl5oz4b9o/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
+| **Allstate** | Digital Product Manager (End User Compute) | Remote (US) | \$120K to \$194K/yr | Dec&nbsp;26 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/xl5oy50sw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xl5oy50sw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Clera** | Product Manager | Chicago, IL | up to \$130K/yr | Dec&nbsp;25 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x9nteferk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x9nteferk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Flatirons Solutions** | Senior Product Manager | Boulder, CO |  | Dec&nbsp;25 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x5g2s0itb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x5g2s0itb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **PreVeil Inc** | Senior Product Manager, Admin Experience and Identity | Remote (US) |  | Dec&nbsp;25 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x2ohazprx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x2ohazprx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
