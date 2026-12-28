@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,075 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 1:48 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,074 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 2:49 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (405) · [AI and ML](#remote-ai-and-ml-jobs) (191) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (131) · [Product and design](#remote-product-and-design-jobs) (170) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (406) · [AI and ML](#remote-ai-and-ml-jobs) (191) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (129) · [Product and design](#remote-product-and-design-jobs) (170) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Sourcewell** | Principal Software Engineer | Staples, MN | \$114K to \$143K/yr | Dec&nbsp;27 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/xl9nlkdtv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xl9nlkdtv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CALNET Inc** | Senior DevOps/OpenShift Engineer– Remote position for a U.S Citizen with Public Trust | VA |  | Dec&nbsp;26 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/xcdgv8fc0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xcdgv8fc0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Spectro Cloud** | Senior Forward Deployed Solution Engineer | Remote (US) |  | Dec&nbsp;25 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x524y5kou/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x524y5kou/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GIS & Geospatial Specialist - Prointegrate** | GPU Programming Software Engineer | Remote (US) |  | Dec&nbsp;25 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/x4w8eheu4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x4w8eheu4/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -802,8 +803,7 @@
 | **IFF** | Manager, Cybersecurity | Remote (US) | \$114K to \$163K/yr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wr8zxkq2f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wr8zxkq2f/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Humana** | IT Program Manager – Cybersecurity | Dallas, TX | \$107K to \$147K/yr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wr7nd1uxk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wr7nd1uxk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GE Vernova** | Substation Automation & EMS Cybersecurity Engineer | North Salt Lake, UT | \$104K to \$164K/yr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wr95nag5t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wr95nag5t/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Concentrix** | Principal Cyber Investigator | KS |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wsyvxhmt0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wsyvxhmt0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Senior Cyber Investigator | KS |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wsyvlqxbb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wsyvlqxbb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
+| **Concentrix** | Senior Cyber Investigator | KS |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wsyvlqxbb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wsyvlqxbb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Baseten** | Security Engineer, Detection and Response | Remote (US) |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wm0j54ihl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wm0j54ihl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Security Engineer, Product Security | Remote (US) |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wm0j7qj8y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wm0j7qj8y/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Security Engineer, Infrastructure Security | Remote (US) |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wm0j6h1l6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wm0j6h1l6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -892,7 +892,6 @@
 | **Natera** | Director, Cybersecurity Governance Risk and Compliance | Austin, TX | \$184K to \$229K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vgaotdsjw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vgaotdsjw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **HackerOne** | Senior Security Engineer, Incident Response | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/velhuu5by/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/velhuu5by/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **TRM Labs** | Enterprise Security Engineer | Remote (US) | \$180K to \$200K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vh2mf54ai/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vh2mf54ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **k-ID** | Founding Security Engineer | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vbf23ddww/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vbf23ddww/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
