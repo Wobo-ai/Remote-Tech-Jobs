@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,076 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 3:33 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,073 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 12:48 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (407) · [AI and ML](#remote-ai-and-ml-jobs) (192) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (132) · [Product and design](#remote-product-and-design-jobs) (167) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (405) · [AI and ML](#remote-ai-and-ml-jobs) (192) · [Data](#remote-data-jobs) (132) · [Security](#remote-security-jobs) (131) · [Product and design](#remote-product-and-design-jobs) (167) · [Hardware](#remote-hardware-jobs) (46) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -418,8 +418,6 @@
 | ↳ | Cloud Engineer | OR |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vfh0lm8n6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vfh0lm8n6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **N-Power Medicine** | Clinical Dataset Developer | Remote (US) | \$80K to \$121K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vhe9mn25c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vhe9mn25c/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Fanatics Betting & Gaming** | Staff Engineer - Full Stack (Java/Kotlin) REMOTE | New York City, NY | \$144K to \$235K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vh4ot4zp3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vh4ot4zp3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Carhartt** | Sr. Software Engineer | Dearborn, MI |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/v9wvmvzdd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v9wvmvzdd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Juno** | Lead BackEnd PHP Developer | Miami, FL |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vbfts5mxm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vbfts5mxm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -896,7 +894,6 @@
 | **HackerOne** | Senior Security Engineer, Incident Response | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/velhuu5by/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/velhuu5by/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **TRM Labs** | Enterprise Security Engineer | Remote (US) | \$180K to \$200K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vh2mf54ai/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vh2mf54ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **k-ID** | Founding Security Engineer | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vbf23ddww/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vbf23ddww/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Dragos** | Associate OT Security Analyst (US) | Remote (US) | \$68K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vbdxpq22u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vbdxpq22u/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
