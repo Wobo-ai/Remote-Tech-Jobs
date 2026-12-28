@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**1,048 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 3:35 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**1,046 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 3:35 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (398) · [AI and ML](#remote-ai-and-ml-jobs) (186) · [Data](#remote-data-jobs) (127) · [Security](#remote-security-jobs) (123) · [Product and design](#remote-product-and-design-jobs) (169) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (397) · [AI and ML](#remote-ai-and-ml-jobs) (186) · [Data](#remote-data-jobs) (127) · [Security](#remote-security-jobs) (123) · [Product and design](#remote-product-and-design-jobs) (168) · [Hardware](#remote-hardware-jobs) (45) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -410,7 +410,6 @@
 | **Arkansas Blue Cross and Blue Shield** | Developer | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkbm9rt58/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkbm9rt58/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Alkami Technology** | Staff Software Engineer (MANTL) | Remote (US) | \$142K to \$178K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vmwon3wqi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmwon3wqi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **AIS** | Cloud Engineer III | Remote (US) | \$102K to \$154K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vitfkbc3h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vitfkbc3h/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Delinea** | Staff.NET Software Engineer - FastPath | Redwood City, CA |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/velulir3v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/velulir3v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -1043,7 +1042,6 @@
 | ↳ | Liquid Product Manager- Washington | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vlcg01ggu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vlcg01ggu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Liquid Product Manager - Arizona-New Mexico | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vlcfz4jn3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vlcfz4jn3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ancestry** | Principal Product Designer, Mobile | Remote (US) | \$155K to \$182K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vmz5iosrd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmz5iosrd/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Agiloft** | Product Owner, Integrations | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vhd29jsdv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vhd29jsdv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
