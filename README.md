@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**965 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 3:35 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**963 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 3:35 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (365) · [AI and ML](#remote-ai-and-ml-jobs) (177) · [Data](#remote-data-jobs) (115) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (147) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (363) · [AI and ML](#remote-ai-and-ml-jobs) (177) · [Data](#remote-data-jobs) (115) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (147) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -175,7 +175,6 @@
 | **SHI International Corp.** | Presales Solutions Engineer - Network | Nashville, TN | \$120K to \$230K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wkxnhyzxl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wkxnhyzxl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **NTT Global Data Centers** | Senior Hyperscale Solutions Engineer – Americas | Remote (US) | \$198K to \$213K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wozx34fu6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wozx34fu6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Intermountain Health** | Software Engineer | West Valley City, UT | \$49 to \$78/hr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk70zk7tz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk70zk7tz/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Highmark Health** | Associate Software Engineer | PA | \$68K to \$108K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wltvd1fn9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wltvd1fn9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GE Aerospace** | Rotating Part Forging Materials Application Engineer | Remote (US) |  | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wosno6ql5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wosno6ql5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Fox Corporation** | Software Developer | Los Angeles, CA | \$221K to \$243K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wpxwqkhbk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wpxwqkhbk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Dexcom** | Software QA Engineer 2 | San Diego, CA | \$89K to \$116K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk9m9z30u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk9m9z30u/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -377,7 +376,6 @@
 | **Oec** | Senior Full Stack Engineer- Remote in DFW area | Dallas, TX |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vf78wwf51/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vf78wwf51/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Senior Database Platform Engineer- Remote within Ohio, Georgia or Texas | GA |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vf78rpfq3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vf78rpfq3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Product Owner Director- Underwriting & AI Innovation** | Lead Web Developer – Full Stack WordPress Developer | Remote (US) | \$70K to \$90K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/veuga3muc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/veuga3muc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Omni** | Staff Solutions Engineer, Public Sector | Remote (US) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vh2lqm6cp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vh2lqm6cp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
