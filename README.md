@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**972 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 4:53 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**968 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 4:53 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (358) · [AI and ML](#remote-ai-and-ml-jobs) (173) · [Data](#remote-data-jobs) (122) · [Security](#remote-security-jobs) (126) · [Product and design](#remote-product-and-design-jobs) (149) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (356) · [AI and ML](#remote-ai-and-ml-jobs) (173) · [Data](#remote-data-jobs) (122) · [Security](#remote-security-jobs) (125) · [Product and design](#remote-product-and-design-jobs) (148) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -369,8 +369,6 @@
 | **Sanity** | Senior Software Engineer, Marketing Systems | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkhlawxni/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkhlawxni/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **AeroVect** | Staff Software Engineer, Localization | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vki4i22ds/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vki4i22ds/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Dropbox** | Backend Product Software Engineer, Product Trust | Remote (US) | \$184K to \$248K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vmyuhxt6t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmyuhxt6t/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Toast** | Principal Software Engineer, Android | Remote (US) | \$180K to \$453K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vl9bptvru/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl9bptvru/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Senior Principal / Principal Software Engineer | Remote (US) | \$180K to \$453K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vl9bsb9lr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl9bsb9lr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -811,7 +809,6 @@
 | **Startekk Inc** | Cybersecurity GRC Risk Analyst | Houston, TX |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vlqjpt1fa/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vlqjpt1fa/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Onebrief** | Senior Application Security Engineer <kbd>clearance</kbd> | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vki8zsqsp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vki8zsqsp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SMX** | Cloud Security Engineer (5914) | Remote (US) | \$88K to \$146K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vn0386xjf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vn0386xjf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Cloud Security Engineer – Vulnerability Management (5910) | Remote (US) | \$88K to \$146K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vn039t9wb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vn039t9wb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Forge Biologics** | Senior Information Security Analyst | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wp0ee85su/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wp0ee85su/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
@@ -968,7 +965,6 @@
 | **Thyme Care** | Founding Principal Product Manager, Direct-to-Patient | Remote (US) | \$195K to \$230K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vl5dgdw2t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl5dgdw2t/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **SOVRA** | Senior Product Manager | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vmz58z3av/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmz58z3av/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Senior UX Researcher | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vmz59h0y2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmz59h0y2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **SunSource** | Fluid Conveyance Product Manager | Bristol, TN |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkc1mzhbq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkc1mzhbq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
