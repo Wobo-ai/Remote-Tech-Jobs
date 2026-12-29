@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**954 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 4:14 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**953 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 4:14 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (361) · [AI and ML](#remote-ai-and-ml-jobs) (168) · [Data](#remote-data-jobs) (116) · [Security](#remote-security-jobs) (115) · [Product and design](#remote-product-and-design-jobs) (150) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (361) · [AI and ML](#remote-ai-and-ml-jobs) (168) · [Data](#remote-data-jobs) (116) · [Security](#remote-security-jobs) (115) · [Product and design](#remote-product-and-design-jobs) (150) · [Hardware](#remote-hardware-jobs) (43) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -1001,7 +1001,6 @@
 | **Hunter Douglas** | Automation & Controls Engineer I | Broomfield, CO | \$78K to \$97K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vthhgeok9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vthhgeok9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **LaBella Associates** | Senior Mechanical Engineer | Atlanta, GA | \$120K to \$150K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vksvicj7d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vksvicj7d/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **AeroVironment** | NGCM Senior RF Engineer <kbd>clearance</kbd> | Remote (US) | \$102K to \$173K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vvdm77pov/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vvdm77pov/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **ALTEN Technology USA** | Senior Electrical Engineer <kbd>clearance</kbd> | Remote (US) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vluwg2w5n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vluwg2w5n/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
