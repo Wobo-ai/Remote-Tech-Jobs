@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**963 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 3:35 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**962 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 12:50 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (363) · [AI and ML](#remote-ai-and-ml-jobs) (177) · [Data](#remote-data-jobs) (115) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (147) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (363) · [AI and ML](#remote-ai-and-ml-jobs) (176) · [Data](#remote-data-jobs) (115) · [Security](#remote-security-jobs) (117) · [Product and design](#remote-product-and-design-jobs) (147) · [Hardware](#remote-hardware-jobs) (44) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -536,7 +536,6 @@
 | ↳ | Audio Engineer, AI Expert | Remote (US) | \$40 to \$140/hr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vmtdanosx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmtdanosx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **NMDP** | Principal AI/ML Engineer | Minneapolis, MN |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkqetxlyi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkqetxlyi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ICF** | Azure Databricks Engineer (AI/ML) (Remote - US) | Reston, VA | \$99K to \$168K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vw5lgwc0n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vw5lgwc0n/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Humana** | Senior AI Security Architect | Louisville, KY | \$118K to \$162K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vqiwjq8za/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vqiwjq8za/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **CVS Health** | Principal Engineer, Healthcare Platform - AI | Remote (US) | \$144K to \$288K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vv8hfqfn9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vv8hfqfn9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cerence AI** | Senior AI Research Scientist – Multilingual VUI for Frontline Operations 🎓 | Remote (US) | \$108K to \$173K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vv9uygy93/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vv9uygy93/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Senior AI Quality & Validation Engineer – Frontline Operations | Remote (US) | \$92K to \$137K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vv9ux49qp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vv9ux49qp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
