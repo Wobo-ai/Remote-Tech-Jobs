@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**905 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 3:39 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**906 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 3:39 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (336) · [AI and ML](#remote-ai-and-ml-jobs) (157) · [Data](#remote-data-jobs) (116) · [Security](#remote-security-jobs) (107) · [Product and design](#remote-product-and-design-jobs) (146) · [Hardware](#remote-hardware-jobs) (43) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (336) · [AI and ML](#remote-ai-and-ml-jobs) (158) · [Data](#remote-data-jobs) (116) · [Security](#remote-security-jobs) (107) · [Product and design](#remote-product-and-design-jobs) (146) · [Hardware](#remote-hardware-jobs) (43) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -357,6 +357,7 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Digital Science** | AI and Automation Specialist (12 Month Fixed-Term Contract) | Cambridge, MA |  | Dec&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/y1y9jg7qu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y1y9jg7qu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
+| **IHG** | Manager, AI & Automation – Americas Commercial Delivery | Atlanta, GA | \$100K to \$133K/yr | Dec&nbsp;30 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/xzxi82lpf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xzxi82lpf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Teamworks** | Senior Software Engineer (Applied AI) | Remote (US) |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/xz16k5dzx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xz16k5dzx/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Linda Werner & Associates** | Product Content Designer V \| UX Writing & Generative AI | San Francisco, CA |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/xz33s6g0x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xz33s6g0x/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **PhillyTech.Co** | Senior Platform / Applied AI Engineer \| \$90 to \$105 per hour \| Remote C2H \| Build the Most Powerful AI Coach for an Inc. 500 Coaching Company | Miami, FL | \$90 to \$105/hr | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/xwnvs7rfh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwnvs7rfh/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
