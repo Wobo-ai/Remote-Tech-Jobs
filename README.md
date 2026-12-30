@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**906 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 3:39 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**904 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 3:39 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (336) · [AI and ML](#remote-ai-and-ml-jobs) (158) · [Data](#remote-data-jobs) (116) · [Security](#remote-security-jobs) (107) · [Product and design](#remote-product-and-design-jobs) (146) · [Hardware](#remote-hardware-jobs) (43) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (336) · [AI and ML](#remote-ai-and-ml-jobs) (157) · [Data](#remote-data-jobs) (116) · [Security](#remote-security-jobs) (107) · [Product and design](#remote-product-and-design-jobs) (145) · [Hardware](#remote-hardware-jobs) (43) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -513,7 +513,6 @@
 | **SharkNinja** | Marketing Analytics & AI Manager | Remote (US) | \$124K to \$152K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vrjn7aame/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vrjn7aame/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **PDI Technologies** | Senior Director of Engineering, Security Solutions (AI-First) | Remote (US) |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vs4ioivxt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vs4ioivxt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Robots and Pencils** | Principal AI Architect | Remote (US) |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vtfb76c1i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtfb76c1i/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **SMX** | Senior AI/ML developer (5902) <kbd>clearance</kbd> | Remote (US) | \$94K to \$140K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vtfnajqi9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtfnajqi9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -903,7 +902,6 @@
 | **Hudl** | User Experience Design Manager | Lexington, KY | \$137K to \$183K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vtfasgrc5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtfasgrc5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Natera** | Sr Product Manager, Billing | Remote (US) | \$141K to \$176K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vs7eyd6b5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vs7eyd6b5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Life360** | Senior Product Manager, Ads Platform | Remote (US) | \$148K to \$206K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vtf75v6ws/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtf75v6ws/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Element Solutions** | ERP Product Manager | Remote (US) |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vtg7li1lu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtg7li1lu/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
