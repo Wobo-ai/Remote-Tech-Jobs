@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**900 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 4:14 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**899 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 4:14 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (336) · [AI and ML](#remote-ai-and-ml-jobs) (159) · [Data](#remote-data-jobs) (113) · [Security](#remote-security-jobs) (107) · [Product and design](#remote-product-and-design-jobs) (143) · [Hardware](#remote-hardware-jobs) (42) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (335) · [AI and ML](#remote-ai-and-ml-jobs) (159) · [Data](#remote-data-jobs) (113) · [Security](#remote-security-jobs) (107) · [Product and design](#remote-product-and-design-jobs) (143) · [Hardware](#remote-hardware-jobs) (42) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -348,7 +348,6 @@
 | **Pearltalent** | Remote Forward Deployed Engineer | New York City, NY |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkutf9ulw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkutf9ulw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Saalex** | Teamcenter Developer <kbd>clearance</kbd> | Lexington Park, MD | \$120K to \$160K/yr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkufb7qr3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkufb7qr3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Toyota Tsusho Systems** | Software Asset Management (SAM) Tech Lead | Plano, TX |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vkt4o3ngq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkt4o3ngq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Lean TECHniques** | Software Engineer I - React | IA |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vki947fa3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vki947fa3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
