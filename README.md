@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**820 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 3:27 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**818 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 3:27 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (290) · [AI and ML](#remote-ai-and-ml-jobs) (140) · [Data](#remote-data-jobs) (114) · [Security](#remote-security-jobs) (100) · [Product and design](#remote-product-and-design-jobs) (133) · [Hardware](#remote-hardware-jobs) (43) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (289) · [AI and ML](#remote-ai-and-ml-jobs) (140) · [Data](#remote-data-jobs) (114) · [Security](#remote-security-jobs) (99) · [Product and design](#remote-product-and-design-jobs) (133) · [Hardware](#remote-hardware-jobs) (43) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -302,7 +302,6 @@
 | **Veolia** | Senior Application Engineer - Ultrapure Water & Microelectronics | Trevose, PA | \$109K to \$155K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vx698vws9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vx698vws9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GC AI** | MTS Software Factory | Remote (US) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vwnp5toap/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vwnp5toap/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Fanatics Betting & Gaming** | Senior Software Engineer - Mobile/Kotlin REMOTE | New York City, NY | \$121K to \$200K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vtiff8ooj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtiff8ooj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **3Cloud** | Senior Cloud Engineer - Infrastructure | Remote (US) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vth6ankql/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vth6ankql/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -677,7 +676,6 @@
 | **Revecore** | Information Security Analyst | Remote (US) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w05hmy6ga/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w05hmy6ga/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Everly Health** | Director of Security Engineering | Austin, TX | \$140K to \$165K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vxdozbvda/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vxdozbvda/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Electrosoft** | Data Analyst II (GRC & Compliance Reporting) | Remote (US) | \$115K to \$135K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vti02n20r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vti02n20r/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **DoorDash USA** | Senior Corporate Counsel, Cybersecurity 🎓 | New York City, NY | \$214K to \$315K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vyzvqa9ba/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vyzvqa9ba/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
