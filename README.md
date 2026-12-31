@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**764 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:50 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**759 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:50 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (267) · [AI and ML](#remote-ai-and-ml-jobs) (135) · [Data](#remote-data-jobs) (105) · [Security](#remote-security-jobs) (92) · [Product and design](#remote-product-and-design-jobs) (123) · [Hardware](#remote-hardware-jobs) (42) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (263) · [AI and ML](#remote-ai-and-ml-jobs) (134) · [Data](#remote-data-jobs) (105) · [Security](#remote-security-jobs) (92) · [Product and design](#remote-product-and-design-jobs) (123) · [Hardware](#remote-hardware-jobs) (42) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -276,10 +276,6 @@
 | **Cambium Learning** | Sr. Test Developer - ELA | Remote (US) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w211cq5ue/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w211cq5ue/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **C.H. Robinson** | Senior Software Engineer | Eden Prairie, MN | \$134K to \$226K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6m45x3bz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6m45x3bz/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Booz Allen** | DevOps Engineer <kbd>clearance</kbd> | Lexington, MA | \$78K to \$176K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w20o3tv8u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w20o3tv8u/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Esri** | Sr. C++ Software Developer – ArcGIS AllSource <kbd>clearance</kbd> | Remote (US) | \$123K to \$202K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vyzchfaie/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vyzchfaie/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Veeam Software** | Systems Engineer, Mid-Market, Commercial | Remote (US) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vyovoia39/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vyovoia39/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Grasshopper Bank** | Senior Software Engineer, Core Platform | New York City, NY |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vwmkrmutr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vwmkrmutr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **AbsenceSoft** | Manager, Software Engineering | Remote (US) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vwmkf2ph2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vwmkf2ph2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -421,7 +417,6 @@
 | **Cox Automotive** | Sr Analyst, Business Intelligence & AI Analytics | Remote (US) | \$89K to \$134K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6kujcfrj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6kujcfrj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Arch Insurance Group Inc.** | Senior Application Security Engineer – AI & DevSecOps (Local Remote, CT OR NJ) | Farmington, CT | \$127K to \$172K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w3ecfrzia/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w3ecfrzia/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **TRM Labs** | Senior AI Automation Engineer - Talent | Remote (US) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w06z1al4w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w06z1al4w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **vCluster Labs** | People Engineer (AI Engineer for HR) | Remote (US) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w06wpti26/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w06wpti26/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
