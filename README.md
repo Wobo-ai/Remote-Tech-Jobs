@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**759 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:50 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**755 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:50 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (263) · [AI and ML](#remote-ai-and-ml-jobs) (134) · [Data](#remote-data-jobs) (105) · [Security](#remote-security-jobs) (92) · [Product and design](#remote-product-and-design-jobs) (123) · [Hardware](#remote-hardware-jobs) (42) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (263) · [AI and ML](#remote-ai-and-ml-jobs) (133) · [Data](#remote-data-jobs) (103) · [Security](#remote-security-jobs) (92) · [Product and design](#remote-product-and-design-jobs) (122) · [Hardware](#remote-hardware-jobs) (42) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -416,7 +416,6 @@
 | **Genesys** | WEM Innovation & AI Solution Lead | NM | \$129K to \$227K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6lr7qtnr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6lr7qtnr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cox Automotive** | Sr Analyst, Business Intelligence & AI Analytics | Remote (US) | \$89K to \$134K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6kujcfrj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6kujcfrj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Arch Insurance Group Inc.** | Senior Application Security Engineer – AI & DevSecOps (Local Remote, CT OR NJ) | Farmington, CT | \$127K to \$172K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w3ecfrzia/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w3ecfrzia/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **TRM Labs** | Senior AI Automation Engineer - Talent | Remote (US) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w06z1al4w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w06z1al4w/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -527,8 +526,6 @@
 | **Biogen** | Intern, Real World Data Analytics | Remote (US) | \$23 to \$33/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6k6idxox/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6k6idxox/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Arch Insurance Group Inc.** | Head of Enterprise Data Architecture - Remote (Eastern or Central Time) | Raleigh, NC | \$240K to \$305K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w3ecesov0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w3ecesov0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Accenture** | Dynamics 365 Customer Engagement and Customer Insights Data Engineer 6586280 | Redmond, WA | \$45 to \$55/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w8rd19ydl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w8rd19ydl/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **ClassDojo** | Head of Analytics Engineering | San Francisco, CA | \$285K to \$320K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w2qgv4ymt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w2qgv4ymt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Calm.com** | Director, Data Science | Remote (US) | \$205K to \$315K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w07pedtew/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w07pedtew/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -757,7 +754,6 @@
 | **FICO** | Director/Senior Director - Product Management - Collections | Remote (US) | \$165K to \$259K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w20l5axmq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w20l5axmq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Director/Senior Director - Product Management - Originations | Remote (US) | \$165K to \$259K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w20l4x64k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w20l4x64k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Carrier** | Sr. Product Manager- Partner Platforms | Remote (US) | \$118K to \$235K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6mllm296/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6mllm296/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Aledade, Inc.** | Senior Technical Product Manager, Care Programs | Remote (US) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/vx6xy04aj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vx6xy04aj/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
