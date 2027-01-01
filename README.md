@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**694 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 6:08 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**689 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 6:08 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (244) · [AI and ML](#remote-ai-and-ml-jobs) (117) · [Data](#remote-data-jobs) (95) · [Security](#remote-security-jobs) (82) · [Product and design](#remote-product-and-design-jobs) (115) · [Hardware](#remote-hardware-jobs) (41) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (241) · [AI and ML](#remote-ai-and-ml-jobs) (116) · [Data](#remote-data-jobs) (94) · [Security](#remote-security-jobs) (82) · [Product and design](#remote-product-and-design-jobs) (115) · [Hardware](#remote-hardware-jobs) (41) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -254,9 +254,6 @@
 | **Inflection Space Systems** | Software Engineer | Los Angeles, CA |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w06fk12d2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w06fk12d2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ncontracts** | Software Developer - L5 | Remote (US) |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6n1qtd92/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6n1qtd92/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ashby** | Solutions Engineer, Startup Programs | Remote (US) |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w46z07167/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w46z07167/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **8th Light** | Lead Software Engineer (Remote) | Remote (US) | \$126K to \$184K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w09n8vwpi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w09n8vwpi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Principal Software Engineer (Remote) | Remote (US) | \$152K to \$221K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w09nbv4eo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w09nbv4eo/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Snowflake** | Principal Solution Engineer, Public Sector | MA |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w46fi24ap/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w46fi24ap/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -380,7 +377,6 @@
 | ↳ | Advisory Forward Deployed Engineer – AI Strategist | Remote (US) | \$320K to \$414K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w1vid1omr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w1vid1omr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **DoorDash USA** | Marketing Web Developer, Organic Search & AI Discovery (Senior Associate) | Atlanta, GA | \$83K to \$122K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w55rj42el/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w55rj42el/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Veeva Systems** | Product Manager - Veeva QMS - AI | Boston, MA | \$75K to \$165K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w3swwz6ye/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w3swwz6ye/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Fanatics Betting & Gaming** | Generative Video Specialist, AI - US (remote) | New York City, NY | \$90K to \$120K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w0a5lyloq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w0a5lyloq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -482,7 +478,6 @@
 | **DoorDash USA** | Associate Manager, Marketing Data Strategy, Data Platforms & Measurement | Atlanta, GA | \$109K to \$160K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w55rdd6sr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w55rdd6sr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Toast** | Senior Analytics Engineer, Product Analytics | Remote (US) | \$133K to \$213K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4r611z0t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4r611z0t/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Common App** | Principal Data Scientist - U.S. Based Remote Opportunity | Arlington, VA | \$143K to \$161K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w0do61i6p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w0do61i6p/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Arcadia** | Senior Director of Data Engineering | Remote (US) |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w51s0b0kq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w51s0b0kq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
