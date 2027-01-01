@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**652 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 2:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**645 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 2:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (227) · [AI and ML](#remote-ai-and-ml-jobs) (110) · [Data](#remote-data-jobs) (88) · [Security](#remote-security-jobs) (79) · [Product and design](#remote-product-and-design-jobs) (109) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (224) · [AI and ML](#remote-ai-and-ml-jobs) (110) · [Data](#remote-data-jobs) (86) · [Security](#remote-security-jobs) (79) · [Product and design](#remote-product-and-design-jobs) (109) · [Hardware](#remote-hardware-jobs) (37) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -237,9 +237,6 @@
 | **TrustLayer, Inc** | Senior Full-Stack Software Engineer - Remote | Remote (US) |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w32a7kjc9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w32a7kjc9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Teleport** | Staff Solutions Engineer, Public Sector <kbd>clearance</kbd> | Remote (US) |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6ntvxirc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6ntvxirc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cogent Security** | Solutions Engineer, Atlanta | Remote (US) |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6go2n3d3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6go2n3d3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Eurofins** | Global Software Implementation Manager | Lancaster, PA |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6pll6tjr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6pll6tjr/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Voyager Technologies, Inc.** | Lead Avionics & Software Engineer – Launch Systems | Mojave, CA | \$174K to \$245K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6pza54qb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6pza54qb/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Dragos** | Staff Software Engineer - Binary Analysis | Remote (US) | \$200K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6gxafbpo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6gxafbpo/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -450,8 +447,6 @@
 | **HCSC** | Analytics and Reporting Consultant | Remote (US) | \$84K to \$152K/yr | Dec&nbsp;20,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk8mpx18v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk8mpx18v/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Amgen** | Associate Data Scientist | Remote (US) | \$81K to \$110K/yr | Dec&nbsp;20,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wiazr9y12/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wiazr9y12/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Shipium** | Senior Data Scientist | Seattle, WA |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w327nfhug/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w327nfhug/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Cohere Health** | Sr. Data Scientist 🎓 | Remote (US) | \$135K to \$155K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6pp57hzk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6pp57hzk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Lakeshore Learning Materials, LLC** | Sales Data Analyst (Remote) | Carson, CA | \$22 to \$30/hr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4xuzab7u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4xuzab7u/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -698,8 +693,6 @@
 | **ABB** | Robotics Applications Engineer - Electronics and Assembly | Dallas, TX |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk1noju0i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk1noju0i/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Maker's Pride** | Corporate Controls Engineer | McComb, OH | \$97K to \$146K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4h3f640l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4h3f640l/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Voyager Technologies, Inc.** | Senior Avionics Engineer – Launch Systems <kbd>clearance</kbd> | Mojave, CA | \$165K to \$190K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6pzdajwm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6pzdajwm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Avionics Engineer – Launch Systems | Mojave, CA | \$101K to \$202K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6pz46djk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6pz46djk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Anduril Industries** | Senior Field Manufacturing Engineer, Missiles <kbd>clearance</kbd> | Ashville, OH | \$127K to \$170K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6qhiv81j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6qhiv81j/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
