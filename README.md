@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**685 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 6:08 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**684 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 6:08 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (241) · [AI and ML](#remote-ai-and-ml-jobs) (115) · [Data](#remote-data-jobs) (94) · [Security](#remote-security-jobs) (82) · [Product and design](#remote-product-and-design-jobs) (114) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (240) · [AI and ML](#remote-ai-and-ml-jobs) (115) · [Data](#remote-data-jobs) (94) · [Security](#remote-security-jobs) (82) · [Product and design](#remote-product-and-design-jobs) (114) · [Hardware](#remote-hardware-jobs) (39) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -253,7 +253,6 @@
 | **Raydar** | Senior Forward Deployed Engineer | Remote (US) | \$170K to \$205K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w0drr9dbi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w0drr9dbi/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Inflection Space Systems** | Software Engineer | Los Angeles, CA |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w06fk12d2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w06fk12d2/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Ncontracts** | Software Developer - L5 | Remote (US) |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6n1qtd92/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6n1qtd92/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Ashby** | Solutions Engineer, Startup Programs | Remote (US) |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w46z07167/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w46z07167/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
