@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**642 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 2:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**637 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 2:15 pm ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (223) · [AI and ML](#remote-ai-and-ml-jobs) (109) · [Data](#remote-data-jobs) (86) · [Security](#remote-security-jobs) (79) · [Product and design](#remote-product-and-design-jobs) (109) · [Hardware](#remote-hardware-jobs) (36) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (222) · [AI and ML](#remote-ai-and-ml-jobs) (109) · [Data](#remote-data-jobs) (86) · [Security](#remote-security-jobs) (76) · [Product and design](#remote-product-and-design-jobs) (108) · [Hardware](#remote-hardware-jobs) (36) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -235,7 +235,6 @@
 | **Aalyria** | Senior Software Engineer, Network Planning & Simulation API | San Francisco, CA |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w390uuzyw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w390uuzyw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Modern Campus** | Senior Agentic Software Engineer | Remote (US) |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w32tmvm3q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w32tmvm3q/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **TrustLayer, Inc** | Senior Full-Stack Software Engineer - Remote | Remote (US) |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w32a7kjc9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w32a7kjc9/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Teleport** | Staff Solutions Engineer, Public Sector <kbd>clearance</kbd> | Remote (US) |  | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6ntvxirc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6ntvxirc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -528,9 +527,6 @@
 | **Converge Technology Solutions** | Cybersecurity - Solution Architect | Hartford, CT | \$175K to \$195K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4f5j1a6g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4f5j1a6g/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Cybersecurity - Solution Architect - South Central Region | Dallas, TX | \$175K to \$195K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4f5itx0s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4f5itx0s/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Cybersecurity - Solution Architect - Western Region | Los Angeles, CA | \$165K to \$185K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4f5hxgzg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4f5hxgzg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **GDIT** | Cybersecurity Engineer Principal (Splunk / EDR) <kbd>clearance</kbd> | Any Location | \$123K to \$167K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w8au6mfno/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w8au6mfno/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Dexcom** | Sr Manager Cybersecurity Engineering | Remote (US) | \$205K to \$265K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w8danybtk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w8danybtk/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Fieldwire** | Security Engineer | Remote (US) | \$145K to \$170K/yr | Dec&nbsp;18,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6mvs41ww/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6mvs41ww/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -546,7 +542,6 @@
 | ↳ | Senior Product Manager, Core Product (5M to 50M users) | San Francisco Bay Area, CA | \$160K to \$210K/yr | Dec&nbsp;31,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/yfcrt46f7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/yfcrt46f7/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Product Manager II, Core Product | Palo Alto, CA | \$140K to \$180K/yr | Dec&nbsp;31,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/yfcro6wbz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/yfcro6wbz/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **MD Integrations** | Sr. Product Manager | Remote (US) |  | Dec&nbsp;31,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/y8ue6p9mp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y8ue6p9mp/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Raydar** | Founding Product Manager | Remote (US) | \$160K to \$180K/yr | Dec&nbsp;31,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/y6ip923x0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y6ip923x0/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Zillow** | Senior Product Manager, Accounting | Remote (US) | \$152K to \$242K/yr | Dec&nbsp;30,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/yg91921if/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/yg91921if/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Thrivent** | Sr Product Manager, Growth | Remote (US) | \$143K to \$193K/yr | Dec&nbsp;30,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/y63sfhosm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y63sfhosm/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cisco** | User Experience Researcher | NC | \$133K to \$185K/yr | Dec&nbsp;30,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/y9jdmse40/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y9jdmse40/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
