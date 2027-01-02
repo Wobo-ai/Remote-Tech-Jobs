@@ -1,11 +1,11 @@
 # <a href="#remote-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="Remote Tech Jobs (US) by Wobo" src="assets/banner.png"></picture></a>
 
-**632 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 1:50 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
+**624 open remote tech jobs for people in the US**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 2:50 am ET). Every level, from intern to staff. Remote means the employer marks the role as fully remote. For each role, **View job** opens the job on US Remote Job List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=remote-tech&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (220) · [AI and ML](#remote-ai-and-ml-jobs) (107) · [Data](#remote-data-jobs) (84) · [Security](#remote-security-jobs) (76) · [Product and design](#remote-product-and-design-jobs) (109) · [Hardware](#remote-hardware-jobs) (36) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#remote-software-jobs) (218) · [AI and ML](#remote-ai-and-ml-jobs) (106) · [Data](#remote-data-jobs) (84) · [Security](#remote-security-jobs) (73) · [Product and design](#remote-product-and-design-jobs) (108) · [Hardware](#remote-hardware-jobs) (35) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -160,7 +160,6 @@
 | **Anza** | Software Engineer, Runtime (JIT/VM) | New York City, NY | \$150K to \$300K/yr | Dec&nbsp;22,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/woyxm3kk3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/woyxm3kk3/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Bitwarden** | Senior Software Engineer (Billing) | Remote (US) | \$180K to \$215K/yr | Dec&nbsp;22,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/woyxjgvy6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/woyxjgvy6/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Pavago** | Shopify Web Developer | Remote (US) |  | Dec&nbsp;22,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wosmsbptw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wosmsbptw/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Clera** | Mid-Level Software Engineer | Remote (US) | \$130K to \$140K/yr | Dec&nbsp;22,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wpl2yqb7b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wpl2yqb7b/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Serval** | Solutions Engineer, SLED | Remote (US) |  | Dec&nbsp;22,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wrtt9w1t8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wrtt9w1t8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | ↳ | Solutions Engineer, Federal | Remote (US) |  | Dec&nbsp;22,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wrtt610sg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wrtt610sg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Honeywell** | Advanced Application Engineer | Remote (US) | \$117K to \$146K/yr | Dec&nbsp;22,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wnlto6daf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wnlto6daf/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
@@ -232,7 +231,6 @@
 | **ABB** | Senior Technical Business Developer – Sub-transmission Products | NC | \$119K to \$190K/yr | Dec&nbsp;20,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wqsvoix9c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wqsvoix9c/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **QbDVision** | Webflow Developer (Part-Time Contract) | Remote (US) |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6nfoqv30/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6nfoqv30/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Cedars-Sinai** | Senior Epic Clarity Developer (Inpatient Clinical) - Remote | Los Angeles, CA |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w5jbo6264/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w5jbo6264/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Akamai** | Senior Software Engineer (Virtualization) | Cambridge, MA | \$121K to \$219K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4feppune/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4feppune/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -346,7 +344,6 @@
 | **American Arbitration Association** | NYSI AI Integration Coordinator | New York City, NY | \$111K to \$118K/yr | Dec&nbsp;20,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wp0swxnqz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wp0swxnqz/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Neural Earth** | AI/ML Engineer II | Remote (US) | \$145K to \$160K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6nifefkt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6nifefkt/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Dell** | S8 - C Zone Advisory AI Data Specialist (FDE Unit) | NJ |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6hyzvvhn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6hyzvvhn/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Interplay Learning Inc.** | Director of Data Analytics and AI | Remote (US) |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w48hmdh5k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w48hmdh5k/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -518,9 +515,6 @@
 | **Alteryx** | Sr. Principal Security Architect | Remote (US) | \$216K to \$236K/yr | Dec&nbsp;20,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/woz5ydnul/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/woz5ydnul/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Flatiron Health** | Senior Red Team Security Engineer | Seattle, WA +1 | \$144K to \$199K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wci20y1m8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wci20y1m8/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Murmuration** | Staff Security Engineer | Remote (US) | \$203K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w8hesiwg5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w8hesiwg5/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Converge Technology Solutions** | Cybersecurity - Solution Architect | Hartford, CT | \$175K to \$195K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4f5j1a6g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4f5j1a6g/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Cybersecurity - Solution Architect - South Central Region | Dallas, TX | \$175K to \$195K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4f5itx0s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4f5itx0s/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| ↳ | Cybersecurity - Solution Architect - Western Region | Los Angeles, CA | \$165K to \$185K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4f5hxgzg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4f5hxgzg/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -636,7 +630,6 @@
 | **Blackbaud** | Principal Product Manager, Awareness to Revenue | Remote (US) | \$117K to \$158K/yr | Dec&nbsp;20,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk17429cc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk17429cc/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Centene** | Product Manager | Remote (US) |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wf51hoqyq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wf51hoqyq/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **Raydar** | Director of Data Product Management | Remote (US) | \$185K to \$210K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w6te1dccv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w6te1dccv/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Hi Rasmus** | Senior Product Manager, Integrations | Nashville, TN | \$135K to \$150K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4qe1onol/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4qe1onol/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
@@ -679,7 +672,6 @@
 | **Hewlett Packard Enterprise** | Senior Optical Hardware Engineer | Sunnyvale, CA | \$141K to \$285K/yr | Dec&nbsp;20,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wqssxd9ql/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wqssxd9ql/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **GlobalFoundries** | DMTS Silicon Photonics Packaging Integration 🎓 | OFFSITE | \$167K to \$290K/yr | Dec&nbsp;20,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wia8171en/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wia8171en/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 | **ABB** | Robotics Applications Engineer - Electronics and Assembly | Dallas, TX |  | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/wk1noju0i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk1noju0i/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
-| **Maker's Pride** | Corporate Controls Engineer | McComb, OH | \$97K to \$146K/yr | Dec&nbsp;19,&nbsp;2026 | [![View job](assets/v.svg)](https://www.usremotejoblist.com/job/w4h3f640l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4h3f640l/?utm_source=github&utm_medium=list&utm_campaign=remote-tech) |
 
 [Back to sections](#sections)
 
